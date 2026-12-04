@@ -93,7 +93,7 @@ We fixed the final instructions before any in-period record was read under them 
 
 No human coded a second time. We use two models, which have been tested as annotators [gilardi2023], [ziems2024], and report raw agreement and Cohen's κ [cohen1960] in Section 4.8, for all records and for the individuals of the main comparison. Disagreements are kept. The main analysis uses the first model's codes, and one check keeps only individuals whose type both models agree on.
 
-An AI system of the first model's family (Claude, Anthropic) ran the collection, coding, tabulation and drafting and turned the author's statements into scored predictions, under the author's direction; "we" includes it. Its own 13 predictions, recorded before tabulation, are in the release (Brier score 0.362 [brier1950]).
+An AI system of the first model's family (Claude, Anthropic) ran the collection, coding, tabulation and drafting and turned the author's statements into scored predictions, under the author's direction; "we" includes it. Its own 13 predictions, recorded before tabulation, are in the release (Brier score 0.362 [brier1950]). The author reviewed the output and takes full responsibility for the content.
 
 ### 3.4 Name merging and cases
 
