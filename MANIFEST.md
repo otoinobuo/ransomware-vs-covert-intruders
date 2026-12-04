@@ -1,6 +1,6 @@
 # Manifest
 
-94 files (this file excluded). Size in bytes, SHA-256.
+95 files (this file excluded). Size in bytes, SHA-256.
 
 | Path | Bytes | SHA-256 |
 |---|---|---|
@@ -57,8 +57,8 @@
 | `prereg/history/codebook_20261204.8e1f24e.md` | 27901 | `3f49acf23e2579e771b94bd3d62eda3f50e0f7f0300a6fe00a85266e9f287b86` |
 | `prereg/predictions_20261204_en.md` | 10357 | `c23c2452f916881aa9626d4fc9e9c8ddf97f72333fcaa17e07d6c266cd46d910` |
 | `prereg/second_model_prompt_v1.txt` | 8496 | `59ff4d3711e667c176289fa1af8065324bbd51b8a9bbcdc6ab0ecb72b9297a56` |
-| `report/build_pdf.sh` | 1093 | `8c7cb809aa7fddfbc0e88c2e39c11aa80067df3d5c133818786cdaf6c7834d8d` |
-| `report/build_pdf_1col.sh` | 566 | `1ab4f5a96d4eeb11c6ee6b5d8fa3489db1f1a90cd2bbe73e398761b392d3fe36` |
+| `report/build_pdf.sh` | 1428 | `27e349451ef889252e10ec5c4cbc0e2882573d5c439582cb94940c8ad1ca51c8` |
+| `report/build_pdf_1col.sh` | 864 | `0d1bc733c9e3e21afbf3ebc5adfb73bf8c5a238611b168c45dd2a8e5aedfcb2b` |
 | `report/check_numbers.md` | 560 | `1d0631b556204a20e75edc1590f9998167ea6c910a13e7d7a880bc5cbca0ad05` |
 | `report/check_report.py` | 13562 | `ce5220f613d90faa7139a85850e8742c1525eecb0af06e293eb6ffd2fc952ed5` |
 | `report/fig/fig1_prespecified.pdf` | 16639 | `f4e926f051e25bc1487e7357b2c1ef859dead8272940a8e6c98887f6e9a1f91d` |
@@ -67,10 +67,11 @@
 | `report/fig/fig2_subgroups.png` | 275902 | `c1033904a181b8f8a2ccf1855bc6eaed8a72e38bfd1948f6968e18c75a50e6f4` |
 | `report/fig/fig3_overlap.pdf` | 17874 | `874ac5b3101a1c2dcaab08243cf8e0defe69c3cec07d6ddea97e48ba0dd1dc3e` |
 | `report/fig/fig3_overlap.png` | 163810 | `062b856487574d491462b50aba8608ce200b236c8b1533bdeef10415e814689c` |
+| `report/fix_tounicode.py` | 1365 | `777dd402c5ed9077e01c3ab1f1f03486c55f68d9154044e68079cbd656834daf` |
 | `report/pdf_header.tex` | 137 | `a96535671d66424d525e94d7ca2077fc3e7cc664bfc46c596927faaa38037d46` |
 | `report/pdf_header_2col.tex` | 798 | `7ff3fed741d20d256d1b8a85a01791de3ec95c5fd68b93d3944c3b2e2f73787c` |
 | `report/report_en.md` | 292338 | `e20316a7ee35b0ec4e33701579ebeba3f811810d00bcb6f64daf67e7dcc1a5a9` |
-| `report/report_en.pdf` | 966055 | `fb906d4c17d4e1ab924e02a0cb4e4b1b382fdeae816b36867944ef6e1dab629f` |
+| `report/report_en.pdf` | 965843 | `257d0c2a74b986d802527e52dcd3ad37e5ff0332a491ba612e8eab8b99494bad` |
 | `report/summary_ja.md` | 14663 | `ff0bb69af8cf016660d391f43eea781095d2008263bc8b15a85726d6919ebf13` |
 | `report/twocol.lua` | 4110 | `fab4715319e8eab748ad0e268009763b759f101480360ed7c451c2a0ef77ba8e` |
 | `results/posthoc/posthoc.json` | 27299 | `42f48dba09dc12cd9b25e3fcbd247aac8d28a206611fa3e94903ec405b95bfba` |
