@@ -73,7 +73,7 @@
 | `report/pdf_header_2col.tex` | 798 | `7ff3fed741d20d256d1b8a85a01791de3ec95c5fd68b93d3944c3b2e2f73787c` |
 | `report/report_en.md` | 292338 | `e20316a7ee35b0ec4e33701579ebeba3f811810d00bcb6f64daf67e7dcc1a5a9` |
 | `report/report_en.pdf` | 965843 | `257d0c2a74b986d802527e52dcd3ad37e5ff0332a491ba612e8eab8b99494bad` |
-| `report/summary_ja.md` | 14663 | `ff0bb69af8cf016660d391f43eea781095d2008263bc8b15a85726d6919ebf13` |
+| `report/summary_ja.md` | 15950 | `17a7e8f606356b5355f931a6e6b20b110b1c7a294cf5dbe3237789e74ed9d148` |
 | `report/twocol.lua` | 4110 | `fab4715319e8eab748ad0e268009763b759f101480360ed7c451c2a0ef77ba8e` |
 | `results/posthoc/posthoc.json` | 27299 | `42f48dba09dc12cd9b25e3fcbd247aac8d28a206611fa3e94903ec405b95bfba` |
 | `results/posthoc/posthoc.md` | 8217 | `43066b8f2b7df7c07a01b5073b76e386af2ed5cf9d6047f78a064ea49e501c57` |
