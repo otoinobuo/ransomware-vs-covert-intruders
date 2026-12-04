@@ -1,9 +1,10 @@
 # Manifest
 
-95 files (this file excluded). Size in bytes, SHA-256.
+96 files (this file excluded). Size in bytes, SHA-256.
 
 | Path | Bytes | SHA-256 |
 |---|---|---|
+| `CITATION.cff` | 1176 | `0324395c8023e0dbd4ea286099b69a0ea091d8b257e96aaa4dd4c298c7f64e36` |
 | `COMMITS.md` | 9312 | `875b1b7f167b1b209e99b50697dab60a4fb896678fcb940047437dbbf022f40b` |
 | `LICENSE` | 1067 | `09912386ca12918f118ccfd67521fe21def331727aa9c77f7985d42d3221485d` |
 | `LICENSE-docs` | 966 | `a77d0e9d17666a11281ff3b37f79cd3f04922f3f238d707c8a0597faa5287fb2` |

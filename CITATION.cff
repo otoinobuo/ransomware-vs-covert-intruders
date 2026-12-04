@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite the preprint below."
+title: "Release bundle: rules, scripts and aggregate outputs for 'Do Ransomware and Extortion Actors Differ from Quiet Intruders?'"
+type: software
+authors:
+  - family-names: Otoi
+    given-names: Nobuo
+    affiliation: "ba-cybersecurity.com, Tokyo, Japan"
+    orcid: "https://orcid.org/0009-0001-1445-3612"
+repository-code: "https://github.com/otoinobuo/ransomware-vs-covert-intruders"
+url: "https://ba-cybersecurity.com/research/ransomware-vs-covert-intruders/"
+license: MIT
+date-released: 2026-12-04
+preferred-citation:
+  type: report
+  title: "Do Ransomware and Extortion Actors Differ from Quiet Intruders? A Comparison of Individuals Named in Public Cybercrime Enforcement Records, 2014–2026"
+  authors:
+    - family-names: Otoi
+      given-names: Nobuo
+      affiliation: "ba-cybersecurity.com, Tokyo, Japan"
+      orcid: "https://orcid.org/0009-0001-1445-3612"
+  institution:
+    name: ba-cybersecurity.com
+    city: Tokyo
+    country: JP
+  status: preprint
+  year: 2026
+  month: 12
+  url: "https://ba-cybersecurity.com/research/ransomware-vs-covert-intruders/"
+  version: "1.0"
