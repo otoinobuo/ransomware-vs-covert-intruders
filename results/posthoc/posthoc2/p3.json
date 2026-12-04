@@ -1,0 +1,444 @@
+{
+ "n_main": 649,
+ "item1_table": {
+  "covert_only|covert_only": 434,
+  "both|both": 46,
+  "overt_only|overt_only": 47,
+  "overt_only|both": 22,
+  "covert_only|both": 24,
+  "both|overt_only": 2,
+  "overt_only|not_found": 6,
+  "both|covert_only": 17,
+  "covert_only|not_found": 44,
+  "covert_only|none": 4,
+  "covert_only|overt_only": 1,
+  "overt_only|none": 2
+ },
+ "item1": {
+  "n": 649,
+  "agree_all": 0.8120184899845917,
+  "kappa_all": 0.5666560854669046,
+  "n_found": 599,
+  "agree_found": 0.8797996661101837,
+  "kappa_found": 0.6929473579290607,
+  "by_group": {
+   "overt_only": {
+    "n": 77,
+    "agree": 0.6103896103896104,
+    "n_found": 71,
+    "agree_found": 0.6619718309859155
+   },
+   "covert_only": {
+    "n": 507,
+    "agree": 0.8560157790927022,
+    "n_found": 463,
+    "agree_found": 0.937365010799136
+   },
+   "both": {
+    "n": 65,
+    "agree": 0.7076923076923077,
+    "n_found": 65,
+    "agree_found": 0.7076923076923077
+   }
+  }
+ },
+ "item1_variants": {
+  "1 次の型（主な集計）": {
+   "overt_only": 77,
+   "covert_only": 507,
+   "both": 65,
+   "excluded": 0,
+   "cross_from_overt": 0.45774647887323944,
+   "cross_from_covert": 0.11363636363636363
+  },
+  "2 つ目の型を主にした場合": {
+   "overt_only": 58,
+   "covert_only": 499,
+   "both": 92,
+   "excluded": 0,
+   "cross_from_overt": 0.6133333333333333,
+   "cross_from_covert": 0.155668358714044
+  },
+  "どちらかが両方なら両方": {
+   "overt_only": 55,
+   "covert_only": 483,
+   "both": 111,
+   "excluded": 0,
+   "cross_from_overt": 0.6686746987951807,
+   "cross_from_covert": 0.18686868686868688
+  },
+  "両方のモデルが両方のときだけ両方": {
+   "overt_only": 79,
+   "covert_only": 524,
+   "both": 46,
+   "excluded": 0,
+   "cross_from_overt": 0.368,
+   "cross_from_covert": 0.08070175438596491
+  }
+ },
+ "n_ids": 1891,
+ "n_matched": 2299,
+ "n_only2": 585,
+ "item2": {
+  "first_in_scope": {
+   "no": 381,
+   "yes": 148,
+   "unclear": 56
+  },
+  "type2": {
+   "both": 15,
+   "overt_only": 55,
+   "covert_only": 413,
+   "none": 102
+  },
+  "scope2": {
+   "in": 514,
+   "insider_only": 3,
+   "enabler_only": 63,
+   "out_other": 5
+  },
+  "type2_by_first_no": {
+   "both": 12,
+   "covert_only": 255,
+   "overt_only": 38,
+   "none": 76
+  },
+  "scope2_by_first_no": {
+   "in": 323,
+   "insider_only": 1,
+   "enabler_only": 56,
+   "out_other": 1
+  },
+  "no_yes_by_group": {
+   "対峙型の側(001-014)": 45,
+   "国家関係(015-023)": 10,
+   "隠密型の側(024-045)": 62,
+   "米国以外・制裁(束の群の外)": 12
+  }
+ },
+ "item3_n_matched_doj": 2089,
+ "item3": {
+  "type_by_group": {
+   "国家関係(015-023)": {
+    "n": 169,
+    "agree": 0.9585798816568047,
+    "kappa": -0.008525149190111003
+   },
+   "対峙型の側(001-014)": {
+    "n": 410,
+    "agree": 0.8658536585365854,
+    "kappa": 0.7896572953006363
+   },
+   "隠密型の側(024-045)": {
+    "n": 1510,
+    "agree": 0.9410596026490067,
+    "kappa": 0.33691871222400416
+   }
+  },
+  "type_by_pos": {
+   "1": {
+    "n": 468,
+    "agree": 0.9401709401709402,
+    "kappa": 0.7849300004923764
+   },
+   "2": {
+    "n": 369,
+    "agree": 0.924119241192412,
+    "kappa": 0.7201137748882569
+   },
+   "3": {
+    "n": 438,
+    "agree": 0.910958904109589,
+    "kappa": 0.6800704212162643
+   },
+   "4": {
+    "n": 412,
+    "agree": 0.9101941747572816,
+    "kappa": 0.6799697688577249
+   },
+   "5": {
+    "n": 402,
+    "agree": 0.9527363184079602,
+    "kappa": 0.8261562272396215
+   }
+  },
+  "scope_by_group": {
+   "国家関係(015-023)": {
+    "n": 304,
+    "agree": 0.8980263157894737,
+    "kappa": 0.6989522105801175
+   },
+   "対峙型の側(001-014)": {
+    "n": 485,
+    "agree": 0.8783505154639175,
+    "kappa": 0.7583784377137356
+   },
+   "隠密型の側(024-045)": {
+    "n": 939,
+    "agree": 0.8743343982960596,
+    "kappa": 0.678857122982749
+   }
+  },
+  "scope_by_pos": {
+   "1": {
+    "n": 357,
+    "agree": 0.8739495798319328,
+    "kappa": 0.7376286134247918
+   },
+   "2": {
+    "n": 344,
+    "agree": 0.8982558139534884,
+    "kappa": 0.7952763938718947
+   },
+   "3": {
+    "n": 348,
+    "agree": 0.8362068965517241,
+    "kappa": 0.6671812080536912
+   },
+   "4": {
+    "n": 344,
+    "agree": 0.8895348837209303,
+    "kappa": 0.7742665216114939
+   },
+   "5": {
+    "n": 335,
+    "agree": 0.9014925373134328,
+    "kappa": 0.8005304752625311
+   }
+  },
+  "disagree_direction_by_group": {
+   "対峙型の側(001-014)": {
+    "隠密型だけ → 行為なし": 4,
+    "隠密型だけ → 両方": 13,
+    "対峙型だけ → 両方": 27,
+    "両方 → 対峙型だけ": 5,
+    "行為なし → 対峙型だけ": 2,
+    "両方 → 隠密型だけ": 2,
+    "対峙型だけ → 隠密型だけ": 2
+   },
+   "国家関係(015-023)": {
+    "隠密型だけ → 両方": 5,
+    "行為なし → 隠密型だけ": 2
+   },
+   "隠密型の側(024-045)": {
+    "行為なし → 隠密型だけ": 66,
+    "隠密型だけ → 両方": 9,
+    "隠密型だけ → 行為なし": 12,
+    "対峙型だけ → 両方": 2
+   }
+  }
+ },
+ "item4_custody": {
+  "overt_only": {
+   "n": 77,
+   "not_stated": 18,
+   "at_large": 8,
+   "other": 0,
+   "main": 0.13559322033898305,
+   "all_at_large": 0.33766233766233766,
+   "all_detained": 0.1038961038961039
+  },
+  "covert_only": {
+   "n": 507,
+   "not_stated": 164,
+   "at_large": 75,
+   "other": 0,
+   "main": 0.21865889212827988,
+   "all_at_large": 0.4714003944773176,
+   "all_detained": 0.14792899408284024
+  },
+  "both": {
+   "n": 65,
+   "not_stated": 18,
+   "at_large": 33,
+   "other": 0,
+   "main": 0.7021276595744681,
+   "all_at_large": 0.7846153846153846,
+   "all_detained": 0.5076923076923077
+  }
+ },
+ "item4_custody_diff": {
+  "main": -0.08306567178929683,
+  "all_at_large": -0.1337380568149799,
+  "all_detained": -0.04403289018673634
+ },
+ "item4_nat": {
+  "国籍だけ（主な集計）": {
+   "overt_only": {
+    "n_with_country": 50,
+    "top3": 0.5800000000000001,
+    "hhi": 0.16280000000000003,
+    "top": {
+     "Russia": 17.0,
+     "Iran": 8.0,
+     "Ukraine": 4.0,
+     "Canada": 3.5,
+     "Romania": 3.0
+    }
+   },
+   "covert_only": {
+    "n_with_country": 293,
+    "top3": 0.5921501706484642,
+    "hhi": 0.143880534426726,
+    "top": {
+     "Russia": 86.5,
+     "China": 47.0,
+     "Iran": 40.0,
+     "Ukraine": 18.5,
+     "Nigeria": 17.5
+    }
+   },
+   "both": {
+    "n_with_country": 59,
+    "top3": 0.8050847457627118,
+    "hhi": 0.42789428325193907,
+    "top": {
+     "Russia": 37.5,
+     "China": 8.0,
+     "Iran": 2.0,
+     "United Kingdom": 2.0,
+     "Ukraine": 2.0
+    }
+   }
+  },
+  "国籍がなければ居住国で補う": {
+   "overt_only": {
+    "n_with_country": 75,
+    "top3": 0.66,
+    "hhi": 0.17955555555555555,
+    "top": {
+     "United States": 24.5,
+     "Russia": 17.0,
+     "Iran": 8.0,
+     "Ukraine": 4.0,
+     "Canada": 3.5
+    }
+   },
+   "covert_only": {
+    "n_with_country": 495,
+    "top3": 0.6282828282828283,
+    "hhi": 0.17642281399857157,
+    "top": {
+     "United States": 171.5,
+     "Russia": 91.5,
+     "China": 48.0,
+     "Iran": 40.0,
+     "Ukraine": 26.5
+    }
+   },
+   "both": {
+    "n_with_country": 65,
+    "top3": 0.7615384615384615,
+    "hhi": 0.35822485207100585,
+    "top": {
+     "Russia": 37.5,
+     "China": 8.0,
+     "United States": 4.0,
+     "France": 3.0,
+     "Iran": 2.0
+    }
+   }
+  }
+ },
+ "item4_subsample": {
+  "k": 50,
+  "pool": 293,
+  "B": 2000,
+  "top3": {
+   "median": 0.6,
+   "ci95": [
+    0.48,
+    0.71
+   ]
+  },
+  "hhi": {
+   "median": 0.1559,
+   "ci95": [
+    0.108,
+    0.22
+   ]
+  }
+ },
+ "item5": {
+  "point": {
+   "overt_vs_attack": 0.2627127222041009,
+   "n_overt": 50,
+   "covert_vs_data": 0.3655130933236923,
+   "n_covert": 69
+  },
+  "ci_overt_vs_attack": [
+   0.04373135158465795,
+   0.43803156339190735,
+   2000
+  ],
+  "ci_covert_vs_data": [
+   0.21781914050259923,
+   0.4598153791388093,
+   2000
+  ],
+  "events": 312,
+  "n_countries_with_person": {
+   "overt_only": 21,
+   "covert_only": 42
+  }
+ },
+ "item6": {
+  "age": {
+   "counts": {
+    "no_person": 937,
+    "person_found": 1041,
+    "match": 988,
+    "first_has_value": 990,
+    "n_regex": 1978
+   },
+   "kinds": {
+    "1 次に同じ姓の人がいない": 937,
+    "1 次は値なし": 51,
+    "年齢が 1〜2 歳ずれ": 2
+   }
+  },
+  "nationality": {
+   "counts": {
+    "no_person": 463,
+    "person_found": 281,
+    "match": 226,
+    "first_has_value": 267,
+    "n_regex": 744
+   },
+   "kinds": {
+    "1 次に同じ姓の人がいない": 463,
+    "別の値": 41,
+    "1 次は値なし": 14
+   }
+  },
+  "n_records_text": 1728,
+  "age_first_in_scope_only": {
+   "counts": {
+    "person_found": 1041,
+    "match": 988,
+    "first_has_value": 990,
+    "no_person": 85,
+    "n_regex": 1126
+   },
+   "kinds": {
+    "1 次に同じ姓の人がいない": 85,
+    "1 次は値なし": 51,
+    "年齢が 1〜2 歳ずれ": 2
+   }
+  },
+  "nationality_first_in_scope_only": {
+   "counts": {
+    "no_person": 275,
+    "person_found": 281,
+    "match": 226,
+    "first_has_value": 267,
+    "n_regex": 556
+   },
+   "kinds": {
+    "1 次に同じ姓の人がいない": 275,
+    "別の値": 41,
+    "1 次は値なし": 14
+   }
+  }
+ }
+}

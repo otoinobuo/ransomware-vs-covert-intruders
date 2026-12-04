@@ -1,0 +1,19 @@
+\usepackage{graphicx}
+\usepackage{pdflscape}
+\usepackage{caption}
+\captionsetup{labelformat=empty,labelsep=none,font=small}
+\setlength{\emergencystretch}{3em}
+\usepackage{multicol}
+\setlength{\columnsep}{0.25in}
+\setlength{\multicolsep}{6pt plus 2pt minus 2pt}
+\setlength{\premulticols}{4\baselineskip}
+\setlength{\postmulticols}{0pt}
+\makeatletter
+% needspace-style macro (needspace.sty is not in TinyTeX here)
+\newcommand{\Needspace}[1]{\begingroup\setlength{\dimen@}{#1}%
+  \vskip\z@\@plus\dimen@\penalty-100\vskip\z@\@plus-\dimen@\vskip\dimen@
+  \penalty9999\vskip-\dimen@\vskip\z@skip\endgroup}
+\makeatother
+\setlength{\LTpre}{4pt}\setlength{\LTpost}{4pt}
+\captionsetup[longtable]{justification=raggedright,singlelinecheck=false,skip=3pt}
+\AtBeginDocument{\setlength{\LTcapwidth}{\textwidth}}

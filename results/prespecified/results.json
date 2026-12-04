@@ -1,0 +1,6144 @@
+{
+ "main": {
+  "label": "主な集計",
+  "n_people": 649,
+  "point": {
+   "n_overt": 77,
+   "n_covert": 507,
+   "n_both": 65,
+   "age_median": {
+    "overt_only": 32.5,
+    "covert_only": 33.0,
+    "both": 34
+   },
+   "age_diff": -0.5,
+   "span_median": {
+    "overt_only": 1.0,
+    "covert_only": 2,
+    "both": 0
+   },
+   "span_diff": -1.0,
+   "fsu_share": {
+    "overt_only": 0.3466666666666667,
+    "covert_only": 0.2727272727272727,
+    "both": 0.6461538461538462
+   },
+   "fsu_diff": 0.07393939393939397,
+   "fsu_log_or": 0.35369237982278007,
+   "at_large_share": {
+    "overt_only": 0.13559322033898305,
+    "covert_only": 0.21865889212827988,
+    "both": 0.7021276595744681
+   },
+   "at_large_diff": -0.08306567178929683,
+   "event_n": {
+    "overt": 48,
+    "covert": 237,
+    "mixed": 27
+   },
+   "event_size_mean": {
+    "overt": 1.8125,
+    "covert": 2.5105485232067513,
+    "mixed": 5.148148148148148
+   },
+   "event_size_median": {
+    "overt": 1.0,
+    "covert": 1,
+    "mixed": 2
+   },
+   "event_size_mean_diff": -0.6980485232067513,
+   "event_size_median_diff": 0.0,
+   "named_mean": {
+    "overt_only": 2.779220779220779,
+    "covert_only": 5.0788954635108485,
+    "both": 6.6
+   },
+   "named_mean_diff": -2.2996746842900695,
+   "cross_from_overt": 0.45774647887323944,
+   "cross_from_covert": 0.11363636363636363,
+   "direction": {
+    "unknown": 52,
+    "covert_to_overt": 10,
+    "overt_to_covert": 3
+   },
+   "c2o_share": 0.7692307692307693,
+   "solo_share": {
+    "overt_only": 0.11688311688311688,
+    "covert_only": 0.1203155818540434,
+    "both": 0.046153846153846156
+   },
+   "solo_diff": -0.003432464970926516,
+   "solo_noacc_share": {
+    "overt_only": 0.23376623376623376,
+    "covert_only": 0.20512820512820512,
+    "both": 0.09230769230769231
+   },
+   "solo_noacc_diff": 0.02863802863802864,
+   "top3": {
+    "overt_only": 0.5800000000000001,
+    "covert_only": 0.5921501706484642,
+    "both": 0.8050847457627118
+   },
+   "hhi": {
+    "overt_only": 0.16280000000000003,
+    "covert_only": 0.143880534426726,
+    "both": 0.42789428325193907
+   },
+   "top3_diff": -0.012150170648464131,
+   "hhi_diff": 0.018919465573274036,
+   "invest_share": {
+    "overt_only": 0.3246753246753247,
+    "covert_only": 0.2564102564102564,
+    "both": 0.6307692307692307
+   },
+   "invest_diff": 0.06826506826506828,
+   "extradition_share": {
+    "overt_only": 0.6842105263157895,
+    "covert_only": 0.6243654822335025,
+    "both": 0.19672131147540983
+   },
+   "extradition_diff": 0.05984504408228697,
+   "state_share_overt_any": 0.22535211267605634,
+   "state_share": {
+    "overt_only": 0.09090909090909091,
+    "covert_only": 0.23865877712031558,
+    "both": 0.38461538461538464
+   },
+   "top_nationalities": {
+    "overt_only": {
+     "Russia": 17.0,
+     "Iran": 8.0,
+     "Ukraine": 4.0,
+     "Canada": 3.5,
+     "Romania": 3.0
+    },
+    "covert_only": {
+     "Russia": 86.5,
+     "China": 47.0,
+     "Iran": 40.0,
+     "Ukraine": 18.5,
+     "Nigeria": 17.5
+    }
+   },
+   "missing": {
+    "age": {
+     "overt_only": 0.03896103896103896,
+     "covert_only": 0.14792899408284024,
+     "both": 0.03076923076923077
+    },
+    "sphere": {
+     "overt_only": 0.025974025974025976,
+     "covert_only": 0.023668639053254437,
+     "both": 0.0
+    },
+    "nationality": {
+     "overt_only": 0.35064935064935066,
+     "covert_only": 0.42209072978303747,
+     "both": 0.09230769230769231
+    },
+    "custody": {
+     "overt_only": 0.23376623376623376,
+     "covert_only": 0.3234714003944773,
+     "both": 0.27692307692307694
+    },
+    "extradition": {
+     "overt_only": 0.2597402597402597,
+     "covert_only": 0.22287968441814596,
+     "both": 0.06153846153846154
+    },
+    "span": {
+     "overt_only": 0.22077922077922077,
+     "covert_only": 0.28007889546351084,
+     "both": 0.18461538461538463
+    }
+   },
+   "invest_each": {
+    "own_malware": {
+     "overt_only": 0.14285714285714285,
+     "covert_only": 0.10059171597633136,
+     "both": 0.4461538461538462
+    },
+    "bought": {
+     "overt_only": 0.012987012987012988,
+     "covert_only": 0.0670611439842209,
+     "both": 0.03076923076923077
+    },
+    "exploited_vuln": {
+     "overt_only": 0.18181818181818182,
+     "covert_only": 0.11439842209072978,
+     "both": 0.18461538461538463
+    },
+    "researched_target": {
+     "overt_only": 0.05194805194805195,
+     "covert_only": 0.005917159763313609,
+     "both": 0.03076923076923077
+    }
+   },
+   "subtypes": {
+    "overt": {
+     "ransomware": 96,
+     "extortion_only": 47
+    },
+    "covert": {
+     "stealer": 71,
+     "market_admin": 40,
+     "access_broker": 36,
+     "other_covert": 215,
+     "card": 77,
+     "bank_trojan": 47,
+     "espionage": 128,
+     "db_sale": 52,
+     "skimming": 5
+    }
+   },
+   "age_quartiles": {
+    "overt_only": [
+     25.75,
+     32.5,
+     38.0
+    ],
+    "covert_only": [
+     28.0,
+     33.0,
+     38.0
+    ],
+    "both": [
+     30.0,
+     34.0,
+     41.0
+    ]
+   },
+   "n_events": 312
+  },
+  "ci": {
+   "span_diff": [
+    -2.0,
+    0.0,
+    2000
+   ],
+   "solo_noacc_diff": [
+    -0.08107098381070985,
+    0.1530896337274469,
+    2000
+   ],
+   "age_diff": [
+    -4.0,
+    2.0,
+    2000
+   ],
+   "fsu_diff": [
+    -0.11747346915612053,
+    0.26120060081835605,
+    2000
+   ],
+   "fsu_log_or": [
+    -0.6174086466659656,
+    1.2064941883457068,
+    2000
+   ],
+   "at_large_diff": [
+    -0.2462872472932835,
+    0.07725708026912848,
+    2000
+   ],
+   "event_size_mean_diff": [
+    -1.3468965517241378,
+    -0.006593014967926081,
+    2000
+   ],
+   "event_size_median_diff": [
+    0.0,
+    0.0,
+    2000
+   ],
+   "named_mean_diff": [
+    -3.7326105174942383,
+    -0.7012286324786325,
+    2000
+   ],
+   "cross_from_overt": [
+    0.24603174603174602,
+    0.6349206349206349,
+    2000
+   ],
+   "cross_from_covert": [
+    0.047377326565143825,
+    0.20105820105820105,
+    2000
+   ],
+   "c2o_share": [
+    0.25,
+    1.0,
+    2000
+   ],
+   "solo_diff": [
+    -0.08093841642228738,
+    0.08854166666666666,
+    2000
+   ],
+   "top3_diff": [
+    -0.17252342704149937,
+    0.19530151683314834,
+    2000
+   ],
+   "hhi_diff": [
+    -0.07366724585704987,
+    0.16331548992944855,
+    2000
+   ],
+   "invest_diff": [
+    -0.09841525651356436,
+    0.2167755991285403,
+    2000
+   ],
+   "extradition_diff": [
+    -0.11949685534591192,
+    0.24305919329491876,
+    2000
+   ],
+   "state_share_overt_any": [
+    0.07894736842105263,
+    0.3546099290780142,
+    2000
+   ]
+  },
+  "overt_age_bimodal": false,
+  "overt_any_age_bimodal": false,
+  "excluded": {
+   "対象の行為がない人": 41,
+   "個別に探した記録だけの人": 4,
+   "集団としての記載だけの人": 157,
+   "スキミングだけの人": 429
+  },
+  "c8_shift": 0.5,
+  "c8_shift_any": 0
+ },
+ "robust": [
+  {
+   "label": "国家とつながる人を除く",
+   "n_people": 496,
+   "point": {
+    "n_overt": 70,
+    "n_covert": 386,
+    "n_both": 40,
+    "age_median": {
+     "overt_only": 31,
+     "covert_only": 32,
+     "both": 35
+    },
+    "age_diff": -1,
+    "span_median": {
+     "overt_only": 1.0,
+     "covert_only": 1.5,
+     "both": 0.0
+    },
+    "span_diff": -0.5,
+    "fsu_share": {
+     "overt_only": 0.35294117647058826,
+     "covert_only": 0.25396825396825395,
+     "both": 0.6
+    },
+    "fsu_diff": 0.0989729225023343,
+    "fsu_log_or": 0.47731947062004215,
+    "at_large_share": {
+     "overt_only": 0.13559322033898305,
+     "covert_only": 0.11705685618729098,
+     "both": 0.5806451612903226
+    },
+    "at_large_diff": 0.018536364151692075,
+    "event_n": {
+     "overt": 47,
+     "covert": 219,
+     "mixed": 20
+    },
+    "event_size_mean": {
+     "overt": 1.6595744680851063,
+     "covert": 2.4246575342465753,
+     "mixed": 5.25
+    },
+    "event_size_median": {
+     "overt": 1,
+     "covert": 1,
+     "mixed": 2.0
+    },
+    "event_size_mean_diff": -0.7650830661614689,
+    "event_size_median_diff": 0,
+    "named_mean": {
+     "overt_only": 2.2857142857142856,
+     "covert_only": 4.080310880829016,
+     "both": 5.5
+    },
+    "named_mean_diff": -1.7945965951147302,
+    "cross_from_overt": 0.36363636363636365,
+    "cross_from_covert": 0.09389671361502347,
+    "direction": {
+     "unknown": 36,
+     "covert_to_overt": 2,
+     "overt_to_covert": 2
+    },
+    "c2o_share": 0.5,
+    "solo_share": {
+     "overt_only": 0.12857142857142856,
+     "covert_only": 0.15803108808290156,
+     "both": 0.075
+    },
+    "solo_diff": -0.029459659511473002,
+    "solo_noacc_share": {
+     "overt_only": 0.2571428571428571,
+     "covert_only": 0.2694300518134715,
+     "both": 0.15
+    },
+    "solo_noacc_diff": -0.012287194670614399,
+    "top3": {
+     "overt_only": 0.5581395348837209,
+     "covert_only": 0.4829545454545454,
+     "both": 0.7714285714285714
+    },
+    "hhi": {
+     "overt_only": 0.16224986479177936,
+     "covert_only": 0.11303912706611569,
+     "both": 0.3571428571428571
+    },
+    "top3_diff": 0.07518498942917551,
+    "hhi_diff": 0.04921073772566367,
+    "invest_share": {
+     "overt_only": 0.3142857142857143,
+     "covert_only": 0.21761658031088082,
+     "both": 0.65
+    },
+    "invest_diff": 0.09666913397483345,
+    "extradition_share": {
+     "overt_only": 0.75,
+     "covert_only": 0.7492354740061162,
+     "both": 0.2972972972972973
+    },
+    "extradition_diff": 0.000764525993883769,
+    "state_share_overt_any": 0.0,
+    "state_share": {
+     "overt_only": 0.0,
+     "covert_only": 0.0,
+     "both": 0.0
+    },
+    "top_nationalities": {
+     "overt_only": {
+      "Russia": 15.0,
+      "Iran": 5.0,
+      "Ukraine": 4.0,
+      "Canada": 3.5,
+      "Romania": 3.0
+     },
+     "covert_only": {
+      "Russia": 49.0,
+      "Ukraine": 18.5,
+      "Nigeria": 17.5,
+      "Romania": 13.0,
+      "Iran": 6.0
+     }
+    },
+    "missing": {
+     "age": {
+      "overt_only": 0.04285714285714286,
+      "covert_only": 0.07512953367875648,
+      "both": 0.025
+     },
+     "sphere": {
+      "overt_only": 0.02857142857142857,
+      "covert_only": 0.02072538860103627,
+      "both": 0.0
+     },
+     "nationality": {
+      "overt_only": 0.38571428571428573,
+      "covert_only": 0.5440414507772021,
+      "both": 0.125
+     },
+     "custody": {
+      "overt_only": 0.15714285714285714,
+      "covert_only": 0.22538860103626943,
+      "both": 0.225
+     },
+     "extradition": {
+      "overt_only": 0.2571428571428571,
+      "covert_only": 0.15284974093264247,
+      "both": 0.075
+     },
+     "span": {
+      "overt_only": 0.2,
+      "covert_only": 0.35233160621761656,
+      "both": 0.2
+     }
+    },
+    "invest_each": {
+     "own_malware": {
+      "overt_only": 0.15714285714285714,
+      "covert_only": 0.09844559585492228,
+      "both": 0.425
+     },
+     "bought": {
+      "overt_only": 0.014285714285714285,
+      "covert_only": 0.07253886010362694,
+      "both": 0.05
+     },
+     "exploited_vuln": {
+      "overt_only": 0.15714285714285714,
+      "covert_only": 0.06476683937823834,
+      "both": 0.175
+     },
+     "researched_target": {
+      "overt_only": 0.05714285714285714,
+      "covert_only": 0.0,
+      "both": 0.05
+     }
+    },
+    "subtypes": {
+     "overt": {
+      "ransomware": 69,
+      "extortion_only": 42
+     },
+     "covert": {
+      "stealer": 62,
+      "market_admin": 39,
+      "access_broker": 35,
+      "other_covert": 197,
+      "card": 76,
+      "bank_trojan": 29,
+      "db_sale": 31,
+      "espionage": 9,
+      "skimming": 5
+     }
+    },
+    "age_quartiles": {
+     "overt_only": [
+      25.0,
+      31.0,
+      36.0
+     ],
+     "covert_only": [
+      27.0,
+      32.0,
+      38.0
+     ],
+     "both": [
+      26.0,
+      35.0,
+      39.0
+     ]
+    },
+    "n_events": 286
+   },
+   "ci": {
+    "span_diff": [
+     -2.0,
+     1,
+     2000
+    ],
+    "solo_noacc_diff": [
+     -0.13945507917476332,
+     0.1340984176664928,
+     2000
+    ],
+    "age_diff": [
+     -4.0,
+     3.0,
+     2000
+    ],
+    "fsu_diff": [
+     -0.09629176854115729,
+     0.28917378917378916,
+     2000
+    ],
+    "fsu_log_or": [
+     -0.5301417106068007,
+     1.3147472098278423,
+     2000
+    ],
+    "at_large_diff": [
+     -0.1063907044299201,
+     0.13861906012076664,
+     2000
+    ],
+    "event_size_mean_diff": [
+     -1.3777292576419216,
+     -0.18148148148148158,
+     2000
+    ],
+    "event_size_median_diff": [
+     0,
+     0.0,
+     2000
+    ],
+    "named_mean_diff": [
+     -3.1113693324219645,
+     -0.39826839826839855,
+     2000
+    ],
+    "cross_from_overt": [
+     0.1724137931034483,
+     0.5443786982248521,
+     2000
+    ],
+    "cross_from_covert": [
+     0.0371900826446281,
+     0.16488222698072805,
+     2000
+    ],
+    "c2o_share": [
+     0.0,
+     1.0,
+     1966
+    ],
+    "solo_diff": [
+     -0.12015641663704231,
+     0.07532467532467535,
+     2000
+    ],
+    "top3_diff": [
+     -0.0771276595744681,
+     0.2754329004329004,
+     2000
+    ],
+    "hhi_diff": [
+     -0.029895044015822436,
+     0.21179072201543167,
+     2000
+    ],
+    "invest_diff": [
+     -0.06324071797393657,
+     0.23754578754578753,
+     2000
+    ],
+    "extradition_diff": [
+     -0.16464423607280743,
+     0.17818057455540348,
+     2000
+    ],
+    "state_share_overt_any": [
+     0.0,
+     0.0,
+     2000
+    ]
+   }
+  },
+  {
+   "label": "金銭目的の人だけ",
+   "n_people": 518,
+   "point": {
+    "n_overt": 74,
+    "n_covert": 379,
+    "n_both": 65,
+    "age_median": {
+     "overt_only": 32.0,
+     "covert_only": 32.0,
+     "both": 34
+    },
+    "age_diff": 0.0,
+    "span_median": {
+     "overt_only": 1,
+     "covert_only": 2,
+     "both": 0
+    },
+    "span_diff": -1,
+    "fsu_share": {
+     "overt_only": 0.3561643835616438,
+     "covert_only": 0.2949061662198391,
+     "both": 0.6461538461538462
+    },
+    "fsu_diff": 0.0612582173418047,
+    "fsu_log_or": 0.28545286897519057,
+    "at_large_share": {
+     "overt_only": 0.13559322033898305,
+     "covert_only": 0.21107266435986158,
+     "both": 0.7021276595744681
+    },
+    "at_large_diff": -0.07547944402087853,
+    "event_n": {
+     "overt": 46,
+     "covert": 175,
+     "mixed": 27
+    },
+    "event_size_mean": {
+     "overt": 1.7173913043478262,
+     "covert": 2.782857142857143,
+     "mixed": 5.148148148148148
+    },
+    "event_size_median": {
+     "overt": 1.0,
+     "covert": 1,
+     "mixed": 2
+    },
+    "event_size_mean_diff": -1.0654658385093168,
+    "event_size_median_diff": 0.0,
+    "named_mean": {
+     "overt_only": 2.7567567567567566,
+     "covert_only": 5.348284960422164,
+     "both": 6.6
+    },
+    "named_mean_diff": -2.591528203665407,
+    "cross_from_overt": 0.4676258992805755,
+    "cross_from_covert": 0.1463963963963964,
+    "direction": {
+     "unknown": 52,
+     "covert_to_overt": 10,
+     "overt_to_covert": 3
+    },
+    "c2o_share": 0.7692307692307693,
+    "solo_share": {
+     "overt_only": 0.12162162162162163,
+     "covert_only": 0.079155672823219,
+     "both": 0.046153846153846156
+    },
+    "solo_diff": 0.042465948798402625,
+    "solo_noacc_share": {
+     "overt_only": 0.24324324324324326,
+     "covert_only": 0.1820580474934037,
+     "both": 0.09230769230769231
+    },
+    "solo_noacc_diff": 0.06118519574983955,
+    "top3": {
+     "overt_only": 0.6041666666666666,
+     "covert_only": 0.4786729857819905,
+     "both": 0.8050847457627118
+    },
+    "hhi": {
+     "overt_only": 0.17491319444444445,
+     "covert_only": 0.12407627861009413,
+     "both": 0.42789428325193907
+    },
+    "top3_diff": 0.1254936808846761,
+    "hhi_diff": 0.05083691583435032,
+    "invest_share": {
+     "overt_only": 0.33783783783783783,
+     "covert_only": 0.22427440633245382,
+     "both": 0.6307692307692307
+    },
+    "invest_diff": 0.113563431505384,
+    "extradition_share": {
+     "overt_only": 0.6842105263157895,
+     "covert_only": 0.6547231270358306,
+     "both": 0.19672131147540983
+    },
+    "extradition_diff": 0.029487399279958915,
+    "state_share_overt_any": 0.2158273381294964,
+    "state_share": {
+     "overt_only": 0.06756756756756757,
+     "covert_only": 0.12401055408970976,
+     "both": 0.38461538461538464
+    },
+    "top_nationalities": {
+     "overt_only": {
+      "Russia": 17.0,
+      "Iran": 8.0,
+      "Ukraine": 4.0,
+      "Canada": 3.5,
+      "Romania": 3.0
+     },
+     "covert_only": {
+      "Russia": 61.5,
+      "Iran": 21.0,
+      "Ukraine": 18.5,
+      "China": 18.0,
+      "Nigeria": 17.5
+     }
+    },
+    "missing": {
+     "age": {
+      "overt_only": 0.02702702702702703,
+      "covert_only": 0.11345646437994723,
+      "both": 0.03076923076923077
+     },
+     "sphere": {
+      "overt_only": 0.013513513513513514,
+      "covert_only": 0.0158311345646438,
+      "both": 0.0
+     },
+     "nationality": {
+      "overt_only": 0.35135135135135137,
+      "covert_only": 0.44327176781002636,
+      "both": 0.09230769230769231
+     },
+     "custody": {
+      "overt_only": 0.20270270270270271,
+      "covert_only": 0.23746701846965698,
+      "both": 0.27692307692307694
+     },
+     "extradition": {
+      "overt_only": 0.22972972972972974,
+      "covert_only": 0.18997361477572558,
+      "both": 0.06153846153846154
+     },
+     "span": {
+      "overt_only": 0.20270270270270271,
+      "covert_only": 0.32189973614775724,
+      "both": 0.18461538461538463
+     }
+    },
+    "invest_each": {
+     "own_malware": {
+      "overt_only": 0.14864864864864866,
+      "covert_only": 0.10817941952506596,
+      "both": 0.4461538461538462
+     },
+     "bought": {
+      "overt_only": 0.013513513513513514,
+      "covert_only": 0.06068601583113457,
+      "both": 0.03076923076923077
+     },
+     "exploited_vuln": {
+      "overt_only": 0.1891891891891892,
+      "covert_only": 0.0870712401055409,
+      "both": 0.18461538461538463
+     },
+     "researched_target": {
+      "overt_only": 0.05405405405405406,
+      "covert_only": 0.002638522427440633,
+      "both": 0.03076923076923077
+     }
+    },
+    "subtypes": {
+     "overt": {
+      "ransomware": 93,
+      "extortion_only": 47
+     },
+     "covert": {
+      "stealer": 68,
+      "market_admin": 40,
+      "access_broker": 36,
+      "other_covert": 156,
+      "card": 76,
+      "bank_trojan": 47,
+      "db_sale": 52,
+      "espionage": 57,
+      "skimming": 5
+     }
+    },
+    "age_quartiles": {
+     "overt_only": [
+      25.25,
+      32.0,
+      37.0
+     ],
+     "covert_only": [
+      27.0,
+      32.0,
+      38.0
+     ],
+     "both": [
+      30.0,
+      34.0,
+      41.0
+     ]
+    },
+    "n_events": 248
+   },
+   "ci": {
+    "span_diff": [
+     -2,
+     0,
+     2000
+    ],
+    "solo_noacc_diff": [
+     -0.049261083743842346,
+     0.1912503191761001,
+     2000
+    ],
+    "age_diff": [
+     -4.0,
+     2,
+     2000
+    ],
+    "fsu_diff": [
+     -0.120507399577167,
+     0.2420634920634921,
+     2000
+    ],
+    "fsu_log_or": [
+     -0.6148877577411145,
+     1.0681902753441743,
+     2000
+    ],
+    "at_large_diff": [
+     -0.23509517067799277,
+     0.08096141682479446,
+     2000
+    ],
+    "event_size_mean_diff": [
+     -1.8494828524768645,
+     -0.323809523809524,
+     2000
+    ],
+    "event_size_median_diff": [
+     -1.0,
+     0.0,
+     2000
+    ],
+    "named_mean_diff": [
+     -4.338480977116383,
+     -0.8711317418213969,
+     2000
+    ],
+    "cross_from_overt": [
+     0.2558139534883721,
+     0.6425531914893617,
+     2000
+    ],
+    "cross_from_covert": [
+     0.06510416666666667,
+     0.2553191489361702,
+     2000
+    ],
+    "c2o_share": [
+     0.25,
+     1.0,
+     1999
+    ],
+    "solo_diff": [
+     -0.032860824742268036,
+     0.13796348578957277,
+     2000
+    ],
+    "top3_diff": [
+     -0.08412790697674422,
+     0.26182637324553804,
+     2000
+    ],
+    "hhi_diff": [
+     -0.040443793639384815,
+     0.19025712937290978,
+     2000
+    ],
+    "invest_diff": [
+     -0.047591801016458546,
+     0.25641350879974634,
+     2000
+    ],
+    "extradition_diff": [
+     -0.1387257715572432,
+     0.2253250773993808,
+     2000
+    ],
+    "state_share_overt_any": [
+     0.06349206349206349,
+     0.3401015228426396,
+     2000
+    ]
+   }
+  },
+  {
+   "label": "人数が最大の事件を除く",
+   "n_people": 621,
+   "point": {
+    "n_overt": 76,
+    "n_covert": 504,
+    "n_both": 41,
+    "age_median": {
+     "overt_only": 32,
+     "covert_only": 33,
+     "both": 33
+    },
+    "age_diff": -1,
+    "span_median": {
+     "overt_only": 1.0,
+     "covert_only": 2.0,
+     "both": 0.5
+    },
+    "span_diff": -1.0,
+    "fsu_share": {
+     "overt_only": 0.33783783783783783,
+     "covert_only": 0.2682926829268293,
+     "both": 0.43902439024390244
+    },
+    "fsu_diff": 0.06954515491100854,
+    "fsu_log_or": 0.3376150938884628,
+    "at_large_share": {
+     "overt_only": 0.13559322033898305,
+     "covert_only": 0.21865889212827988,
+     "both": 0.5714285714285714
+    },
+    "at_large_diff": -0.08306567178929683,
+    "event_n": {
+     "overt": 48,
+     "covert": 237,
+     "mixed": 26
+    },
+    "event_size_mean": {
+     "overt": 1.8125,
+     "covert": 2.5105485232067513,
+     "mixed": 4.230769230769231
+    },
+    "event_size_median": {
+     "overt": 1.0,
+     "covert": 1,
+     "mixed": 2.0
+    },
+    "event_size_mean_diff": -0.6980485232067513,
+    "event_size_median_diff": 0.0,
+    "named_mean": {
+     "overt_only": 2.6710526315789473,
+     "covert_only": 5.0436507936507935,
+     "both": 4.951219512195122
+    },
+    "named_mean_diff": -2.372598162071846,
+    "cross_from_overt": 0.3504273504273504,
+    "cross_from_covert": 0.07522935779816514,
+    "direction": {
+     "unknown": 34,
+     "covert_to_overt": 4,
+     "overt_to_covert": 3
+    },
+    "c2o_share": 0.5714285714285714,
+    "solo_share": {
+     "overt_only": 0.11842105263157894,
+     "covert_only": 0.12103174603174603,
+     "both": 0.07317073170731707
+    },
+    "solo_diff": -0.002610693400167091,
+    "solo_noacc_share": {
+     "overt_only": 0.23684210526315788,
+     "covert_only": 0.20634920634920634,
+     "both": 0.14634146341463414
+    },
+    "solo_noacc_diff": 0.030492898913951544,
+    "top3": {
+     "overt_only": 0.5714285714285714,
+     "covert_only": 0.5879310344827586,
+     "both": 0.7428571428571429
+    },
+    "hhi": {
+     "overt_only": 0.1557684298209079,
+     "covert_only": 0.14080856123662308,
+     "both": 0.2730612244897959
+    },
+    "top3_diff": -0.016502463054187233,
+    "hhi_diff": 0.01495986858428483,
+    "invest_share": {
+     "overt_only": 0.32894736842105265,
+     "covert_only": 0.25793650793650796,
+     "both": 0.5609756097560976
+    },
+    "invest_diff": 0.07101086048454469,
+    "extradition_share": {
+     "overt_only": 0.6964285714285714,
+     "covert_only": 0.629156010230179,
+     "both": 0.2972972972972973
+    },
+    "extradition_diff": 0.06727256119839242,
+    "state_share_overt_any": 0.15384615384615385,
+    "state_share": {
+     "overt_only": 0.07894736842105263,
+     "covert_only": 0.23412698412698413,
+     "both": 0.2926829268292683
+    },
+    "top_nationalities": {
+     "overt_only": {
+      "Russia": 16.0,
+      "Iran": 8.0,
+      "Ukraine": 4.0,
+      "Canada": 3.5,
+      "Romania": 3.0
+     },
+     "covert_only": {
+      "Russia": 83.5,
+      "China": 47.0,
+      "Iran": 40.0,
+      "Ukraine": 18.5,
+      "Nigeria": 17.5
+     }
+    },
+    "missing": {
+     "age": {
+      "overt_only": 0.039473684210526314,
+      "covert_only": 0.1488095238095238,
+      "both": 0.04878048780487805
+     },
+     "sphere": {
+      "overt_only": 0.02631578947368421,
+      "covert_only": 0.023809523809523808,
+      "both": 0.0
+     },
+     "nationality": {
+      "overt_only": 0.35526315789473684,
+      "covert_only": 0.4246031746031746,
+      "both": 0.14634146341463414
+     },
+     "custody": {
+      "overt_only": 0.2236842105263158,
+      "covert_only": 0.3194444444444444,
+      "both": 0.3170731707317073
+     },
+     "extradition": {
+      "overt_only": 0.2631578947368421,
+      "covert_only": 0.22420634920634921,
+      "both": 0.0975609756097561
+     },
+     "span": {
+      "overt_only": 0.21052631578947367,
+      "covert_only": 0.28174603174603174,
+      "both": 0.2682926829268293
+     }
+    },
+    "invest_each": {
+     "own_malware": {
+      "overt_only": 0.14473684210526316,
+      "covert_only": 0.10119047619047619,
+      "both": 0.2926829268292683
+     },
+     "bought": {
+      "overt_only": 0.013157894736842105,
+      "covert_only": 0.06746031746031746,
+      "both": 0.04878048780487805
+     },
+     "exploited_vuln": {
+      "overt_only": 0.18421052631578946,
+      "covert_only": 0.11507936507936507,
+      "both": 0.2682926829268293
+     },
+     "researched_target": {
+      "overt_only": 0.05263157894736842,
+      "covert_only": 0.005952380952380952,
+      "both": 0.04878048780487805
+     }
+    },
+    "subtypes": {
+     "overt": {
+      "ransomware": 71,
+      "extortion_only": 47
+     },
+     "covert": {
+      "stealer": 53,
+      "market_admin": 40,
+      "access_broker": 36,
+      "other_covert": 214,
+      "card": 77,
+      "bank_trojan": 33,
+      "espionage": 128,
+      "db_sale": 52,
+      "skimming": 5
+     }
+    },
+    "age_quartiles": {
+     "overt_only": [
+      25.5,
+      32.0,
+      38.0
+     ],
+     "covert_only": [
+      28.0,
+      33.0,
+      38.0
+     ],
+     "both": [
+      26.0,
+      33.0,
+      37.0
+     ]
+    },
+    "n_events": 311
+   },
+   "ci": {
+    "span_diff": [
+     -2.0,
+     0.0,
+     2000
+    ],
+    "solo_noacc_diff": [
+     -0.08687548681428728,
+     0.16187804517938878,
+     2000
+    ],
+    "age_diff": [
+     -4.0,
+     2,
+     2000
+    ],
+    "fsu_diff": [
+     -0.11973841761075804,
+     0.2678230746058841,
+     2000
+    ],
+    "fsu_log_or": [
+     -0.639115906960136,
+     1.2348520419288378,
+     2000
+    ],
+    "at_large_diff": [
+     -0.23912145982990668,
+     0.07183354728284125,
+     2000
+    ],
+    "event_size_mean_diff": [
+     -1.299373040752351,
+     -0.0005060216577268406,
+     2000
+    ],
+    "event_size_median_diff": [
+     0.0,
+     0.0,
+     2000
+    ],
+    "named_mean_diff": [
+     -3.768630616088243,
+     -0.7689641513170926,
+     2000
+    ],
+    "cross_from_overt": [
+     0.2184873949579832,
+     0.488,
+     2000
+    ],
+    "cross_from_covert": [
+     0.042279411764705885,
+     0.1167192429022082,
+     2000
+    ],
+    "c2o_share": [
+     0.14285714285714285,
+     1.0,
+     1998
+    ],
+    "solo_diff": [
+     -0.08412664833227558,
+     0.09153346653346653,
+     2000
+    ],
+    "top3_diff": [
+     -0.17638888888888893,
+     0.19734748010610087,
+     2000
+    ],
+    "hhi_diff": [
+     -0.07710640054111947,
+     0.15924713750045377,
+     2000
+    ],
+    "invest_diff": [
+     -0.08516974389517573,
+     0.21898514373914724,
+     2000
+    ],
+    "extradition_diff": [
+     -0.11909002590673579,
+     0.24524248004910987,
+     2000
+    ],
+    "state_share_overt_any": [
+     0.058823529411764705,
+     0.27,
+     2000
+    ]
+   }
+  },
+  {
+   "label": "身柄が確保された人だけ",
+   "n_people": 333,
+   "point": {
+    "n_overt": 51,
+    "n_covert": 268,
+    "n_both": 14,
+    "age_median": {
+     "overt_only": 32.5,
+     "covert_only": 31.0,
+     "both": 28.0
+    },
+    "age_diff": 1.5,
+    "span_median": {
+     "overt_only": 1.0,
+     "covert_only": 1,
+     "both": 2.0
+    },
+    "span_diff": 0.0,
+    "fsu_share": {
+     "overt_only": 0.3137254901960784,
+     "covert_only": 0.20306513409961685,
+     "both": 0.35714285714285715
+    },
+    "fsu_diff": 0.11066035609646158,
+    "fsu_log_or": 0.59408507176206,
+    "at_large_share": {
+     "overt_only": 0.0,
+     "covert_only": 0.0,
+     "both": 0.0
+    },
+    "at_large_diff": 0.0,
+    "event_n": {
+     "overt": 37,
+     "covert": 188,
+     "mixed": 14
+    },
+    "event_size_mean": {
+     "overt": 1.5945945945945945,
+     "covert": 2.6382978723404253,
+     "mixed": 3.5714285714285716
+    },
+    "event_size_median": {
+     "overt": 1,
+     "covert": 1.0,
+     "mixed": 1.0
+    },
+    "event_size_mean_diff": -1.0437032777458308,
+    "event_size_median_diff": 0.0,
+    "named_mean": {
+     "overt_only": 2.0392156862745097,
+     "covert_only": 3.3507462686567164,
+     "both": 2.857142857142857
+    },
+    "named_mean_diff": -1.3115305823822068,
+    "cross_from_overt": 0.2153846153846154,
+    "cross_from_covert": 0.04964539007092199,
+    "direction": {
+     "overt_to_covert": 2,
+     "unknown": 11,
+     "covert_to_overt": 1
+    },
+    "c2o_share": 0.3333333333333333,
+    "solo_share": {
+     "overt_only": 0.1568627450980392,
+     "covert_only": 0.19029850746268656,
+     "both": 0.21428571428571427
+    },
+    "solo_diff": -0.03343576236464735,
+    "solo_noacc_share": {
+     "overt_only": 0.27450980392156865,
+     "covert_only": 0.33955223880597013,
+     "both": 0.35714285714285715
+    },
+    "solo_noacc_diff": -0.06504243488440148,
+    "top3": {
+     "overt_only": 0.5185185185185185,
+     "covert_only": 0.43951612903225806,
+     "both": 0.5
+    },
+    "hhi": {
+     "overt_only": 0.1364883401920439,
+     "covert_only": 0.08776664932362123,
+     "both": 0.13500000000000004
+    },
+    "top3_diff": 0.07900238948626043,
+    "hhi_diff": 0.048721690868422665,
+    "invest_share": {
+     "overt_only": 0.2549019607843137,
+     "covert_only": 0.23507462686567165,
+     "both": 0.5714285714285714
+    },
+    "invest_diff": 0.019827333918642054,
+    "extradition_share": {
+     "overt_only": 0.9459459459459459,
+     "covert_only": 0.831858407079646,
+     "both": 0.8333333333333334
+    },
+    "extradition_diff": 0.11408753886629996,
+    "state_share_overt_any": 0.015384615384615385,
+    "state_share": {
+     "overt_only": 0.0,
+     "covert_only": 0.014925373134328358,
+     "both": 0.07142857142857142
+    },
+    "top_nationalities": {
+     "overt_only": {
+      "Russia": 8.0,
+      "Romania": 3.0,
+      "Ukraine": 3.0,
+      "Canada": 2.5,
+      "Latvia": 2.0
+     },
+     "covert_only": {
+      "Russia": 24.0,
+      "Ukraine": 16.0,
+      "Nigeria": 14.5,
+      "Romania": 13.0,
+      "Kosovo": 5.0
+     }
+    },
+    "missing": {
+     "age": {
+      "overt_only": 0.0196078431372549,
+      "covert_only": 0.05223880597014925,
+      "both": 0.0
+     },
+     "sphere": {
+      "overt_only": 0.0,
+      "covert_only": 0.026119402985074626,
+      "both": 0.0
+     },
+     "nationality": {
+      "overt_only": 0.47058823529411764,
+      "covert_only": 0.5373134328358209,
+      "both": 0.2857142857142857
+     },
+     "custody": {
+      "overt_only": 0.0,
+      "covert_only": 0.0,
+      "both": 0.0
+     },
+     "extradition": {
+      "overt_only": 0.27450980392156865,
+      "covert_only": 0.15671641791044777,
+      "both": 0.14285714285714285
+     },
+     "span": {
+      "overt_only": 0.21568627450980393,
+      "covert_only": 0.2574626865671642,
+      "both": 0.14285714285714285
+     }
+    },
+    "invest_each": {
+     "own_malware": {
+      "overt_only": 0.058823529411764705,
+      "covert_only": 0.11567164179104478,
+      "both": 0.2857142857142857
+     },
+     "bought": {
+      "overt_only": 0.0196078431372549,
+      "covert_only": 0.08208955223880597,
+      "both": 0.14285714285714285
+     },
+     "exploited_vuln": {
+      "overt_only": 0.13725490196078433,
+      "covert_only": 0.06343283582089553,
+      "both": 0.21428571428571427
+     },
+     "researched_target": {
+      "overt_only": 0.058823529411764705,
+      "covert_only": 0.0,
+      "both": 0.07142857142857142
+     }
+    },
+    "subtypes": {
+     "overt": {
+      "ransomware": 30,
+      "extortion_only": 36
+     },
+     "covert": {
+      "stealer": 36,
+      "access_broker": 21,
+      "card": 63,
+      "bank_trojan": 19,
+      "market_admin": 28,
+      "espionage": 10,
+      "other_covert": 130,
+      "db_sale": 21,
+      "skimming": 5
+     }
+    },
+    "age_quartiles": {
+     "overt_only": [
+      24.0,
+      32.5,
+      39.0
+     ],
+     "covert_only": [
+      26.0,
+      31.0,
+      36.0
+     ],
+     "both": [
+      21.0,
+      28.0,
+      38.75
+     ]
+    },
+    "n_events": 239
+   },
+   "ci": {
+    "span_diff": [
+     -2,
+     1.0,
+     2000
+    ],
+    "solo_noacc_diff": [
+     -0.21237769840037274,
+     0.10808823529411765,
+     2000
+    ],
+    "age_diff": [
+     -5,
+     4.5,
+     2000
+    ],
+    "fsu_diff": [
+     -0.06890243902439025,
+     0.2983539094650206,
+     2000
+    ],
+    "fsu_log_or": [
+     -0.3945668186456187,
+     1.4844734199392458,
+     2000
+    ],
+    "at_large_diff": [
+     0.0,
+     0.0,
+     2000
+    ],
+    "event_size_mean_diff": [
+     -1.8253539253539255,
+     -0.32754516174205306,
+     2000
+    ],
+    "event_size_median_diff": [
+     0,
+     0.0,
+     2000
+    ],
+    "named_mean_diff": [
+     -2.5012893243940173,
+     -0.23866666666666703,
+     2000
+    ],
+    "cross_from_overt": [
+     0.1076923076923077,
+     0.3389830508474576,
+     2000
+    ],
+    "cross_from_covert": [
+     0.023333333333333334,
+     0.07636363636363637,
+     2000
+    ],
+    "c2o_share": [
+     0.0,
+     1.0,
+     1909
+    ],
+    "solo_diff": [
+     -0.14130781499202552,
+     0.10340714232461048,
+     2000
+    ],
+    "top3_diff": [
+     -0.05974025974025965,
+     0.3196893919452488,
+     2000
+    ],
+    "hhi_diff": [
+     0.0006329687500000042,
+     0.20427254801097394,
+     2000
+    ],
+    "invest_diff": [
+     -0.14056065885334176,
+     0.1740169238427078,
+     2000
+    ],
+    "extradition_diff": [
+     0.006374298827129032,
+     0.19954233409610977,
+     2000
+    ],
+    "state_share_overt_any": [
+     0.0,
+     0.05357142857142857,
+     2000
+    ]
+   }
+  },
+  {
+   "label": "身柄が確保されていない人だけ（手配中・記載なし）",
+   "n_people": 316,
+   "point": {
+    "n_overt": 26,
+    "n_covert": 239,
+    "n_both": 51,
+    "age_median": {
+     "overt_only": 33.0,
+     "covert_only": 35.0,
+     "both": 34
+    },
+    "age_diff": -2.0,
+    "span_median": {
+     "overt_only": 1.0,
+     "covert_only": 2.0,
+     "both": 0
+    },
+    "span_diff": -1.0,
+    "fsu_share": {
+     "overt_only": 0.4166666666666667,
+     "covert_only": 0.3504273504273504,
+     "both": 0.7254901960784313
+    },
+    "fsu_diff": 0.06623931623931628,
+    "fsu_log_or": 0.29159291044378,
+    "at_large_share": {
+     "overt_only": 1.0,
+     "covert_only": 1.0,
+     "both": 1.0
+    },
+    "at_large_diff": 0.0,
+    "event_n": {
+     "overt": 14,
+     "covert": 70,
+     "mixed": 16
+    },
+    "event_size_mean": {
+     "overt": 2.7857142857142856,
+     "covert": 4.057142857142857,
+     "mixed": 7.75
+    },
+    "event_size_median": {
+     "overt": 2.0,
+     "covert": 2.0,
+     "mixed": 2.5
+    },
+    "event_size_mean_diff": -1.2714285714285714,
+    "event_size_median_diff": 0.0,
+    "named_mean": {
+     "overt_only": 4.230769230769231,
+     "covert_only": 7.01673640167364,
+     "both": 7.627450980392157
+    },
+    "named_mean_diff": -2.785967170904409,
+    "cross_from_overt": 0.6623376623376623,
+    "cross_from_covert": 0.17586206896551723,
+    "direction": {
+     "unknown": 41,
+     "covert_to_overt": 9,
+     "overt_to_covert": 1
+    },
+    "c2o_share": 0.9,
+    "solo_share": {
+     "overt_only": 0.038461538461538464,
+     "covert_only": 0.04184100418410042,
+     "both": 0.0
+    },
+    "solo_diff": -0.003379465722561953,
+    "solo_noacc_share": {
+     "overt_only": 0.15384615384615385,
+     "covert_only": 0.05439330543933055,
+     "both": 0.0196078431372549
+    },
+    "solo_noacc_diff": 0.09945284840682331,
+    "top3": {
+     "overt_only": 0.782608695652174,
+     "covert_only": 0.8609467455621302,
+     "both": 0.9285714285714286
+    },
+    "hhi": {
+     "overt_only": 0.2618147448015123,
+     "covert_only": 0.2601799656874759,
+     "both": 0.5549770928779676
+    },
+    "top3_diff": -0.0783380499099563,
+    "hhi_diff": 0.0016347791140363666,
+    "invest_share": {
+     "overt_only": 0.46153846153846156,
+     "covert_only": 0.2803347280334728,
+     "both": 0.6470588235294118
+    },
+    "invest_diff": 0.18120373350498875,
+    "extradition_share": {
+     "overt_only": 0.2,
+     "covert_only": 0.34523809523809523,
+     "both": 0.04081632653061224
+    },
+    "extradition_diff": -0.14523809523809522,
+    "state_share_overt_any": 0.4025974025974026,
+    "state_share": {
+     "overt_only": 0.2692307692307692,
+     "covert_only": 0.4895397489539749,
+     "both": 0.47058823529411764
+    },
+    "top_nationalities": {
+     "overt_only": {
+      "Russia": 9.0,
+      "Iran": 7.0,
+      "North Korea": 2.0,
+      "Brazil": 1.0,
+      "Canada": 1.0
+     },
+     "covert_only": {
+      "Russia": 62.5,
+      "China": 45.0,
+      "Iran": 38.0,
+      "Vietnam": 4.0,
+      "United States": 3.5
+     }
+    },
+    "missing": {
+     "age": {
+      "overt_only": 0.07692307692307693,
+      "covert_only": 0.25523012552301255,
+      "both": 0.0392156862745098
+     },
+     "sphere": {
+      "overt_only": 0.07692307692307693,
+      "covert_only": 0.02092050209205021,
+      "both": 0.0
+     },
+     "nationality": {
+      "overt_only": 0.11538461538461539,
+      "covert_only": 0.2928870292887029,
+      "both": 0.0392156862745098
+     },
+     "custody": {
+      "overt_only": 0.6923076923076923,
+      "covert_only": 0.6861924686192469,
+      "both": 0.35294117647058826
+     },
+     "extradition": {
+      "overt_only": 0.23076923076923078,
+      "covert_only": 0.29707112970711297,
+      "both": 0.0392156862745098
+     },
+     "span": {
+      "overt_only": 0.23076923076923078,
+      "covert_only": 0.3054393305439331,
+      "both": 0.19607843137254902
+     }
+    },
+    "invest_each": {
+     "own_malware": {
+      "overt_only": 0.3076923076923077,
+      "covert_only": 0.08368200836820083,
+      "both": 0.49019607843137253
+     },
+     "bought": {
+      "overt_only": 0.0,
+      "covert_only": 0.0502092050209205,
+      "both": 0.0
+     },
+     "exploited_vuln": {
+      "overt_only": 0.2692307692307692,
+      "covert_only": 0.17154811715481172,
+      "both": 0.17647058823529413
+     },
+     "researched_target": {
+      "overt_only": 0.038461538461538464,
+      "covert_only": 0.012552301255230125,
+      "both": 0.0196078431372549
+     }
+    },
+    "subtypes": {
+     "overt": {
+      "ransomware": 66,
+      "extortion_only": 11
+     },
+     "covert": {
+      "market_admin": 12,
+      "stealer": 35,
+      "access_broker": 15,
+      "other_covert": 85,
+      "card": 14,
+      "bank_trojan": 28,
+      "espionage": 118,
+      "db_sale": 31
+     }
+    },
+    "age_quartiles": {
+     "overt_only": [
+      28.25,
+      33.0,
+      37.75
+     ],
+     "covert_only": [
+      30.0,
+      35.0,
+      39.0
+     ],
+     "both": [
+      30.5,
+      34.0,
+      41.0
+     ]
+    },
+    "n_events": 100
+   },
+   "ci": {
+    "span_diff": [
+     -4.0,
+     1.0,
+     2000
+    ],
+    "solo_noacc_diff": [
+     -0.034013605442176874,
+     0.2985507246376811,
+     2000
+    ],
+    "age_diff": [
+     -6.0,
+     2.0,
+     2000
+    ],
+    "fsu_diff": [
+     -0.2666666666666666,
+     0.3901612903225806,
+     2000
+    ],
+    "fsu_log_or": [
+     -1.2997368590955019,
+     1.6437924359362088,
+     2000
+    ],
+    "at_large_diff": [
+     0.0,
+     0.0,
+     1987
+    ],
+    "event_size_mean_diff": [
+     -3.18,
+     0.583333333333333,
+     2000
+    ],
+    "event_size_median_diff": [
+     -2,
+     0,
+     2000
+    ],
+    "named_mean_diff": [
+     -5.3,
+     -0.268133019114952,
+     2000
+    ],
+    "cross_from_overt": [
+     0.35294117647058826,
+     0.8267716535433071,
+     2000
+    ],
+    "cross_from_covert": [
+     0.05761316872427984,
+     0.32515337423312884,
+     2000
+    ],
+    "c2o_share": [
+     0.3333333333333333,
+     1.0,
+     1990
+    ],
+    "solo_diff": [
+     -0.06808510638297872,
+     0.10871559633027522,
+     2000
+    ],
+    "top3_diff": [
+     -0.24240986717267543,
+     0.1449704142011834,
+     2000
+    ],
+    "hhi_diff": [
+     -0.1512016501242232,
+     0.25370841145784256,
+     2000
+    ],
+    "invest_diff": [
+     -0.08446808510638298,
+     0.4153153153153153,
+     2000
+    ],
+    "extradition_diff": [
+     -0.3666340986809966,
+     0.13705772811918066,
+     2000
+    ],
+    "state_share_overt_any": [
+     0.15555555555555556,
+     0.5487804878048781,
+     2000
+    ]
+   }
+  },
+  {
+   "label": "最初の記録が 2020 年まで",
+   "n_people": 334,
+   "point": {
+    "n_overt": 25,
+    "n_covert": 294,
+    "n_both": 15,
+    "age_median": {
+     "overt_only": 28,
+     "covert_only": 31.0,
+     "both": 34
+    },
+    "age_diff": -3.0,
+    "span_median": {
+     "overt_only": 1.0,
+     "covert_only": 2,
+     "both": 3.5
+    },
+    "span_diff": -1.0,
+    "fsu_share": {
+     "overt_only": 0.12,
+     "covert_only": 0.2777777777777778,
+     "both": 0.2
+    },
+    "fsu_diff": -0.1577777777777778,
+    "fsu_log_or": -0.9090704839006679,
+    "at_large_share": {
+     "overt_only": 0.0,
+     "covert_only": 0.20930232558139536,
+     "both": 0.7777777777777778
+    },
+    "at_large_diff": -0.20930232558139536,
+    "event_n": {
+     "overt": 17,
+     "covert": 139,
+     "mixed": 10
+    },
+    "event_size_mean": {
+     "overt": 1.411764705882353,
+     "covert": 2.6690647482014387,
+     "mixed": 8.1
+    },
+    "event_size_median": {
+     "overt": 1,
+     "covert": 1,
+     "mixed": 2.5
+    },
+    "event_size_mean_diff": -1.2573000423190857,
+    "event_size_median_diff": 0,
+    "named_mean": {
+     "overt_only": 1.68,
+     "covert_only": 5.289115646258503,
+     "both": 6.8
+    },
+    "named_mean_diff": -3.6091156462585037,
+    "cross_from_overt": 0.375,
+    "cross_from_covert": 0.04854368932038835,
+    "direction": {
+     "unknown": 11,
+     "covert_to_overt": 3,
+     "overt_to_covert": 1
+    },
+    "c2o_share": 0.75,
+    "solo_share": {
+     "overt_only": 0.16,
+     "covert_only": 0.14285714285714285,
+     "both": 0.06666666666666667
+    },
+    "solo_diff": 0.017142857142857154,
+    "solo_noacc_share": {
+     "overt_only": 0.36,
+     "covert_only": 0.22789115646258504,
+     "both": 0.06666666666666667
+    },
+    "solo_noacc_diff": 0.13210884353741495,
+    "top3": {
+     "overt_only": 0.6153846153846154,
+     "covert_only": 0.5737179487179487,
+     "both": 0.8571428571428571
+    },
+    "hhi": {
+     "overt_only": 0.1715976331360947,
+     "covert_only": 0.14716880341880342,
+     "both": 0.32653061224489793
+    },
+    "top3_diff": 0.04166666666666674,
+    "hhi_diff": 0.024428829717291267,
+    "invest_share": {
+     "overt_only": 0.12,
+     "covert_only": 0.2585034013605442,
+     "both": 0.5333333333333333
+    },
+    "invest_diff": -0.13850340136054423,
+    "extradition_share": {
+     "overt_only": 0.8095238095238095,
+     "covert_only": 0.6473029045643154,
+     "both": 0.13333333333333333
+    },
+    "extradition_diff": 0.16222090495949415,
+    "state_share_overt_any": 0.15,
+    "state_share": {
+     "overt_only": 0.0,
+     "covert_only": 0.20068027210884354,
+     "both": 0.4
+    },
+    "top_nationalities": {
+     "overt_only": {
+      "Iran": 4.0,
+      "Russia": 2.0,
+      "Romania": 2.0,
+      "Serbia": 1.0,
+      "Syria": 1.0
+     },
+     "covert_only": {
+      "Russia": 48.5,
+      "China": 21.0,
+      "Iran": 20.0,
+      "Ukraine": 13.0,
+      "Romania": 10.0
+     }
+    },
+    "missing": {
+     "age": {
+      "overt_only": 0.0,
+      "covert_only": 0.14965986394557823,
+      "both": 0.0
+     },
+     "sphere": {
+      "overt_only": 0.0,
+      "covert_only": 0.02040816326530612,
+      "both": 0.0
+     },
+     "nationality": {
+      "overt_only": 0.48,
+      "covert_only": 0.46938775510204084,
+      "both": 0.06666666666666667
+     },
+     "custody": {
+      "overt_only": 0.2,
+      "covert_only": 0.2687074829931973,
+      "both": 0.4
+     },
+     "extradition": {
+      "overt_only": 0.16,
+      "covert_only": 0.18027210884353742,
+      "both": 0.0
+     },
+     "span": {
+      "overt_only": 0.28,
+      "covert_only": 0.35034013605442177,
+      "both": 0.6
+     }
+    },
+    "invest_each": {
+     "own_malware": {
+      "overt_only": 0.08,
+      "covert_only": 0.11564625850340136,
+      "both": 0.13333333333333333
+     },
+     "bought": {
+      "overt_only": 0.04,
+      "covert_only": 0.06462585034013606,
+      "both": 0.0
+     },
+     "exploited_vuln": {
+      "overt_only": 0.12,
+      "covert_only": 0.10204081632653061,
+      "both": 0.4
+     },
+     "researched_target": {
+      "overt_only": 0.0,
+      "covert_only": 0.01020408163265306,
+      "both": 0.06666666666666667
+     }
+    },
+    "subtypes": {
+     "overt": {
+      "ransomware": 18,
+      "extortion_only": 22
+     },
+     "covert": {
+      "stealer": 29,
+      "market_admin": 17,
+      "access_broker": 11,
+      "other_covert": 126,
+      "card": 55,
+      "bank_trojan": 27,
+      "espionage": 70,
+      "db_sale": 31,
+      "skimming": 4
+     }
+    },
+    "age_quartiles": {
+     "overt_only": [
+      23.5,
+      28.0,
+      34.0
+     ],
+     "covert_only": [
+      27.0,
+      31.0,
+      36.0
+     ],
+     "both": [
+      29.0,
+      34.0,
+      37.0
+     ]
+    },
+    "n_events": 166
+   },
+   "ci": {
+    "span_diff": [
+     -2.0,
+     1.0,
+     2000
+    ],
+    "solo_noacc_diff": [
+     -0.08295363173411954,
+     0.3836152663218231,
+     2000
+    ],
+    "age_diff": [
+     -6.5,
+     2,
+     2000
+    ],
+    "fsu_diff": [
+     -0.3282051282051282,
+     0.04256965944272445,
+     2000
+    ],
+    "fsu_log_or": [
+     -2.896838184520167,
+     0.30248600609004017,
+     2000
+    ],
+    "at_large_diff": [
+     -0.3181818181818182,
+     -0.10989010989010989,
+     2000
+    ],
+    "event_size_mean_diff": [
+     -2.0555555555555554,
+     -0.5582264957264957,
+     2000
+    ],
+    "event_size_median_diff": [
+     0.0,
+     1.0,
+     2000
+    ],
+    "named_mean_diff": [
+     -5.01590813316477,
+     -2.03359375,
+     2000
+    ],
+    "cross_from_overt": [
+     0.16666666666666666,
+     0.5925925925925926,
+     2000
+    ],
+    "cross_from_covert": [
+     0.01824817518248175,
+     0.08888888888888889,
+     2000
+    ],
+    "c2o_share": [
+     0.0,
+     1.0,
+     1961
+    ],
+    "solo_diff": [
+     -0.13595706618962433,
+     0.1883374689826303,
+     2000
+    ],
+    "top3_diff": [
+     -0.07927927927927936,
+     0.42618492618492615,
+     2000
+    ],
+    "hhi_diff": [
+     -0.05296099479222019,
+     0.31031142449425,
+     2000
+    ],
+    "invest_diff": [
+     -0.28778048121113814,
+     0.06818181818181818,
+     2000
+    ],
+    "extradition_diff": [
+     -0.10165912518853693,
+     0.39989336177019463,
+     2000
+    ],
+    "state_share_overt_any": [
+     0.02702702702702703,
+     0.30952380952380953,
+     2000
+    ]
+   }
+  },
+  {
+   "label": "最初の記録が 2021 年から",
+   "n_people": 315,
+   "point": {
+    "n_overt": 52,
+    "n_covert": 213,
+    "n_both": 50,
+    "age_median": {
+     "overt_only": 34,
+     "covert_only": 35.0,
+     "both": 34.0
+    },
+    "age_diff": -1.0,
+    "span_median": {
+     "overt_only": 0.5,
+     "covert_only": 2.0,
+     "both": 0
+    },
+    "span_diff": -1.5,
+    "fsu_share": {
+     "overt_only": 0.46,
+     "covert_only": 0.26570048309178745,
+     "both": 0.78
+    },
+    "fsu_diff": 0.19429951690821257,
+    "fsu_log_or": 0.8535959917726652,
+    "at_large_share": {
+     "overt_only": 0.20512820512820512,
+     "covert_only": 0.234375,
+     "both": 0.6842105263157895
+    },
+    "at_large_diff": -0.02924679487179488,
+    "event_n": {
+     "overt": 32,
+     "covert": 102,
+     "mixed": 18
+    },
+    "event_size_mean": {
+     "overt": 2.0625,
+     "covert": 2.784313725490196,
+     "mixed": 5
+    },
+    "event_size_median": {
+     "overt": 1.0,
+     "covert": 1.0,
+     "mixed": 1.0
+    },
+    "event_size_mean_diff": -0.721813725490196,
+    "event_size_median_diff": 0.0,
+    "named_mean": {
+     "overt_only": 3.3076923076923075,
+     "covert_only": 4.788732394366197,
+     "both": 6.54
+    },
+    "named_mean_diff": -1.4810400866738895,
+    "cross_from_overt": 0.49019607843137253,
+    "cross_from_covert": 0.19011406844106463,
+    "direction": {
+     "unknown": 41,
+     "covert_to_overt": 7,
+     "overt_to_covert": 2
+    },
+    "c2o_share": 0.7777777777777778,
+    "solo_share": {
+     "overt_only": 0.09615384615384616,
+     "covert_only": 0.0892018779342723,
+     "both": 0.04
+    },
+    "solo_diff": 0.006951968219573862,
+    "solo_noacc_share": {
+     "overt_only": 0.17307692307692307,
+     "covert_only": 0.17370892018779344,
+     "both": 0.1
+    },
+    "solo_noacc_diff": -0.0006319971108703637,
+    "top3": {
+     "overt_only": 0.6216216216216217,
+     "covert_only": 0.6131386861313868,
+     "both": 0.8555555555555556
+    },
+    "hhi": {
+     "overt_only": 0.2008765522279036,
+     "covert_only": 0.14657147423943737,
+     "both": 0.5948148148148149
+    },
+    "top3_diff": 0.008482935490234933,
+    "hhi_diff": 0.05430507798846623,
+    "invest_share": {
+     "overt_only": 0.4230769230769231,
+     "covert_only": 0.2535211267605634,
+     "both": 0.66
+    },
+    "invest_diff": 0.1695557963163597,
+    "extradition_share": {
+     "overt_only": 0.6111111111111112,
+     "covert_only": 0.5882352941176471,
+     "both": 0.21739130434782608
+    },
+    "extradition_diff": 0.022875816993464082,
+    "state_share_overt_any": 0.2549019607843137,
+    "state_share": {
+     "overt_only": 0.1346153846153846,
+     "covert_only": 0.29107981220657275,
+     "both": 0.38
+    },
+    "top_nationalities": {
+     "overt_only": {
+      "Russia": 15.0,
+      "Ukraine": 4.0,
+      "Iran": 4.0,
+      "Canada": 2.5,
+      "North Korea": 2.0
+     },
+     "covert_only": {
+      "Russia": 38.0,
+      "China": 26.0,
+      "Iran": 20.0,
+      "Nigeria": 10.5,
+      "Ukraine": 5.5
+     }
+    },
+    "missing": {
+     "age": {
+      "overt_only": 0.057692307692307696,
+      "covert_only": 0.14553990610328638,
+      "both": 0.04
+     },
+     "sphere": {
+      "overt_only": 0.038461538461538464,
+      "covert_only": 0.028169014084507043,
+      "both": 0.0
+     },
+     "nationality": {
+      "overt_only": 0.28846153846153844,
+      "covert_only": 0.3568075117370892,
+      "both": 0.1
+     },
+     "custody": {
+      "overt_only": 0.25,
+      "covert_only": 0.39906103286384975,
+      "both": 0.24
+     },
+     "extradition": {
+      "overt_only": 0.3076923076923077,
+      "covert_only": 0.28169014084507044,
+      "both": 0.08
+     },
+     "span": {
+      "overt_only": 0.19230769230769232,
+      "covert_only": 0.18309859154929578,
+      "both": 0.06
+     }
+    },
+    "invest_each": {
+     "own_malware": {
+      "overt_only": 0.17307692307692307,
+      "covert_only": 0.07981220657276995,
+      "both": 0.54
+     },
+     "bought": {
+      "overt_only": 0.0,
+      "covert_only": 0.07042253521126761,
+      "both": 0.04
+     },
+     "exploited_vuln": {
+      "overt_only": 0.21153846153846154,
+      "covert_only": 0.13145539906103287,
+      "both": 0.12
+     },
+     "researched_target": {
+      "overt_only": 0.07692307692307693,
+      "covert_only": 0.0,
+      "both": 0.02
+     }
+    },
+    "subtypes": {
+     "overt": {
+      "ransomware": 78,
+      "extortion_only": 25
+     },
+     "covert": {
+      "other_covert": 89,
+      "access_broker": 25,
+      "db_sale": 21,
+      "market_admin": 23,
+      "stealer": 42,
+      "bank_trojan": 20,
+      "card": 22,
+      "espionage": 58,
+      "skimming": 1
+     }
+    },
+    "age_quartiles": {
+     "overt_only": [
+      28.0,
+      34.0,
+      39.5
+     ],
+     "covert_only": [
+      29.0,
+      35.0,
+      39.0
+     ],
+     "both": [
+      30.0,
+      34.0,
+      41.0
+     ]
+    },
+    "n_events": 152
+   },
+   "ci": {
+    "span_diff": [
+     -3.0,
+     1,
+     2000
+    ],
+    "solo_noacc_diff": [
+     -0.12670908352511168,
+     0.13429951690821257,
+     2000
+    ],
+    "age_diff": [
+     -5.0,
+     2.5,
+     2000
+    ],
+    "fsu_diff": [
+     -0.048803827751196155,
+     0.41874705605275553,
+     2000
+    ],
+    "fsu_log_or": [
+     -0.21588838043303787,
+     1.8548782849507677,
+     2000
+    ],
+    "at_large_diff": [
+     -0.2578125,
+     0.19047619047619047,
+     2000
+    ],
+    "event_size_mean_diff": [
+     -1.788965933072053,
+     0.3520408163265305,
+     2000
+    ],
+    "event_size_median_diff": [
+     -1,
+     1,
+     2000
+    ],
+    "named_mean_diff": [
+     -3.416646326580425,
+     0.4316252274105521,
+     2000
+    ],
+    "cross_from_overt": [
+     0.21333333333333335,
+     0.6846153846153846,
+     2000
+    ],
+    "cross_from_covert": [
+     0.06302521008403361,
+     0.335423197492163,
+     2000
+    ],
+    "c2o_share": [
+     0.0,
+     1.0,
+     1956
+    ],
+    "solo_diff": [
+     -0.08511789717819869,
+     0.11130068245684464,
+     2000
+    ],
+    "top3_diff": [
+     -0.1695644689275262,
+     0.22746995994659547,
+     2000
+    ],
+    "hhi_diff": [
+     -0.06933405065789724,
+     0.22851726234303527,
+     2000
+    ],
+    "invest_diff": [
+     -0.02609245214879019,
+     0.36905654717264136,
+     2000
+    ],
+    "extradition_diff": [
+     -0.21184210526315783,
+     0.2777777777777778,
+     2000
+    ],
+    "state_share_overt_any": [
+     0.06382978723404255,
+     0.3937007874015748,
+     2000
+    ]
+   }
+  },
+  {
+   "label": "英語圏の若年層の集団（The Com 系）を除く",
+   "n_people": 646,
+   "point": {
+    "n_overt": 76,
+    "n_covert": 506,
+    "n_both": 64,
+    "age_median": {
+     "overt_only": 33,
+     "covert_only": 33,
+     "both": 34.0
+    },
+    "age_diff": 0,
+    "span_median": {
+     "overt_only": 1,
+     "covert_only": 2.0,
+     "both": 0.0
+    },
+    "span_diff": -1.0,
+    "fsu_share": {
+     "overt_only": 0.33783783783783783,
+     "covert_only": 0.2732793522267207,
+     "both": 0.65625
+    },
+    "fsu_diff": 0.06455848561111716,
+    "fsu_log_or": 0.3124483194310817,
+    "at_large_share": {
+     "overt_only": 0.13793103448275862,
+     "covert_only": 0.21929824561403508,
+     "both": 0.717391304347826
+    },
+    "at_large_diff": -0.08136721113127646,
+    "event_n": {
+     "overt": 47,
+     "covert": 237,
+     "mixed": 26
+    },
+    "event_size_mean": {
+     "overt": 1.8297872340425532,
+     "covert": 2.5105485232067513,
+     "mixed": 5.269230769230769
+    },
+    "event_size_median": {
+     "overt": 1,
+     "covert": 1,
+     "mixed": 2.0
+    },
+    "event_size_mean_diff": -0.6807612891641981,
+    "event_size_median_diff": 0,
+    "named_mean": {
+     "overt_only": 2.8026315789473686,
+     "covert_only": 5.08498023715415,
+     "both": 6.671875
+    },
+    "named_mean_diff": -2.282348658206782,
+    "cross_from_overt": 0.45714285714285713,
+    "cross_from_covert": 0.11228070175438597,
+    "direction": {
+     "unknown": 52,
+     "covert_to_overt": 10,
+     "overt_to_covert": 2
+    },
+    "c2o_share": 0.8333333333333334,
+    "solo_share": {
+     "overt_only": 0.11842105263157894,
+     "covert_only": 0.12055335968379446,
+     "both": 0.046875
+    },
+    "solo_diff": -0.0021323070522155235,
+    "solo_noacc_share": {
+     "overt_only": 0.23684210526315788,
+     "covert_only": 0.20553359683794467,
+     "both": 0.09375
+    },
+    "solo_noacc_diff": 0.03130850842521321,
+    "top3": {
+     "overt_only": 0.5918367346938775,
+     "covert_only": 0.5921501706484642,
+     "both": 0.8189655172413793
+    },
+    "hhi": {
+     "overt_only": 0.16930445647646813,
+     "covert_only": 0.143880534426726,
+     "both": 0.441884661117717
+    },
+    "top3_diff": -0.0003134359545866605,
+    "hhi_diff": 0.025423922049742143,
+    "invest_share": {
+     "overt_only": 0.32894736842105265,
+     "covert_only": 0.25691699604743085,
+     "both": 0.640625
+    },
+    "invest_diff": 0.07203037237362181,
+    "extradition_share": {
+     "overt_only": 0.6842105263157895,
+     "covert_only": 0.6234096692111959,
+     "both": 0.18333333333333332
+    },
+    "extradition_diff": 0.0608008571045936,
+    "state_share_overt_any": 0.22857142857142856,
+    "state_share": {
+     "overt_only": 0.09210526315789473,
+     "covert_only": 0.2391304347826087,
+     "both": 0.390625
+    },
+    "top_nationalities": {
+     "overt_only": {
+      "Russia": 17.0,
+      "Iran": 8.0,
+      "Ukraine": 4.0,
+      "Canada": 3.5,
+      "Romania": 3.0
+     },
+     "covert_only": {
+      "Russia": 86.5,
+      "China": 47.0,
+      "Iran": 40.0,
+      "Ukraine": 18.5,
+      "Nigeria": 17.5
+     }
+    },
+    "missing": {
+     "age": {
+      "overt_only": 0.039473684210526314,
+      "covert_only": 0.1482213438735178,
+      "both": 0.03125
+     },
+     "sphere": {
+      "overt_only": 0.02631578947368421,
+      "covert_only": 0.023715415019762844,
+      "both": 0.0
+     },
+     "nationality": {
+      "overt_only": 0.35526315789473684,
+      "covert_only": 0.4209486166007905,
+      "both": 0.09375
+     },
+     "custody": {
+      "overt_only": 0.23684210526315788,
+      "covert_only": 0.3241106719367589,
+      "both": 0.28125
+     },
+     "extradition": {
+      "overt_only": 0.25,
+      "covert_only": 0.22332015810276679,
+      "both": 0.0625
+     },
+     "span": {
+      "overt_only": 0.2236842105263158,
+      "covert_only": 0.28063241106719367,
+      "both": 0.1875
+     }
+    },
+    "invest_each": {
+     "own_malware": {
+      "overt_only": 0.14473684210526316,
+      "covert_only": 0.1007905138339921,
+      "both": 0.453125
+     },
+     "bought": {
+      "overt_only": 0.013157894736842105,
+      "covert_only": 0.06719367588932806,
+      "both": 0.03125
+     },
+     "exploited_vuln": {
+      "overt_only": 0.18421052631578946,
+      "covert_only": 0.11462450592885376,
+      "both": 0.1875
+     },
+     "researched_target": {
+      "overt_only": 0.05263157894736842,
+      "covert_only": 0.005928853754940711,
+      "both": 0.03125
+     }
+    },
+    "subtypes": {
+     "overt": {
+      "ransomware": 95,
+      "extortion_only": 46
+     },
+     "covert": {
+      "stealer": 71,
+      "market_admin": 40,
+      "access_broker": 36,
+      "other_covert": 213,
+      "card": 77,
+      "bank_trojan": 47,
+      "espionage": 128,
+      "db_sale": 52,
+      "skimming": 5
+     }
+    },
+    "age_quartiles": {
+     "overt_only": [
+      26.0,
+      33.0,
+      38.0
+     ],
+     "covert_only": [
+      28.0,
+      33.0,
+      38.0
+     ],
+     "both": [
+      30.0,
+      34.0,
+      41.0
+     ]
+    },
+    "n_events": 310
+   },
+   "ci": {
+    "span_diff": [
+     -2.0,
+     0.0,
+     2000
+    ],
+    "solo_noacc_diff": [
+     -0.08552631578947367,
+     0.16405460060667343,
+     2000
+    ],
+    "age_diff": [
+     -4.0,
+     2.0,
+     2000
+    ],
+    "fsu_diff": [
+     -0.11660130718954248,
+     0.24845238095238098,
+     2000
+    ],
+    "fsu_log_or": [
+     -0.6339171716801694,
+     1.1320966593187929,
+     2000
+    ],
+    "at_large_diff": [
+     -0.2363045109647294,
+     0.0744092508798391,
+     2000
+    ],
+    "event_size_mean_diff": [
+     -1.3326446280991737,
+     0.0011709601873537423,
+     2000
+    ],
+    "event_size_median_diff": [
+     0.0,
+     0.5,
+     2000
+    ],
+    "named_mean_diff": [
+     -3.7495467495467496,
+     -0.6968155683325961,
+     2000
+    ],
+    "cross_from_overt": [
+     0.23770491803278687,
+     0.6339869281045751,
+     2000
+    ],
+    "cross_from_covert": [
+     0.047058823529411764,
+     0.20184899845916796,
+     2000
+    ],
+    "c2o_share": [
+     0.3333333333333333,
+     1.0,
+     1998
+    ],
+    "solo_diff": [
+     -0.083298883836296,
+     0.09267023837254446,
+     2000
+    ],
+    "top3_diff": [
+     -0.1654482351203661,
+     0.20691711389385814,
+     2000
+    ],
+    "hhi_diff": [
+     -0.06745831333268117,
+     0.17263711765809725,
+     2000
+    ],
+    "invest_diff": [
+     -0.08159481795845433,
+     0.2124468731026108,
+     2000
+    ],
+    "extradition_diff": [
+     -0.1154461698170337,
+     0.2357808592862014,
+     2000
+    ],
+    "state_share_overt_any": [
+     0.07936507936507936,
+     0.35678391959798994,
+     2000
+    ]
+   }
+  },
+  {
+   "label": "隠密型から bank_trojan を除く",
+   "n_people": 623,
+   "point": {
+    "n_overt": 87,
+    "n_covert": 481,
+    "n_both": 55,
+    "age_median": {
+     "overt_only": 33.0,
+     "covert_only": 33.0,
+     "both": 34
+    },
+    "age_diff": 0.0,
+    "span_median": {
+     "overt_only": 1,
+     "covert_only": 2,
+     "both": 0.0
+    },
+    "span_diff": -1,
+    "fsu_share": {
+     "overt_only": 0.4235294117647059,
+     "covert_only": 0.24093816631130063,
+     "both": 0.5818181818181818
+    },
+    "fsu_diff": 0.18259124545340524,
+    "fsu_log_or": 0.8398709939466945,
+    "at_large_share": {
+     "overt_only": 0.1875,
+     "covert_only": 0.2111801242236025,
+     "both": 0.6904761904761905
+    },
+    "at_large_diff": -0.023680124223602494,
+    "event_n": {
+     "overt": 48,
+     "covert": 231,
+     "mixed": 27
+    },
+    "event_size_mean": {
+     "overt": 1.8125,
+     "covert": 2.5324675324675323,
+     "mixed": 5.148148148148148
+    },
+    "event_size_median": {
+     "overt": 1.0,
+     "covert": 1,
+     "mixed": 2
+    },
+    "event_size_mean_diff": -0.7199675324675323,
+    "event_size_median_diff": 0.0,
+    "named_mean": {
+     "overt_only": 3.6091954022988504,
+     "covert_only": 4.962577962577963,
+     "both": 5.9818181818181815
+    },
+    "named_mean_diff": -1.3533825602791123,
+    "cross_from_overt": 0.3873239436619718,
+    "cross_from_covert": 0.10261194029850747,
+    "direction": {
+     "covert_to_overt": 7,
+     "unknown": 46,
+     "overt_to_covert": 2
+    },
+    "c2o_share": 0.7777777777777778,
+    "solo_share": {
+     "overt_only": 0.10344827586206896,
+     "covert_only": 0.12681912681912683,
+     "both": 0.05454545454545454
+    },
+    "solo_diff": -0.023370850957057862,
+    "solo_noacc_share": {
+     "overt_only": 0.20689655172413793,
+     "covert_only": 0.20997920997921,
+     "both": 0.10909090909090909
+    },
+    "solo_noacc_diff": -0.0030826582550720627,
+    "top3": {
+     "overt_only": 0.6333333333333333,
+     "covert_only": 0.5915750915750916,
+     "both": 0.7857142857142857
+    },
+    "hhi": {
+     "overt_only": 0.22194444444444447,
+     "covert_only": 0.1377584564397751,
+     "both": 0.37255310287380256
+    },
+    "top3_diff": 0.04175824175824172,
+    "hhi_diff": 0.08418598800466937,
+    "invest_share": {
+     "overt_only": 0.3563218390804598,
+     "covert_only": 0.2515592515592516,
+     "both": 0.6363636363636364
+    },
+    "invest_diff": 0.1047625875212082,
+    "extradition_share": {
+     "overt_only": 0.5970149253731343,
+     "covert_only": 0.6487935656836461,
+     "both": 0.21568627450980393
+    },
+    "extradition_diff": -0.051778640310511825,
+    "state_share_overt_any": 0.22535211267605634,
+    "state_share": {
+     "overt_only": 0.1724137931034483,
+     "covert_only": 0.24324324324324326,
+     "both": 0.3090909090909091
+    },
+    "top_nationalities": {
+     "overt_only": {
+      "Russia": 26.0,
+      "Iran": 8.0,
+      "Ukraine": 4.0,
+      "Canada": 3.5,
+      "Romania": 3.0
+     },
+     "covert_only": {
+      "Russia": 74.5,
+      "China": 47.0,
+      "Iran": 40.0,
+      "Nigeria": 17.5,
+      "Ukraine": 15.5
+     }
+    },
+    "missing": {
+     "age": {
+      "overt_only": 0.034482758620689655,
+      "covert_only": 0.14760914760914762,
+      "both": 0.03636363636363636
+     },
+     "sphere": {
+      "overt_only": 0.022988505747126436,
+      "covert_only": 0.02494802494802495,
+      "both": 0.0
+     },
+     "nationality": {
+      "overt_only": 0.3103448275862069,
+      "covert_only": 0.43243243243243246,
+      "both": 0.10909090909090909
+     },
+     "custody": {
+      "overt_only": 0.26436781609195403,
+      "covert_only": 0.3305613305613306,
+      "both": 0.23636363636363636
+     },
+     "extradition": {
+      "overt_only": 0.22988505747126436,
+      "covert_only": 0.22453222453222454,
+      "both": 0.07272727272727272
+     },
+     "span": {
+      "overt_only": 0.20689655172413793,
+      "covert_only": 0.2661122661122661,
+      "both": 0.2
+     }
+    },
+    "invest_each": {
+     "own_malware": {
+      "overt_only": 0.19540229885057472,
+      "covert_only": 0.09147609147609148,
+      "both": 0.41818181818181815
+     },
+     "bought": {
+      "overt_only": 0.011494252873563218,
+      "covert_only": 0.06652806652806653,
+      "both": 0.03636363636363636
+     },
+     "exploited_vuln": {
+      "overt_only": 0.1724137931034483,
+      "covert_only": 0.12058212058212059,
+      "both": 0.2
+     },
+     "researched_target": {
+      "overt_only": 0.04597701149425287,
+      "covert_only": 0.006237006237006237,
+      "both": 0.03636363636363636
+     }
+    },
+    "subtypes": {
+     "overt": {
+      "ransomware": 96,
+      "extortion_only": 47
+     },
+     "covert": {
+      "stealer": 71,
+      "market_admin": 40,
+      "access_broker": 36,
+      "other_covert": 215,
+      "card": 77,
+      "bank_trojan": 11,
+      "espionage": 128,
+      "db_sale": 52,
+      "skimming": 5
+     }
+    },
+    "age_quartiles": {
+     "overt_only": [
+      27.0,
+      33.0,
+      38.75
+     ],
+     "covert_only": [
+      27.0,
+      33.0,
+      38.0
+     ],
+     "both": [
+      28.0,
+      34.0,
+      39.0
+     ]
+    },
+    "n_events": 306
+   },
+   "ci": {
+    "span_diff": [
+     -2.0,
+     0.0,
+     2000
+    ],
+    "solo_noacc_diff": [
+     -0.11256874186642037,
+     0.12358757062146891,
+     2000
+    ],
+    "age_diff": [
+     -3,
+     3.0,
+     2000
+    ],
+    "fsu_diff": [
+     -0.03376190008833055,
+     0.37684740334019673,
+     2000
+    ],
+    "fsu_log_or": [
+     -0.17424674322871203,
+     1.7237275406968358,
+     2000
+    ],
+    "at_large_diff": [
+     -0.1866899665064803,
+     0.14007954043305346,
+     2000
+    ],
+    "event_size_mean_diff": [
+     -1.3971007206301322,
+     0.012987012987013102,
+     2000
+    ],
+    "event_size_median_diff": [
+     0.0,
+     0.5,
+     2000
+    ],
+    "named_mean_diff": [
+     -3.2732534105002067,
+     0.4358337929766498,
+     2000
+    ],
+    "cross_from_overt": [
+     0.21052631578947367,
+     0.5248618784530387,
+     2000
+    ],
+    "cross_from_covert": [
+     0.04417670682730924,
+     0.18085106382978725,
+     2000
+    ],
+    "c2o_share": [
+     0.3333333333333333,
+     1.0,
+     1999
+    ],
+    "solo_diff": [
+     -0.10330202382105161,
+     0.06161437246963562,
+     2000
+    ],
+    "top3_diff": [
+     -0.12112282878411906,
+     0.24325722983257225,
+     2000
+    ],
+    "hhi_diff": [
+     -0.045609397212163255,
+     0.2376267439951087,
+     2000
+    ],
+    "invest_diff": [
+     -0.036919831223628685,
+     0.23816217815921872,
+     2000
+    ],
+    "extradition_diff": [
+     -0.23885448916408675,
+     0.16602748481943108,
+     2000
+    ],
+    "state_share_overt_any": [
+     0.08108108108108109,
+     0.34806629834254144,
+     2000
+    ]
+   }
+  },
+  {
+   "label": "隠密型から espionage を除く",
+   "n_people": 556,
+   "point": {
+    "n_overt": 79,
+    "n_covert": 414,
+    "n_both": 63,
+    "age_median": {
+     "overt_only": 32,
+     "covert_only": 32,
+     "both": 34.0
+    },
+    "age_diff": 0,
+    "span_median": {
+     "overt_only": 1,
+     "covert_only": 2,
+     "both": 0.0
+    },
+    "span_diff": -1,
+    "fsu_share": {
+     "overt_only": 0.33766233766233766,
+     "covert_only": 0.25925925925925924,
+     "both": 0.6666666666666666
+    },
+    "fsu_diff": 0.07840307840307842,
+    "fsu_log_or": 0.38229972638162707,
+    "at_large_share": {
+     "overt_only": 0.15,
+     "covert_only": 0.17142857142857143,
+     "both": 0.6956521739130435
+    },
+    "at_large_diff": -0.021428571428571436,
+    "event_n": {
+     "overt": 50,
+     "covert": 219,
+     "mixed": 25
+    },
+    "event_size_mean": {
+     "overt": 1.82,
+     "covert": 2.470319634703196,
+     "mixed": 5.4
+    },
+    "event_size_median": {
+     "overt": 1.0,
+     "covert": 1,
+     "mixed": 2
+    },
+    "event_size_mean_diff": -0.6503196347031961,
+    "event_size_median_diff": 0.0,
+    "named_mean": {
+     "overt_only": 2.759493670886076,
+     "covert_only": 4.6980676328502415,
+     "both": 6.746031746031746
+    },
+    "named_mean_diff": -1.9385739619641655,
+    "cross_from_overt": 0.44366197183098594,
+    "cross_from_covert": 0.1320754716981132,
+    "direction": {
+     "unknown": 51,
+     "covert_to_overt": 9,
+     "overt_to_covert": 3
+    },
+    "c2o_share": 0.75,
+    "solo_share": {
+     "overt_only": 0.11392405063291139,
+     "covert_only": 0.14251207729468598,
+     "both": 0.047619047619047616
+    },
+    "solo_diff": -0.028588026661774596,
+    "solo_noacc_share": {
+     "overt_only": 0.22784810126582278,
+     "covert_only": 0.2463768115942029,
+     "both": 0.09523809523809523
+    },
+    "solo_noacc_diff": -0.018528710328380132,
+    "top3": {
+     "overt_only": 0.5576923076923077,
+     "covert_only": 0.4976076555023924,
+     "both": 0.8333333333333334
+    },
+    "hhi": {
+     "overt_only": 0.15347633136094677,
+     "covert_only": 0.11771708523156522,
+     "both": 0.4578331794398277
+    },
+    "top3_diff": 0.06008465218991532,
+    "hhi_diff": 0.03575924612938154,
+    "invest_share": {
+     "overt_only": 0.3291139240506329,
+     "covert_only": 0.21980676328502416,
+     "both": 0.6349206349206349
+    },
+    "invest_diff": 0.10930716076560873,
+    "extradition_share": {
+     "overt_only": 0.6724137931034483,
+     "covert_only": 0.6938775510204082,
+     "both": 0.2
+    },
+    "extradition_diff": -0.02146375791695987,
+    "state_share_overt_any": 0.22535211267605634,
+    "state_share": {
+     "overt_only": 0.11392405063291139,
+     "covert_only": 0.08695652173913043,
+     "both": 0.36507936507936506
+    },
+    "top_nationalities": {
+     "overt_only": {
+      "Russia": 17.0,
+      "Iran": 8.0,
+      "Ukraine": 4.0,
+      "Canada": 3.5,
+      "Romania": 3.0
+     },
+     "covert_only": {
+      "Russia": 56.5,
+      "Iran": 29.0,
+      "Ukraine": 18.5,
+      "Nigeria": 17.5,
+      "Romania": 13.0
+     }
+    },
+    "missing": {
+     "age": {
+      "overt_only": 0.05063291139240506,
+      "covert_only": 0.09420289855072464,
+      "both": 0.015873015873015872
+     },
+     "sphere": {
+      "overt_only": 0.02531645569620253,
+      "covert_only": 0.021739130434782608,
+      "both": 0.0
+     },
+     "nationality": {
+      "overt_only": 0.34177215189873417,
+      "covert_only": 0.49516908212560384,
+      "both": 0.09523809523809523
+     },
+     "custody": {
+      "overt_only": 0.24050632911392406,
+      "covert_only": 0.2391304347826087,
+      "both": 0.2698412698412698
+     },
+     "extradition": {
+      "overt_only": 0.26582278481012656,
+      "covert_only": 0.17149758454106281,
+      "both": 0.047619047619047616
+     },
+     "span": {
+      "overt_only": 0.22784810126582278,
+      "covert_only": 0.3164251207729469,
+      "both": 0.1746031746031746
+     }
+    },
+    "invest_each": {
+     "own_malware": {
+      "overt_only": 0.13924050632911392,
+      "covert_only": 0.09903381642512077,
+      "both": 0.4603174603174603
+     },
+     "bought": {
+      "overt_only": 0.012658227848101266,
+      "covert_only": 0.07004830917874397,
+      "both": 0.031746031746031744
+     },
+     "exploited_vuln": {
+      "overt_only": 0.189873417721519,
+      "covert_only": 0.07246376811594203,
+      "both": 0.1746031746031746
+     },
+     "researched_target": {
+      "overt_only": 0.05063291139240506,
+      "covert_only": 0.0024154589371980675,
+      "both": 0.031746031746031744
+     }
+    },
+    "subtypes": {
+     "overt": {
+      "ransomware": 96,
+      "extortion_only": 47
+     },
+     "covert": {
+      "stealer": 71,
+      "market_admin": 40,
+      "access_broker": 36,
+      "other_covert": 215,
+      "card": 77,
+      "bank_trojan": 47,
+      "db_sale": 52,
+      "espionage": 33,
+      "skimming": 5
+     }
+    },
+    "age_quartiles": {
+     "overt_only": [
+      26.0,
+      32.0,
+      38.0
+     ],
+     "covert_only": [
+      27.0,
+      32.0,
+      37.0
+     ],
+     "both": [
+      30.0,
+      34.0,
+      41.0
+     ]
+    },
+    "n_events": 294
+   },
+   "ci": {
+    "span_diff": [
+     -2.0,
+     1.0,
+     2000
+    ],
+    "solo_noacc_diff": [
+     -0.13253856942496495,
+     0.10930679238693908,
+     2000
+    ],
+    "age_diff": [
+     -4,
+     3,
+     2000
+    ],
+    "fsu_diff": [
+     -0.09991638795986621,
+     0.2599009900990099,
+     2000
+    ],
+    "fsu_log_or": [
+     -0.5496435282194845,
+     1.1721945938234646,
+     2000
+    ],
+    "at_large_diff": [
+     -0.16770857012957488,
+     0.11200576853743541,
+     2000
+    ],
+    "event_size_mean_diff": [
+     -1.2967897701868907,
+     -0.00264550264550234,
+     2000
+    ],
+    "event_size_median_diff": [
+     0.0,
+     0,
+     2000
+    ],
+    "named_mean_diff": [
+     -3.546283783783784,
+     -0.41383967156439017,
+     2000
+    ],
+    "cross_from_overt": [
+     0.22916666666666666,
+     0.6186046511627907,
+     2000
+    ],
+    "cross_from_covert": [
+     0.05454545454545454,
+     0.23177570093457944,
+     2000
+    ],
+    "c2o_share": [
+     0.2,
+     1.0,
+     1997
+    ],
+    "solo_diff": [
+     -0.10751173708920189,
+     0.060406091370558385,
+     2000
+    ],
+    "top3_diff": [
+     -0.10148383677795436,
+     0.23562354356160264,
+     2000
+    ],
+    "hhi_diff": [
+     -0.03988745314778952,
+     0.16087242691770642,
+     2000
+    ],
+    "invest_diff": [
+     -0.031998777506112464,
+     0.2553983422205797,
+     2000
+    ],
+    "extradition_diff": [
+     -0.19588819588819595,
+     0.15384615384615374,
+     2000
+    ],
+    "state_share_overt_any": [
+     0.0782608695652174,
+     0.34532374100719426,
+     2000
+    ]
+   }
+  },
+  {
+   "label": "対峙型を ransomware だけにする",
+   "n_people": 619,
+   "point": {
+    "n_overt": 47,
+    "n_covert": 523,
+    "n_both": 49,
+    "age_median": {
+     "overt_only": 34,
+     "covert_only": 32,
+     "both": 35.5
+    },
+    "age_diff": 2,
+    "span_median": {
+     "overt_only": 1,
+     "covert_only": 2.0,
+     "both": 0.0
+    },
+    "span_diff": -1.0,
+    "fsu_share": {
+     "overt_only": 0.5333333333333333,
+     "covert_only": 0.26614481409001955,
+     "both": 0.8367346938775511
+    },
+    "fsu_diff": 0.26718851924331377,
+    "fsu_log_or": 1.1425540389962392,
+    "at_large_share": {
+     "overt_only": 0.22580645161290322,
+     "covert_only": 0.22253521126760564,
+     "both": 0.8285714285714286
+    },
+    "at_large_diff": 0.003271240345297577,
+    "event_n": {
+     "overt": 26,
+     "covert": 251,
+     "mixed": 13
+    },
+    "event_size_mean": {
+     "overt": 2.269230769230769,
+     "covert": 2.557768924302789,
+     "mixed": 7.076923076923077
+    },
+    "event_size_median": {
+     "overt": 1.0,
+     "covert": 1,
+     "mixed": 2
+    },
+    "event_size_mean_diff": -0.28853815507201963,
+    "event_size_median_diff": 0.0,
+    "named_mean": {
+     "overt_only": 3.5531914893617023,
+     "covert_only": 5.009560229445507,
+     "both": 7.836734693877551
+    },
+    "named_mean_diff": -1.4563687400838043,
+    "cross_from_overt": 0.5104166666666666,
+    "cross_from_covert": 0.08566433566433566,
+    "direction": {
+     "unknown": 40,
+     "covert_to_overt": 7,
+     "overt_to_covert": 2
+    },
+    "c2o_share": 0.7777777777777778,
+    "solo_share": {
+     "overt_only": 0.0,
+     "covert_only": 0.12237093690248566,
+     "both": 0.0
+    },
+    "solo_diff": -0.12237093690248566,
+    "solo_noacc_share": {
+     "overt_only": 0.10638297872340426,
+     "covert_only": 0.20650095602294455,
+     "both": 0.04081632653061224
+    },
+    "solo_noacc_diff": -0.10011797729954029,
+    "top3": {
+     "overt_only": 0.7000000000000001,
+     "covert_only": 0.5891089108910891,
+     "both": 0.9081632653061225
+    },
+    "hhi": {
+     "overt_only": 0.22375000000000003,
+     "covert_only": 0.14061802219825942,
+     "both": 0.5733027905039567
+    },
+    "top3_diff": 0.11089108910891099,
+    "hhi_diff": 0.08313197780174061,
+    "invest_share": {
+     "overt_only": 0.425531914893617,
+     "covert_only": 0.26003824091778205,
+     "both": 0.7142857142857143
+    },
+    "invest_diff": 0.16549367397583498,
+    "extradition_share": {
+     "overt_only": 0.4375,
+     "covert_only": 0.6259168704156479,
+     "both": 0.043478260869565216
+    },
+    "extradition_diff": -0.18841687041564792,
+    "state_share_overt_any": 0.28125,
+    "state_share": {
+     "overt_only": 0.14893617021276595,
+     "covert_only": 0.24091778202676864,
+     "both": 0.40816326530612246
+    },
+    "top_nationalities": {
+     "overt_only": {
+      "Russia": 16.0,
+      "Iran": 8.0,
+      "Ukraine": 4.0,
+      "Romania": 3.0,
+      "Latvia": 2.0
+     },
+     "covert_only": {
+      "Russia": 87.5,
+      "China": 49.0,
+      "Iran": 42.0,
+      "Ukraine": 18.5,
+      "Nigeria": 17.5
+     }
+    },
+    "missing": {
+     "age": {
+      "overt_only": 0.0425531914893617,
+      "covert_only": 0.14531548757170173,
+      "both": 0.02040816326530612
+     },
+     "sphere": {
+      "overt_only": 0.0425531914893617,
+      "covert_only": 0.022944550669216062,
+      "both": 0.0
+     },
+     "nationality": {
+      "overt_only": 0.14893617021276595,
+      "covert_only": 0.42065009560229444,
+      "both": 0.0
+     },
+     "custody": {
+      "overt_only": 0.3404255319148936,
+      "covert_only": 0.32122370936902483,
+      "both": 0.2857142857142857
+     },
+     "extradition": {
+      "overt_only": 0.3191489361702128,
+      "covert_only": 0.2179732313575526,
+      "both": 0.061224489795918366
+     },
+     "span": {
+      "overt_only": 0.1702127659574468,
+      "covert_only": 0.27724665391969405,
+      "both": 0.1836734693877551
+     }
+    },
+    "invest_each": {
+     "own_malware": {
+      "overt_only": 0.23404255319148937,
+      "covert_only": 0.0994263862332696,
+      "both": 0.5714285714285714
+     },
+     "bought": {
+      "overt_only": 0.02127659574468085,
+      "covert_only": 0.06883365200764818,
+      "both": 0.0
+     },
+     "exploited_vuln": {
+      "overt_only": 0.19148936170212766,
+      "covert_only": 0.11663479923518165,
+      "both": 0.1836734693877551
+     },
+     "researched_target": {
+      "overt_only": 0.0851063829787234,
+      "covert_only": 0.0076481835564053535,
+      "both": 0.02040816326530612
+     }
+    },
+    "subtypes": {
+     "overt": {
+      "ransomware": 96,
+      "extortion_only": 1
+     },
+     "covert": {
+      "stealer": 71,
+      "market_admin": 40,
+      "access_broker": 36,
+      "other_covert": 215,
+      "card": 77,
+      "bank_trojan": 47,
+      "espionage": 128,
+      "db_sale": 52,
+      "skimming": 5
+     }
+    },
+    "age_quartiles": {
+     "overt_only": [
+      28.5,
+      34.0,
+      38.5
+     ],
+     "covert_only": [
+      27.0,
+      32.0,
+      38.0
+     ],
+     "both": [
+      32.25,
+      35.5,
+      41.0
+     ]
+    },
+    "n_events": 290
+   },
+   "ci": {
+    "span_diff": [
+     -2.0,
+     1,
+     2000
+    ],
+    "solo_noacc_diff": [
+     -0.20038910505836577,
+     0.027594401901241072,
+     2000
+    ],
+    "age_diff": [
+     -2.0,
+     4,
+     2000
+    ],
+    "fsu_diff": [
+     0.00830564784053156,
+     0.49895697522816174,
+     2000
+    ],
+    "fsu_log_or": [
+     0.0665464285453889,
+     2.2030382986656405,
+     2000
+    ],
+    "at_large_diff": [
+     -0.2119539504809967,
+     0.20340501792114696,
+     2000
+    ],
+    "event_size_mean_diff": [
+     -1.18359375,
+     0.7187692307692308,
+     2000
+    ],
+    "event_size_median_diff": [
+     0.0,
+     1,
+     2000
+    ],
+    "named_mean_diff": [
+     -3.3009630818619584,
+     0.28120851269260205,
+     2000
+    ],
+    "cross_from_overt": [
+     0.1875,
+     0.7236180904522613,
+     2000
+    ],
+    "cross_from_covert": [
+     0.02145214521452145,
+     0.1683748169838946,
+     2000
+    ],
+    "c2o_share": [
+     0.0,
+     1.0,
+     1962
+    ],
+    "solo_diff": [
+     -0.16267942583732056,
+     -0.0900735294117647,
+     2000
+    ],
+    "top3_diff": [
+     -0.04243748256948965,
+     0.3112244897959183,
+     2000
+    ],
+    "hhi_diff": [
+     -0.017554996736668327,
+     0.24681590248333674,
+     2000
+    ],
+    "invest_diff": [
+     -0.04048341965827229,
+     0.33775748061462346,
+     2000
+    ],
+    "extradition_diff": [
+     -0.41396715864800965,
+     0.06373626373626373,
+     2000
+    ],
+    "state_share_overt_any": [
+     0.06944444444444445,
+     0.4380952380952381,
+     2000
+    ]
+   }
+  },
+  {
+   "label": "被害者が個人の人を除く",
+   "n_people": 635,
+   "point": {
+    "n_overt": 64,
+    "n_covert": 507,
+    "n_both": 64,
+    "age_median": {
+     "overt_only": 33.0,
+     "covert_only": 33.0,
+     "both": 34.0
+    },
+    "age_diff": 0.0,
+    "span_median": {
+     "overt_only": 0,
+     "covert_only": 2,
+     "both": 0.0
+    },
+    "span_diff": -2,
+    "fsu_share": {
+     "overt_only": 0.2698412698412698,
+     "covert_only": 0.2727272727272727,
+     "both": 0.65625
+    },
+    "fsu_diff": -0.002886002886002881,
+    "fsu_log_or": 0.0012688847414060226,
+    "at_large_share": {
+     "overt_only": 0.0851063829787234,
+     "covert_only": 0.21865889212827988,
+     "both": 0.717391304347826
+    },
+    "at_large_diff": -0.13355250914955646,
+    "event_n": {
+     "overt": 42,
+     "covert": 237,
+     "mixed": 26
+    },
+    "event_size_mean": {
+     "overt": 1.7857142857142858,
+     "covert": 2.5105485232067513,
+     "mixed": 5.3076923076923075
+    },
+    "event_size_median": {
+     "overt": 1.0,
+     "covert": 1,
+     "mixed": 2.0
+    },
+    "event_size_mean_diff": -0.7248342374924654,
+    "event_size_median_diff": 0.0,
+    "named_mean": {
+     "overt_only": 2.46875,
+     "covert_only": 5.0788954635108485,
+     "both": 6.6875
+    },
+    "named_mean_diff": -2.6101454635108485,
+    "cross_from_overt": 0.5,
+    "cross_from_covert": 0.11208406304728546,
+    "direction": {
+     "unknown": 51,
+     "covert_to_overt": 10,
+     "overt_to_covert": 3
+    },
+    "c2o_share": 0.7692307692307693,
+    "solo_share": {
+     "overt_only": 0.109375,
+     "covert_only": 0.1203155818540434,
+     "both": 0.03125
+    },
+    "solo_diff": -0.010940581854043396,
+    "solo_noacc_share": {
+     "overt_only": 0.21875,
+     "covert_only": 0.20512820512820512,
+     "both": 0.078125
+    },
+    "solo_noacc_diff": 0.013621794871794879,
+    "top3": {
+     "overt_only": 0.5365853658536586,
+     "covert_only": 0.5921501706484642,
+     "both": 0.8050847457627118
+    },
+    "hhi": {
+     "overt_only": 0.12581796549672813,
+     "covert_only": 0.143880534426726,
+     "both": 0.42789428325193907
+    },
+    "top3_diff": -0.05556480479480563,
+    "hhi_diff": -0.018062568929997858,
+    "invest_share": {
+     "overt_only": 0.296875,
+     "covert_only": 0.2564102564102564,
+     "both": 0.625
+    },
+    "invest_diff": 0.04046474358974361,
+    "extradition_share": {
+     "overt_only": 0.7083333333333334,
+     "covert_only": 0.6243654822335025,
+     "both": 0.18333333333333332
+    },
+    "extradition_diff": 0.08396785109983085,
+    "state_share_overt_any": 0.25,
+    "state_share": {
+     "overt_only": 0.109375,
+     "covert_only": 0.23865877712031558,
+     "both": 0.390625
+    },
+    "top_nationalities": {
+     "overt_only": {
+      "Russia": 10.0,
+      "Iran": 8.0,
+      "Ukraine": 4.0,
+      "Romania": 3.0,
+      "Canada": 3.0
+     },
+     "covert_only": {
+      "Russia": 86.5,
+      "China": 47.0,
+      "Iran": 40.0,
+      "Ukraine": 18.5,
+      "Nigeria": 17.5
+     }
+    },
+    "missing": {
+     "age": {
+      "overt_only": 0.03125,
+      "covert_only": 0.14792899408284024,
+      "both": 0.03125
+     },
+     "sphere": {
+      "overt_only": 0.015625,
+      "covert_only": 0.023668639053254437,
+      "both": 0.0
+     },
+     "nationality": {
+      "overt_only": 0.359375,
+      "covert_only": 0.42209072978303747,
+      "both": 0.078125
+     },
+     "custody": {
+      "overt_only": 0.265625,
+      "covert_only": 0.3234714003944773,
+      "both": 0.28125
+     },
+     "extradition": {
+      "overt_only": 0.25,
+      "covert_only": 0.22287968441814596,
+      "both": 0.0625
+     },
+     "span": {
+      "overt_only": 0.203125,
+      "covert_only": 0.28007889546351084,
+      "both": 0.1875
+     }
+    },
+    "invest_each": {
+     "own_malware": {
+      "overt_only": 0.125,
+      "covert_only": 0.10059171597633136,
+      "both": 0.453125
+     },
+     "bought": {
+      "overt_only": 0.015625,
+      "covert_only": 0.0670611439842209,
+      "both": 0.015625
+     },
+     "exploited_vuln": {
+      "overt_only": 0.171875,
+      "covert_only": 0.11439842209072978,
+      "both": 0.1875
+     },
+     "researched_target": {
+      "overt_only": 0.0625,
+      "covert_only": 0.005917159763313609,
+      "both": 0.03125
+     }
+    },
+    "subtypes": {
+     "overt": {
+      "extortion_only": 43,
+      "ransomware": 86
+     },
+     "covert": {
+      "stealer": 71,
+      "market_admin": 40,
+      "access_broker": 36,
+      "other_covert": 214,
+      "card": 77,
+      "bank_trojan": 47,
+      "espionage": 128,
+      "db_sale": 52,
+      "skimming": 5
+     }
+    },
+    "age_quartiles": {
+     "overt_only": [
+      26.0,
+      33.0,
+      39.0
+     ],
+     "covert_only": [
+      28.0,
+      33.0,
+      38.0
+     ],
+     "both": [
+      30.0,
+      34.0,
+      39.5
+     ]
+    },
+    "n_events": 305
+   },
+   "ci": {
+    "span_diff": [
+     -2,
+     0.0,
+     2000
+    ],
+    "solo_noacc_diff": [
+     -0.09466690716690718,
+     0.1495902813592344,
+     2000
+    ],
+    "age_diff": [
+     -4,
+     4.0,
+     2000
+    ],
+    "fsu_diff": [
+     -0.15946430637510126,
+     0.16614906832298137,
+     2000
+    ],
+    "fsu_log_or": [
+     -0.9029428555484933,
+     0.7692786903336982,
+     2000
+    ],
+    "at_large_diff": [
+     -0.26021132313515216,
+     -0.005914999269753168,
+     2000
+    ],
+    "event_size_mean_diff": [
+     -1.373913043478261,
+     0.021480629075565805,
+     2000
+    ],
+    "event_size_median_diff": [
+     0,
+     1.0,
+     2000
+    ],
+    "named_mean_diff": [
+     -3.8981324278438025,
+     -1.1111195503569804,
+     2000
+    ],
+    "cross_from_overt": [
+     0.26785714285714285,
+     0.6666666666666666,
+     2000
+    ],
+    "cross_from_covert": [
+     0.046370967741935484,
+     0.19718309859154928,
+     2000
+    ],
+    "c2o_share": [
+     0.2857142857142857,
+     1.0,
+     1999
+    ],
+    "solo_diff": [
+     -0.08976210202390816,
+     0.08429501828153566,
+     2000
+    ],
+    "top3_diff": [
+     -0.21147708413123967,
+     0.17188645298860528,
+     2000
+    ],
+    "hhi_diff": [
+     -0.09307511138319222,
+     0.09473792745403944,
+     2000
+    ],
+    "invest_diff": [
+     -0.09999176344617411,
+     0.1986932336580628,
+     2000
+    ],
+    "extradition_diff": [
+     -0.10507246376811596,
+     0.2617040769583143,
+     2000
+    ],
+    "state_share_overt_any": [
+     0.09090909090909091,
+     0.3719512195121951,
+     2000
+    ]
+   }
+  },
+  {
+   "label": "集団としての記載だけの人も含める",
+   "n_people": 772,
+   "point": {
+    "n_overt": 88,
+    "n_covert": 614,
+    "n_both": 70,
+    "age_median": {
+     "overt_only": 32.5,
+     "covert_only": 33.0,
+     "both": 34
+    },
+    "age_diff": -0.5,
+    "span_median": {
+     "overt_only": 0.5,
+     "covert_only": 2,
+     "both": 0.0
+    },
+    "span_diff": -1.5,
+    "fsu_share": {
+     "overt_only": 0.3488372093023256,
+     "covert_only": 0.2825342465753425,
+     "both": 0.6142857142857143
+    },
+    "fsu_diff": 0.0663029627269831,
+    "fsu_log_or": 0.313578376551114,
+    "at_large_share": {
+     "overt_only": 0.16129032258064516,
+     "covert_only": 0.2,
+     "both": 0.7021276595744681
+    },
+    "at_large_diff": -0.038709677419354854,
+    "event_n": {
+     "overt": 49,
+     "covert": 247,
+     "mixed": 29
+    },
+    "event_size_mean": {
+     "overt": 1.7959183673469388,
+     "covert": 2.4493927125506074,
+     "mixed": 4.9655172413793105
+    },
+    "event_size_median": {
+     "overt": 1,
+     "covert": 1,
+     "mixed": 2
+    },
+    "event_size_mean_diff": -0.6534743452036686,
+    "event_size_median_diff": 0,
+    "named_mean": {
+     "overt_only": 3.375,
+     "covert_only": 6.509771986970684,
+     "both": 6.4714285714285715
+    },
+    "named_mean_diff": -3.1347719869706836,
+    "cross_from_overt": 0.4430379746835443,
+    "cross_from_covert": 0.1023391812865497,
+    "direction": {
+     "unknown": 52,
+     "covert_to_overt": 10,
+     "": 5,
+     "overt_to_covert": 3
+    },
+    "c2o_share": 0.7692307692307693,
+    "solo_share": {
+     "overt_only": 0.10227272727272728,
+     "covert_only": 0.0993485342019544,
+     "both": 0.04285714285714286
+    },
+    "solo_diff": 0.002924193070772879,
+    "solo_noacc_share": {
+     "overt_only": 0.20454545454545456,
+     "covert_only": 0.17263843648208468,
+     "both": 0.08571428571428572
+    },
+    "solo_noacc_diff": 0.031907018063369874,
+    "top3": {
+     "overt_only": 0.6229508196721312,
+     "covert_only": 0.560838445807771,
+     "both": 0.7890625
+    },
+    "hhi": {
+     "overt_only": 0.15909701693093253,
+     "covert_only": 0.13610787007414657,
+     "both": 0.3870849609375
+    },
+    "top3_diff": 0.06211237386436019,
+    "hhi_diff": 0.022989146856785964,
+    "invest_share": {
+     "overt_only": 0.36363636363636365,
+     "covert_only": 0.21172638436482086,
+     "both": 0.6285714285714286
+    },
+    "invest_diff": 0.1519099792715428,
+    "extradition_share": {
+     "overt_only": 0.609375,
+     "covert_only": 0.6367614879649891,
+     "both": 0.1935483870967742
+    },
+    "extradition_diff": -0.027386487964989104,
+    "state_share_overt_any": 0.27848101265822783,
+    "state_share": {
+     "overt_only": 0.1590909090909091,
+     "covert_only": 0.20684039087947884,
+     "both": 0.42857142857142855
+    },
+    "top_nationalities": {
+     "overt_only": {
+      "Russia": 17.0,
+      "Iran": 15.0,
+      "Ukraine": 6.0,
+      "Canada": 3.5,
+      "Romania": 3.0
+     },
+     "covert_only": {
+      "Russia": 95.83333333333334,
+      "China": 47.0,
+      "Iran": 40.0,
+      "Nigeria": 20.5,
+      "Ukraine": 19.833333333333336
+     }
+    },
+    "missing": {
+     "age": {
+      "overt_only": 0.06818181818181818,
+      "covert_only": 0.16286644951140064,
+      "both": 0.04285714285714286
+     },
+     "sphere": {
+      "overt_only": 0.022727272727272728,
+      "covert_only": 0.048859934853420196,
+      "both": 0.0
+     },
+     "nationality": {
+      "overt_only": 0.3068181818181818,
+      "covert_only": 0.46905537459283386,
+      "both": 0.08571428571428572
+     },
+     "custody": {
+      "overt_only": 0.29545454545454547,
+      "covert_only": 0.3729641693811075,
+      "both": 0.32857142857142857
+     },
+     "extradition": {
+      "overt_only": 0.2727272727272727,
+      "covert_only": 0.255700325732899,
+      "both": 0.11428571428571428
+     },
+     "span": {
+      "overt_only": 0.20454545454545456,
+      "covert_only": 0.3469055374592834,
+      "both": 0.17142857142857143
+     }
+    },
+    "invest_each": {
+     "own_malware": {
+      "overt_only": 0.125,
+      "covert_only": 0.08306188925081433,
+      "both": 0.45714285714285713
+     },
+     "bought": {
+      "overt_only": 0.011363636363636364,
+      "covert_only": 0.05537459283387622,
+      "both": 0.02857142857142857
+     },
+     "exploited_vuln": {
+      "overt_only": 0.23863636363636365,
+      "covert_only": 0.09446254071661238,
+      "both": 0.17142857142857143
+     },
+     "researched_target": {
+      "overt_only": 0.045454545454545456,
+      "covert_only": 0.004885993485342019,
+      "both": 0.02857142857142857
+     }
+    },
+    "subtypes": {
+     "overt": {
+      "ransomware": 96,
+      "extortion_only": 47
+     },
+     "covert": {
+      "stealer": 71,
+      "market_admin": 40,
+      "access_broker": 36,
+      "other_covert": 215,
+      "card": 77,
+      "bank_trojan": 47,
+      "espionage": 128,
+      "db_sale": 52,
+      "skimming": 5
+     }
+    },
+    "age_quartiles": {
+     "overt_only": [
+      25.75,
+      32.5,
+      39.0
+     ],
+     "covert_only": [
+      28.0,
+      33.0,
+      38.0
+     ],
+     "both": [
+      30.0,
+      34.0,
+      41.0
+     ]
+    },
+    "n_events": 325
+   },
+   "ci": {
+    "span_diff": [
+     -2.0,
+     0.0,
+     2000
+    ],
+    "solo_noacc_diff": [
+     -0.07597907535699137,
+     0.1621472053126729,
+     2000
+    ],
+    "age_diff": [
+     -4.0,
+     2.5,
+     2000
+    ],
+    "fsu_diff": [
+     -0.11831345486457376,
+     0.2706930693069307,
+     2000
+    ],
+    "fsu_log_or": [
+     -0.6304562491502711,
+     1.2083323514480275,
+     2000
+    ],
+    "at_large_diff": [
+     -0.195,
+     0.11282051282051281,
+     2000
+    ],
+    "event_size_mean_diff": [
+     -1.2966024709302326,
+     0.006608695652174035,
+     2000
+    ],
+    "event_size_median_diff": [
+     0,
+     0.0,
+     2000
+    ],
+    "named_mean_diff": [
+     -5.490648572983902,
+     -0.6246697825645198,
+     2000
+    ],
+    "cross_from_overt": [
+     0.24060150375939848,
+     0.6210526315789474,
+     2000
+    ],
+    "cross_from_covert": [
+     0.04489164086687306,
+     0.18142235123367198,
+     2000
+    ],
+    "c2o_share": [
+     0.25,
+     1.0,
+     2000
+    ],
+    "solo_diff": [
+     -0.06504723346828609,
+     0.09268663673609577,
+     2000
+    ],
+    "top3_diff": [
+     -0.13891248937977907,
+     0.2503075920966926,
+     2000
+    ],
+    "hhi_diff": [
+     -0.06783526573398208,
+     0.1733535558661116,
+     2000
+    ],
+    "invest_diff": [
+     -0.036991892964453765,
+     0.3195077306538926,
+     2000
+    ],
+    "extradition_diff": [
+     -0.24399038461538464,
+     0.2178864824495893,
+     2000
+    ],
+    "state_share_overt_any": [
+     0.109375,
+     0.42424242424242425,
+     2000
+    ]
+   }
+  },
+  {
+   "label": "供給による型またぎを型またぎから外す",
+   "n_people": 649,
+   "point": {
+    "n_overt": 77,
+    "n_covert": 509,
+    "n_both": 63,
+    "age_median": {
+     "overt_only": 32.5,
+     "covert_only": 33.0,
+     "both": 34
+    },
+    "age_diff": -0.5,
+    "span_median": {
+     "overt_only": 1.0,
+     "covert_only": 2.0,
+     "both": 0.0
+    },
+    "span_diff": -1.0,
+    "fsu_share": {
+     "overt_only": 0.3466666666666667,
+     "covert_only": 0.27565392354124746,
+     "both": 0.6349206349206349
+    },
+    "fsu_diff": 0.07101274312541922,
+    "fsu_log_or": 0.3390401030359097,
+    "at_large_share": {
+     "overt_only": 0.13559322033898305,
+     "covert_only": 0.22028985507246376,
+     "both": 0.7111111111111111
+    },
+    "at_large_diff": -0.08469663473348071,
+    "event_n": {
+     "overt": 48,
+     "covert": 239,
+     "mixed": 25
+    },
+    "event_size_mean": {
+     "overt": 1.8125,
+     "covert": 2.497907949790795,
+     "mixed": 5.48
+    },
+    "event_size_median": {
+     "overt": 1.0,
+     "covert": 1,
+     "mixed": 2
+    },
+    "event_size_mean_diff": -0.685407949790795,
+    "event_size_median_diff": 0.0,
+    "named_mean": {
+     "overt_only": 2.779220779220779,
+     "covert_only": 5.06286836935167,
+     "both": 6.777777777777778
+    },
+    "named_mean_diff": -2.283647590130891,
+    "cross_from_overt": 0.45,
+    "cross_from_covert": 0.11013986013986014,
+    "direction": {
+     "unknown": 50,
+     "covert_to_overt": 10,
+     "overt_to_covert": 3
+    },
+    "c2o_share": 0.7692307692307693,
+    "solo_share": {
+     "overt_only": 0.11688311688311688,
+     "covert_only": 0.11984282907662082,
+     "both": 0.047619047619047616
+    },
+    "solo_diff": -0.0029597121935039383,
+    "solo_noacc_share": {
+     "overt_only": 0.23376623376623376,
+     "covert_only": 0.206286836935167,
+     "both": 0.07936507936507936
+    },
+    "solo_noacc_diff": 0.02747939683106676,
+    "top3": {
+     "overt_only": 0.5800000000000001,
+     "covert_only": 0.5949152542372881,
+     "both": 0.7982456140350878
+    },
+    "hhi": {
+     "overt_only": 0.16280000000000003,
+     "covert_only": 0.14595805802930192,
+     "both": 0.4135118497999385
+    },
+    "top3_diff": -0.014915254237288011,
+    "hhi_diff": 0.016841941970698104,
+    "invest_share": {
+     "overt_only": 0.3246753246753247,
+     "covert_only": 0.2593320235756385,
+     "both": 0.6190476190476191
+    },
+    "invest_diff": 0.06534330109968617,
+    "extradition_share": {
+     "overt_only": 0.6842105263157895,
+     "covert_only": 0.6212121212121212,
+     "both": 0.2033898305084746
+    },
+    "extradition_diff": 0.06299840510366828,
+    "state_share_overt_any": 0.22857142857142856,
+    "state_share": {
+     "overt_only": 0.09090909090909091,
+     "covert_only": 0.23772102161100198,
+     "both": 0.3968253968253968
+    },
+    "top_nationalities": {
+     "overt_only": {
+      "Russia": 17.0,
+      "Iran": 8.0,
+      "Ukraine": 4.0,
+      "Canada": 3.5,
+      "Romania": 3.0
+     },
+     "covert_only": {
+      "Russia": 88.5,
+      "China": 47.0,
+      "Iran": 40.0,
+      "Ukraine": 18.5,
+      "Nigeria": 17.5
+     }
+    },
+    "missing": {
+     "age": {
+      "overt_only": 0.03896103896103896,
+      "covert_only": 0.14734774066797643,
+      "both": 0.031746031746031744
+     },
+     "sphere": {
+      "overt_only": 0.025974025974025976,
+      "covert_only": 0.023575638506876228,
+      "both": 0.0
+     },
+     "nationality": {
+      "overt_only": 0.35064935064935066,
+      "covert_only": 0.4204322200392927,
+      "both": 0.09523809523809523
+     },
+     "custody": {
+      "overt_only": 0.23376623376623376,
+      "covert_only": 0.32220039292730845,
+      "both": 0.2857142857142857
+     },
+     "extradition": {
+      "overt_only": 0.2597402597402597,
+      "covert_only": 0.2220039292730845,
+      "both": 0.06349206349206349
+     },
+     "span": {
+      "overt_only": 0.22077922077922077,
+      "covert_only": 0.28094302554027506,
+      "both": 0.1746031746031746
+     }
+    },
+    "invest_each": {
+     "own_malware": {
+      "overt_only": 0.14285714285714285,
+      "covert_only": 0.10216110019646366,
+      "both": 0.4444444444444444
+     },
+     "bought": {
+      "overt_only": 0.012987012987012988,
+      "covert_only": 0.06679764243614932,
+      "both": 0.031746031746031744
+     },
+     "exploited_vuln": {
+      "overt_only": 0.18181818181818182,
+      "covert_only": 0.11591355599214145,
+      "both": 0.1746031746031746
+     },
+     "researched_target": {
+      "overt_only": 0.05194805194805195,
+      "covert_only": 0.005893909626719057,
+      "both": 0.031746031746031744
+     }
+    },
+    "subtypes": {
+     "overt": {
+      "ransomware": 94,
+      "extortion_only": 47
+     },
+     "covert": {
+      "stealer": 71,
+      "market_admin": 40,
+      "access_broker": 36,
+      "other_covert": 215,
+      "card": 77,
+      "bank_trojan": 47,
+      "espionage": 128,
+      "db_sale": 52,
+      "skimming": 5
+     }
+    },
+    "age_quartiles": {
+     "overt_only": [
+      25.75,
+      32.5,
+      38.0
+     ],
+     "covert_only": [
+      28.0,
+      33.0,
+      38.0
+     ],
+     "both": [
+      30.0,
+      34.0,
+      40.0
+     ]
+    },
+    "n_events": 312
+   },
+   "ci": {
+    "span_diff": [
+     -2.0,
+     0,
+     2000
+    ],
+    "solo_noacc_diff": [
+     -0.08420910075839652,
+     0.15164835164835166,
+     2000
+    ],
+    "age_diff": [
+     -4.0,
+     2.0,
+     2000
+    ],
+    "fsu_diff": [
+     -0.11877516422970968,
+     0.2584018682099706,
+     2000
+    ],
+    "fsu_log_or": [
+     -0.6200469343900588,
+     1.187356721010477,
+     2000
+    ],
+    "at_large_diff": [
+     -0.24646781789638933,
+     0.07630098452883263,
+     2000
+    ],
+    "event_size_mean_diff": [
+     -1.3373062015503878,
+     -0.0006211180124227056,
+     2000
+    ],
+    "event_size_median_diff": [
+     0,
+     0.0,
+     2000
+    ],
+    "named_mean_diff": [
+     -3.714285714285714,
+     -0.6716527461402175,
+     2000
+    ],
+    "cross_from_overt": [
+     0.23232323232323232,
+     0.631336405529954,
+     2000
+    ],
+    "cross_from_covert": [
+     0.04452054794520548,
+     0.19808306709265175,
+     2000
+    ],
+    "c2o_share": [
+     0.25,
+     1.0,
+     2000
+    ],
+    "solo_diff": [
+     -0.08046412502959982,
+     0.08876982876352557,
+     2000
+    ],
+    "top3_diff": [
+     -0.17397524620708005,
+     0.19325685044569163,
+     2000
+    ],
+    "hhi_diff": [
+     -0.07551747310892855,
+     0.16237614019943825,
+     2000
+    ],
+    "invest_diff": [
+     -0.10184879498184218,
+     0.21394230769230765,
+     2000
+    ],
+    "extradition_diff": [
+     -0.11436217662801074,
+     0.24684119625488588,
+     2000
+    ],
+    "state_share_overt_any": [
+     0.08088235294117647,
+     0.3588235294117647,
+     2000
+    ]
+   }
+  },
+  {
+   "label": "2 つのモデルの型が一致した人だけ",
+   "n_people": 527,
+   "point": {
+    "n_overt": 47,
+    "n_covert": 434,
+    "n_both": 46,
+    "age_median": {
+     "overt_only": 32,
+     "covert_only": 33,
+     "both": 34.0
+    },
+    "age_diff": -1,
+    "span_median": {
+     "overt_only": 1.0,
+     "covert_only": 2.0,
+     "both": 1.0
+    },
+    "span_diff": -1.0,
+    "fsu_share": {
+     "overt_only": 0.45652173913043476,
+     "covert_only": 0.2776470588235294,
+     "both": 0.5217391304347826
+    },
+    "fsu_diff": 0.17887468030690534,
+    "fsu_log_or": 0.7829366096406233,
+    "at_large_share": {
+     "overt_only": 0.16216216216216217,
+     "covert_only": 0.24414715719063546,
+     "both": 0.5666666666666667
+    },
+    "at_large_diff": -0.08198499502847328,
+    "event_n": {
+     "overt": 30,
+     "covert": 199,
+     "mixed": 25
+    },
+    "event_size_mean": {
+     "overt": 1.6333333333333333,
+     "covert": 2.6834170854271355,
+     "mixed": 5.16
+    },
+    "event_size_median": {
+     "overt": 1.0,
+     "covert": 1,
+     "mixed": 2
+    },
+    "event_size_mean_diff": -1.0500837520938022,
+    "event_size_median_diff": 0.0,
+    "named_mean": {
+     "overt_only": 2.425531914893617,
+     "covert_only": 5.145161290322581,
+     "both": 6
+    },
+    "named_mean_diff": -2.7196293754289638,
+    "cross_from_overt": 0.4946236559139785,
+    "cross_from_covert": 0.09583333333333334,
+    "direction": {
+     "unknown": 34,
+     "covert_to_overt": 9,
+     "overt_to_covert": 3
+    },
+    "c2o_share": 0.75,
+    "solo_share": {
+     "overt_only": 0.0851063829787234,
+     "covert_only": 0.10138248847926268,
+     "both": 0.06521739130434782
+    },
+    "solo_diff": -0.016276105500539276,
+    "solo_noacc_share": {
+     "overt_only": 0.2127659574468085,
+     "covert_only": 0.18433179723502305,
+     "both": 0.13043478260869565
+    },
+    "solo_noacc_diff": 0.028434160211785464,
+    "top3": {
+     "overt_only": 0.6428571428571429,
+     "covert_only": 0.5892193308550187,
+     "both": 0.7625
+    },
+    "hhi": {
+     "overt_only": 0.21469387755102043,
+     "covert_only": 0.13822362875029368,
+     "both": 0.3109375
+    },
+    "top3_diff": 0.05363781200212425,
+    "hhi_diff": 0.07647024880072675,
+    "invest_share": {
+     "overt_only": 0.2765957446808511,
+     "covert_only": 0.27419354838709675,
+     "both": 0.5652173913043478
+    },
+    "invest_diff": 0.0024021962937543218,
+    "extradition_share": {
+     "overt_only": 0.6363636363636364,
+     "covert_only": 0.6036585365853658,
+     "both": 0.2857142857142857
+    },
+    "extradition_diff": 0.03270509977827052,
+    "state_share_overt_any": 0.26881720430107525,
+    "state_share": {
+     "overt_only": 0.02127659574468085,
+     "covert_only": 0.25806451612903225,
+     "both": 0.5217391304347826
+    },
+    "top_nationalities": {
+     "overt_only": {
+      "Russia": 14.5,
+      "Iran": 5.0,
+      "Romania": 3.0,
+      "Ukraine": 3.0,
+      "Canada": 1.5
+     },
+     "covert_only": {
+      "Russia": 73.5,
+      "China": 47.0,
+      "Iran": 38.0,
+      "Ukraine": 17.5,
+      "Nigeria": 16.5
+     }
+    },
+    "missing": {
+     "age": {
+      "overt_only": 0.0425531914893617,
+      "covert_only": 0.15898617511520738,
+      "both": 0.043478260869565216
+     },
+     "sphere": {
+      "overt_only": 0.02127659574468085,
+      "covert_only": 0.020737327188940093,
+      "both": 0.0
+     },
+     "nationality": {
+      "overt_only": 0.2553191489361702,
+      "covert_only": 0.38018433179723504,
+      "both": 0.13043478260869565
+     },
+     "custody": {
+      "overt_only": 0.2127659574468085,
+      "covert_only": 0.31105990783410137,
+      "both": 0.34782608695652173
+     },
+     "extradition": {
+      "overt_only": 0.2978723404255319,
+      "covert_only": 0.24423963133640553,
+      "both": 0.08695652173913043
+     },
+     "span": {
+      "overt_only": 0.19148936170212766,
+      "covert_only": 0.271889400921659,
+      "both": 0.2608695652173913
+     }
+    },
+    "invest_each": {
+     "own_malware": {
+      "overt_only": 0.14893617021276595,
+      "covert_only": 0.10829493087557604,
+      "both": 0.34782608695652173
+     },
+     "bought": {
+      "overt_only": 0.02127659574468085,
+      "covert_only": 0.07373271889400922,
+      "both": 0.043478260869565216
+     },
+     "exploited_vuln": {
+      "overt_only": 0.14893617021276595,
+      "covert_only": 0.11981566820276497,
+      "both": 0.2391304347826087
+     },
+     "researched_target": {
+      "overt_only": 0.06382978723404255,
+      "covert_only": 0.0069124423963133645,
+      "both": 0.021739130434782608
+     }
+    },
+    "subtypes": {
+     "overt": {
+      "ransomware": 66,
+      "extortion_only": 27
+     },
+     "covert": {
+      "stealer": 51,
+      "market_admin": 38,
+      "access_broker": 31,
+      "other_covert": 164,
+      "card": 71,
+      "bank_trojan": 38,
+      "espionage": 124,
+      "db_sale": 51,
+      "skimming": 5
+     }
+    },
+    "age_quartiles": {
+     "overt_only": [
+      27.0,
+      32.0,
+      36.5
+     ],
+     "covert_only": [
+      28.0,
+      33.0,
+      38.0
+     ],
+     "both": [
+      29.25,
+      34.0,
+      38.75
+     ]
+    },
+    "n_events": 254
+   },
+   "ci": {
+    "span_diff": [
+     -3,
+     0.0,
+     2000
+    ],
+    "solo_noacc_diff": [
+     -0.10588493631971894,
+     0.1818181818181818,
+     2000
+    ],
+    "age_diff": [
+     -5.0,
+     2.0,
+     2000
+    ],
+    "fsu_diff": [
+     -0.04782608695652174,
+     0.3961889638745534,
+     2000
+    ],
+    "fsu_log_or": [
+     -0.20883622424688605,
+     1.695166415610841,
+     2000
+    ],
+    "at_large_diff": [
+     -0.26190476190476186,
+     0.10033444816053513,
+     2000
+    ],
+    "event_size_mean_diff": [
+     -1.7214339058999253,
+     -0.34875826335536897,
+     2000
+    ],
+    "event_size_median_diff": [
+     -1.0,
+     0.5,
+     2000
+    ],
+    "named_mean_diff": [
+     -4.307137641474991,
+     -1.0516746411483258,
+     2000
+    ],
+    "cross_from_overt": [
+     0.29508196721311475,
+     0.6627906976744186,
+     2000
+    ],
+    "cross_from_covert": [
+     0.044859813084112146,
+     0.1568627450980392,
+     2000
+    ],
+    "c2o_share": [
+     0.2,
+     1.0,
+     2000
+    ],
+    "solo_diff": [
+     -0.09637616052710392,
+     0.08423645320197046,
+     2000
+    ],
+    "top3_diff": [
+     -0.0996342737722048,
+     0.2928956947408059,
+     2000
+    ],
+    "hhi_diff": [
+     -0.03599665934518753,
+     0.2745705426650772,
+     2000
+    ],
+    "invest_diff": [
+     -0.15187969924812028,
+     0.1545667447306791,
+     2000
+    ],
+    "extradition_diff": [
+     -0.19672131147540983,
+     0.2614574187884109,
+     2000
+    ],
+    "state_share_overt_any": [
+     0.07142857142857142,
+     0.4596774193548387,
+     2000
+    ]
+   }
+  },
+  {
+   "label": "［追加］スキミングだけの人も含める",
+   "n_people": 1078,
+   "point": {
+    "n_overt": 77,
+    "n_covert": 936,
+    "n_both": 65,
+    "age_median": {
+     "overt_only": 32.5,
+     "covert_only": 33,
+     "both": 34
+    },
+    "age_diff": -0.5,
+    "span_median": {
+     "overt_only": 1.0,
+     "covert_only": 1,
+     "both": 0
+    },
+    "span_diff": 0.0,
+    "fsu_share": {
+     "overt_only": 0.3466666666666667,
+     "covert_only": 0.16121495327102803,
+     "both": 0.6461538461538462
+    },
+    "fsu_diff": 0.18545171339563865,
+    "fsu_log_or": 1.0214674433092183,
+    "at_large_share": {
+     "overt_only": 0.13559322033898305,
+     "covert_only": 0.11788617886178862,
+     "both": 0.7021276595744681
+    },
+    "at_large_diff": 0.01770704147719443,
+    "event_n": {
+     "overt": 48,
+     "covert": 379,
+     "mixed": 27
+    },
+    "event_size_mean": {
+     "overt": 1.8125,
+     "covert": 2.6860158311345645,
+     "mixed": 5.148148148148148
+    },
+    "event_size_median": {
+     "overt": 1.0,
+     "covert": 1,
+     "mixed": 2
+    },
+    "event_size_mean_diff": -0.8735158311345645,
+    "event_size_median_diff": 0.0,
+    "named_mean": {
+     "overt_only": 2.779220779220779,
+     "covert_only": 5.666666666666667,
+     "both": 6.6
+    },
+    "named_mean_diff": -2.887445887445888,
+    "cross_from_overt": 0.45774647887323944,
+    "cross_from_covert": 0.06493506493506493,
+    "direction": {
+     "unknown": 52,
+     "covert_to_overt": 10,
+     "overt_to_covert": 3
+    },
+    "c2o_share": 0.7692307692307693,
+    "solo_share": {
+     "overt_only": 0.11688311688311688,
+     "covert_only": 0.07692307692307693,
+     "both": 0.046153846153846156
+    },
+    "solo_diff": 0.03996003996003995,
+    "solo_noacc_share": {
+     "overt_only": 0.23376623376623376,
+     "covert_only": 0.16132478632478633,
+     "both": 0.09230769230769231
+    },
+    "solo_noacc_diff": 0.07244144744144743,
+    "top3": {
+     "overt_only": 0.5800000000000001,
+     "covert_only": 0.5686070686070687,
+     "both": 0.8050847457627118
+    },
+    "hhi": {
+     "overt_only": 0.16280000000000003,
+     "covert_only": 0.14210692381170553,
+     "both": 0.42789428325193907
+    },
+    "top3_diff": 0.011392931392931405,
+    "hhi_diff": 0.020693076188294496,
+    "invest_share": {
+     "overt_only": 0.3246753246753247,
+     "covert_only": 0.1517094017094017,
+     "both": 0.6307692307692307
+    },
+    "invest_diff": 0.17296592296592297,
+    "extradition_share": {
+     "overt_only": 0.6842105263157895,
+     "covert_only": 0.7698289269051322,
+     "both": 0.19672131147540983
+    },
+    "extradition_diff": -0.08561840058934267,
+    "state_share_overt_any": 0.22535211267605634,
+    "state_share": {
+     "overt_only": 0.09090909090909091,
+     "covert_only": 0.12927350427350429,
+     "both": 0.38461538461538464
+    },
+    "top_nationalities": {
+     "overt_only": {
+      "Russia": 17.0,
+      "Iran": 8.0,
+      "Ukraine": 4.0,
+      "Canada": 3.5,
+      "Romania": 3.0
+     },
+     "covert_only": {
+      "Romania": 137.0,
+      "Russia": 88.5,
+      "China": 48.0,
+      "Iran": 40.0,
+      "Cuba": 31.5
+     }
+    },
+    "missing": {
+     "age": {
+      "overt_only": 0.03896103896103896,
+      "covert_only": 0.12927350427350429,
+      "both": 0.03076923076923077
+     },
+     "sphere": {
+      "overt_only": 0.025974025974025976,
+      "covert_only": 0.08547008547008547,
+      "both": 0.0
+     },
+     "nationality": {
+      "overt_only": 0.35064935064935066,
+      "covert_only": 0.4861111111111111,
+      "both": 0.09230769230769231
+     },
+     "custody": {
+      "overt_only": 0.23376623376623376,
+      "covert_only": 0.21153846153846154,
+      "both": 0.27692307692307694
+     },
+     "extradition": {
+      "overt_only": 0.2597402597402597,
+      "covert_only": 0.31303418803418803,
+      "both": 0.06153846153846154
+     },
+     "span": {
+      "overt_only": 0.22077922077922077,
+      "covert_only": 0.30662393162393164,
+      "both": 0.18461538461538463
+     }
+    },
+    "invest_each": {
+     "own_malware": {
+      "overt_only": 0.14285714285714285,
+      "covert_only": 0.06623931623931624,
+      "both": 0.4461538461538462
+     },
+     "bought": {
+      "overt_only": 0.012987012987012988,
+      "covert_only": 0.03739316239316239,
+      "both": 0.03076923076923077
+     },
+     "exploited_vuln": {
+      "overt_only": 0.18181818181818182,
+      "covert_only": 0.06196581196581197,
+      "both": 0.18461538461538463
+     },
+     "researched_target": {
+      "overt_only": 0.05194805194805195,
+      "covert_only": 0.003205128205128205,
+      "both": 0.03076923076923077
+     }
+    },
+    "subtypes": {
+     "overt": {
+      "ransomware": 96,
+      "extortion_only": 47
+     },
+     "covert": {
+      "stealer": 71,
+      "market_admin": 40,
+      "access_broker": 36,
+      "other_covert": 215,
+      "card": 77,
+      "bank_trojan": 47,
+      "espionage": 128,
+      "db_sale": 52,
+      "skimming": 434
+     }
+    },
+    "age_quartiles": {
+     "overt_only": [
+      25.75,
+      32.5,
+      38.0
+     ],
+     "covert_only": [
+      28.0,
+      33.0,
+      38.0
+     ],
+     "both": [
+      30.0,
+      34.0,
+      41.0
+     ]
+    },
+    "n_events": 454
+   },
+   "ci": {
+    "span_diff": [
+     -1.0,
+     1,
+     2000
+    ],
+    "solo_noacc_diff": [
+     -0.03388517083480097,
+     0.20018377526909953,
+     2000
+    ],
+    "age_diff": [
+     -4.5,
+     2.0,
+     2000
+    ],
+    "fsu_diff": [
+     0.009477280808892874,
+     0.3591269841269842,
+     2000
+    ],
+    "fsu_log_or": [
+     0.08510606872508289,
+     1.8515352384971688,
+     2000
+    ],
+    "at_large_diff": [
+     -0.10980966325036604,
+     0.14195745774693141,
+     2000
+    ],
+    "event_size_mean_diff": [
+     -1.474920634920635,
+     -0.2687397708674304,
+     2000
+    ],
+    "event_size_median_diff": [
+     -1.0,
+     0.0,
+     2000
+    ],
+    "named_mean_diff": [
+     -4.445410971063376,
+     -1.4021097046413504,
+     2000
+    ],
+    "cross_from_overt": [
+     0.2517985611510791,
+     0.6367521367521367,
+     2000
+    ],
+    "cross_from_covert": [
+     0.0272975432211101,
+     0.12012012012012012,
+     2000
+    ],
+    "c2o_share": [
+     0.2857142857142857,
+     1.0,
+     2000
+    ],
+    "solo_diff": [
+     -0.033684958173304566,
+     0.1310165575664228,
+     2000
+    ],
+    "top3_diff": [
+     -0.14610338077350404,
+     0.18828828828828825,
+     2000
+    ],
+    "hhi_diff": [
+     -0.05425185756801865,
+     0.15315348521680136,
+     2000
+    ],
+    "invest_diff": [
+     0.03022705356360128,
+     0.313894285522878,
+     2000
+    ],
+    "extradition_diff": [
+     -0.2532401303515013,
+     0.09249336115326257,
+     2000
+    ],
+    "state_share_overt_any": [
+     0.07633587786259542,
+     0.352112676056338,
+     2000
+    ]
+   }
+  },
+  {
+   "label": "［追加］資金洗浄・現金化だけの人を除く",
+   "n_people": 609,
+   "point": {
+    "n_overt": 70,
+    "n_covert": 474,
+    "n_both": 65,
+    "age_median": {
+     "overt_only": 32,
+     "covert_only": 32,
+     "both": 34
+    },
+    "age_diff": 0,
+    "span_median": {
+     "overt_only": 1,
+     "covert_only": 2.0,
+     "both": 0
+    },
+    "span_diff": -1.0,
+    "fsu_share": {
+     "overt_only": 0.35294117647058826,
+     "covert_only": 0.27705627705627706,
+     "both": 0.6461538461538462
+    },
+    "fsu_diff": 0.0758848994143112,
+    "fsu_log_or": 0.3598919036114954,
+    "at_large_share": {
+     "overt_only": 0.14285714285714285,
+     "covert_only": 0.225,
+     "both": 0.7021276595744681
+    },
+    "at_large_diff": -0.08214285714285716,
+    "event_n": {
+     "overt": 43,
+     "covert": 229,
+     "mixed": 27
+    },
+    "event_size_mean": {
+     "overt": 1.8604651162790697,
+     "covert": 2.506550218340611,
+     "mixed": 5.148148148148148
+    },
+    "event_size_median": {
+     "overt": 1,
+     "covert": 1,
+     "mixed": 2
+    },
+    "event_size_mean_diff": -0.6460851020615415,
+    "event_size_median_diff": 0,
+    "named_mean": {
+     "overt_only": 2.9,
+     "covert_only": 5.027426160337553,
+     "both": 6.6
+    },
+    "named_mean_diff": -2.1274261603375533,
+    "cross_from_overt": 0.48148148148148145,
+    "cross_from_covert": 0.12059369202226346,
+    "direction": {
+     "unknown": 52,
+     "covert_to_overt": 10,
+     "overt_to_covert": 3
+    },
+    "c2o_share": 0.7692307692307693,
+    "solo_share": {
+     "overt_only": 0.12857142857142856,
+     "covert_only": 0.12869198312236288,
+     "both": 0.046153846153846156
+    },
+    "solo_diff": -0.00012055455093432088,
+    "solo_noacc_share": {
+     "overt_only": 0.24285714285714285,
+     "covert_only": 0.21308016877637131,
+     "both": 0.09230769230769231
+    },
+    "solo_noacc_diff": 0.02977697408077154,
+    "top3": {
+     "overt_only": 0.5681818181818181,
+     "covert_only": 0.5925266903914591,
+     "both": 0.8050847457627118
+    },
+    "hhi": {
+     "overt_only": 0.16064049586776857,
+     "covert_only": 0.14246273476779678,
+     "both": 0.42789428325193907
+    },
+    "top3_diff": -0.02434487220964099,
+    "hhi_diff": 0.018177761099971795,
+    "invest_share": {
+     "overt_only": 0.35714285714285715,
+     "covert_only": 0.2742616033755274,
+     "both": 0.6307692307692307
+    },
+    "invest_diff": 0.08288125376732974,
+    "extradition_share": {
+     "overt_only": 0.7037037037037037,
+     "covert_only": 0.6098901098901099,
+     "both": 0.19672131147540983
+    },
+    "extradition_diff": 0.09381359381359378,
+    "state_share_overt_any": 0.2222222222222222,
+    "state_share": {
+     "overt_only": 0.07142857142857142,
+     "covert_only": 0.2489451476793249,
+     "both": 0.38461538461538464
+    },
+    "top_nationalities": {
+     "overt_only": {
+      "Russia": 15.0,
+      "Iran": 6.0,
+      "Ukraine": 4.0,
+      "Canada": 3.5,
+      "Romania": 3.0
+     },
+     "covert_only": {
+      "Russia": 81.5,
+      "China": 45.0,
+      "Iran": 40.0,
+      "Ukraine": 18.5,
+      "Nigeria": 16.5
+     }
+    },
+    "missing": {
+     "age": {
+      "overt_only": 0.04285714285714286,
+      "covert_only": 0.1540084388185654,
+      "both": 0.03076923076923077
+     },
+     "sphere": {
+      "overt_only": 0.02857142857142857,
+      "covert_only": 0.02531645569620253,
+      "both": 0.0
+     },
+     "nationality": {
+      "overt_only": 0.37142857142857144,
+      "covert_only": 0.40717299578059074,
+      "both": 0.09230769230769231
+     },
+     "custody": {
+      "overt_only": 0.2,
+      "covert_only": 0.32489451476793246,
+      "both": 0.27692307692307694
+     },
+     "extradition": {
+      "overt_only": 0.22857142857142856,
+      "covert_only": 0.2320675105485232,
+      "both": 0.06153846153846154
+     },
+     "span": {
+      "overt_only": 0.18571428571428572,
+      "covert_only": 0.27848101265822783,
+      "both": 0.18461538461538463
+     }
+    },
+    "invest_each": {
+     "own_malware": {
+      "overt_only": 0.15714285714285714,
+      "covert_only": 0.10759493670886076,
+      "both": 0.4461538461538462
+     },
+     "bought": {
+      "overt_only": 0.014285714285714285,
+      "covert_only": 0.07172995780590717,
+      "both": 0.03076923076923077
+     },
+     "exploited_vuln": {
+      "overt_only": 0.2,
+      "covert_only": 0.12236286919831224,
+      "both": 0.18461538461538463
+     },
+     "researched_target": {
+      "overt_only": 0.05714285714285714,
+      "covert_only": 0.006329113924050633,
+      "both": 0.03076923076923077
+     }
+    },
+    "subtypes": {
+     "overt": {
+      "extortion_only": 47,
+      "ransomware": 89
+     },
+     "covert": {
+      "stealer": 70,
+      "market_admin": 40,
+      "access_broker": 36,
+      "other_covert": 196,
+      "card": 68,
+      "bank_trojan": 40,
+      "espionage": 128,
+      "db_sale": 52,
+      "skimming": 5
+     }
+    },
+    "age_quartiles": {
+     "overt_only": [
+      25.0,
+      32.0,
+      37.0
+     ],
+     "covert_only": [
+      28.0,
+      32.0,
+      38.0
+     ],
+     "both": [
+      30.0,
+      34.0,
+      41.0
+     ]
+    },
+    "n_events": 299
+   },
+   "ci": {
+    "span_diff": [
+     -2,
+     0.0,
+     2000
+    ],
+    "solo_noacc_diff": [
+     -0.09143631436314364,
+     0.1648926237161531,
+     2000
+    ],
+    "age_diff": [
+     -5,
+     2.0,
+     2000
+    ],
+    "fsu_diff": [
+     -0.11684287276704339,
+     0.2770994639666468,
+     2000
+    ],
+    "fsu_log_or": [
+     -0.5972789051350643,
+     1.2198428185511188,
+     2000
+    ],
+    "at_large_diff": [
+     -0.2376237623762376,
+     0.07807807807807804,
+     2000
+    ],
+    "event_size_mean_diff": [
+     -1.3020094562647757,
+     0.08605200945626468,
+     2000
+    ],
+    "event_size_median_diff": [
+     0,
+     0.5,
+     2000
+    ],
+    "named_mean_diff": [
+     -3.6481910946196656,
+     -0.4877233256812059,
+     2000
+    ],
+    "cross_from_overt": [
+     0.2647058823529412,
+     0.6594594594594595,
+     2000
+    ],
+    "cross_from_covert": [
+     0.051224944320712694,
+     0.21523809523809523,
+     2000
+    ],
+    "c2o_share": [
+     0.25,
+     1.0,
+     2000
+    ],
+    "solo_diff": [
+     -0.08376280460647707,
+     0.09851708575112827,
+     2000
+    ],
+    "top3_diff": [
+     -0.19009216589861755,
+     0.1964285714285714,
+     2000
+    ],
+    "hhi_diff": [
+     -0.07740607458669742,
+     0.180022520661157,
+     2000
+    ],
+    "invest_diff": [
+     -0.0786235662148071,
+     0.23659808751086642,
+     2000
+    ],
+    "extradition_diff": [
+     -0.08604845446950704,
+     0.27405405405405403,
+     2000
+    ],
+    "state_share_overt_any": [
+     0.06593406593406594,
+     0.35294117647058826,
+     2000
+    ]
+   }
+  },
+  {
+   "label": "［追加］個別に探した記録（英 CPS、フィンランドの裁判所）だけの人も含める",
+   "n_people": 653,
+   "point": {
+    "n_overt": 80,
+    "n_covert": 507,
+    "n_both": 66,
+    "age_median": {
+     "overt_only": 32.5,
+     "covert_only": 33.0,
+     "both": 34.0
+    },
+    "age_diff": -0.5,
+    "span_median": {
+     "overt_only": 1,
+     "covert_only": 2,
+     "both": 0.0
+    },
+    "span_diff": -1,
+    "fsu_share": {
+     "overt_only": 0.36363636363636365,
+     "covert_only": 0.2727272727272727,
+     "both": 0.6363636363636364
+    },
+    "fsu_diff": 0.09090909090909094,
+    "fsu_log_or": 0.42645173410520837,
+    "at_large_share": {
+     "overt_only": 0.16129032258064516,
+     "covert_only": 0.21865889212827988,
+     "both": 0.6875
+    },
+    "at_large_diff": -0.057368569547634723,
+    "event_n": {
+     "overt": 50,
+     "covert": 237,
+     "mixed": 28
+    },
+    "event_size_mean": {
+     "overt": 1.8,
+     "covert": 2.5105485232067513,
+     "mixed": 5
+    },
+    "event_size_median": {
+     "overt": 1.0,
+     "covert": 1,
+     "mixed": 2.0
+    },
+    "event_size_mean_diff": -0.7105485232067512,
+    "event_size_median_diff": 0.0,
+    "named_mean": {
+     "overt_only": 2.7375,
+     "covert_only": 5.0788954635108485,
+     "both": 6.515151515151516
+    },
+    "named_mean_diff": -2.3413954635108487,
+    "cross_from_overt": 0.4520547945205479,
+    "cross_from_covert": 0.11518324607329843,
+    "direction": {
+     "unknown": 53,
+     "covert_to_overt": 10,
+     "overt_to_covert": 3
+    },
+    "c2o_share": 0.7692307692307693,
+    "solo_share": {
+     "overt_only": 0.125,
+     "covert_only": 0.1203155818540434,
+     "both": 0.045454545454545456
+    },
+    "solo_diff": 0.004684418145956604,
+    "solo_noacc_share": {
+     "overt_only": 0.2375,
+     "covert_only": 0.20512820512820512,
+     "both": 0.09090909090909091
+    },
+    "solo_noacc_diff": 0.03237179487179487,
+    "top3": {
+     "overt_only": 0.5961538461538461,
+     "covert_only": 0.5921501706484642,
+     "both": 0.8050847457627118
+    },
+    "hhi": {
+     "overt_only": 0.17714497041420116,
+     "covert_only": 0.143880534426726,
+     "both": 0.42789428325193907
+    },
+    "top3_diff": 0.004003675505381943,
+    "hhi_diff": 0.033264435987475166,
+    "invest_share": {
+     "overt_only": 0.3125,
+     "covert_only": 0.2564102564102564,
+     "both": 0.6212121212121212
+    },
+    "invest_diff": 0.05608974358974361,
+    "extradition_share": {
+     "overt_only": 0.6610169491525424,
+     "covert_only": 0.6243654822335025,
+     "both": 0.20967741935483872
+    },
+    "extradition_diff": 0.036651466919039866,
+    "state_share_overt_any": 0.2191780821917808,
+    "state_share": {
+     "overt_only": 0.0875,
+     "covert_only": 0.23865877712031558,
+     "both": 0.3787878787878788
+    },
+    "top_nationalities": {
+     "overt_only": {
+      "Russia": 19.0,
+      "Iran": 8.0,
+      "Ukraine": 4.0,
+      "Canada": 3.5,
+      "Romania": 3.0
+     },
+     "covert_only": {
+      "Russia": 86.5,
+      "China": 47.0,
+      "Iran": 40.0,
+      "Ukraine": 18.5,
+      "Nigeria": 17.5
+     }
+    },
+    "missing": {
+     "age": {
+      "overt_only": 0.05,
+      "covert_only": 0.14792899408284024,
+      "both": 0.030303030303030304
+     },
+     "sphere": {
+      "overt_only": 0.0375,
+      "covert_only": 0.023668639053254437,
+      "both": 0.0
+     },
+     "nationality": {
+      "overt_only": 0.35,
+      "covert_only": 0.42209072978303747,
+      "both": 0.10606060606060606
+     },
+     "custody": {
+      "overt_only": 0.225,
+      "covert_only": 0.3234714003944773,
+      "both": 0.2727272727272727
+     },
+     "extradition": {
+      "overt_only": 0.2625,
+      "covert_only": 0.22287968441814596,
+      "both": 0.06060606060606061
+     },
+     "span": {
+      "overt_only": 0.2125,
+      "covert_only": 0.28007889546351084,
+      "both": 0.18181818181818182
+     }
+    },
+    "invest_each": {
+     "own_malware": {
+      "overt_only": 0.1375,
+      "covert_only": 0.10059171597633136,
+      "both": 0.4393939393939394
+     },
+     "bought": {
+      "overt_only": 0.0125,
+      "covert_only": 0.0670611439842209,
+      "both": 0.030303030303030304
+     },
+     "exploited_vuln": {
+      "overt_only": 0.175,
+      "covert_only": 0.11439842209072978,
+      "both": 0.18181818181818182
+     },
+     "researched_target": {
+      "overt_only": 0.05,
+      "covert_only": 0.005917159763313609,
+      "both": 0.030303030303030304
+     }
+    },
+    "subtypes": {
+     "overt": {
+      "ransomware": 98,
+      "extortion_only": 49
+     },
+     "covert": {
+      "stealer": 71,
+      "market_admin": 40,
+      "access_broker": 36,
+      "other_covert": 216,
+      "card": 77,
+      "bank_trojan": 47,
+      "espionage": 128,
+      "db_sale": 52,
+      "skimming": 5
+     }
+    },
+    "age_quartiles": {
+     "overt_only": [
+      26.0,
+      32.5,
+      38.0
+     ],
+     "covert_only": [
+      28.0,
+      33.0,
+      38.0
+     ],
+     "both": [
+      30.0,
+      34.0,
+      40.5
+     ]
+    },
+    "n_events": 315
+   },
+   "ci": {
+    "span_diff": [
+     -2,
+     0.5,
+     2000
+    ],
+    "solo_noacc_diff": [
+     -0.08340365682137835,
+     0.1554376322688651,
+     2000
+    ],
+    "age_diff": [
+     -4,
+     2,
+     2000
+    ],
+    "fsu_diff": [
+     -0.09956709956709955,
+     0.28112449799196787,
+     2000
+    ],
+    "fsu_log_or": [
+     -0.48596885268379575,
+     1.2908693132346065,
+     2000
+    ],
+    "at_large_diff": [
+     -0.21486514959966288,
+     0.09622126996493963,
+     2000
+    ],
+    "event_size_mean_diff": [
+     -1.3683296103251426,
+     -0.06592256714335543,
+     2000
+    ],
+    "event_size_median_diff": [
+     0.0,
+     0.0,
+     2000
+    ],
+    "named_mean_diff": [
+     -3.69900313066403,
+     -0.8092021950189952,
+     2000
+    ],
+    "cross_from_overt": [
+     0.2421875,
+     0.6320754716981132,
+     2000
+    ],
+    "cross_from_covert": [
+     0.051470588235294115,
+     0.20757575757575758,
+     2000
+    ],
+    "c2o_share": [
+     0.25,
+     1.0,
+     2000
+    ],
+    "solo_diff": [
+     -0.07341174202255857,
+     0.09586977776603334,
+     2000
+    ],
+    "top3_diff": [
+     -0.14618263473053894,
+     0.20115384615384618,
+     2000
+    ],
+    "hhi_diff": [
+     -0.06829810582338158,
+     0.17478555523111045,
+     2000
+    ],
+    "invest_diff": [
+     -0.09895833333333331,
+     0.19467213114754095,
+     2000
+    ],
+    "extradition_diff": [
+     -0.14704364282846827,
+     0.21833658086350116,
+     2000
+    ],
+    "state_share_overt_any": [
+     0.0761904761904762,
+     0.3490566037735849,
+     2000
+    ]
+   }
+  },
+  {
+   "label": "米司法省の記録だけ",
+   "n_people": 596,
+   "point": {
+    "n_overt": 69,
+    "n_covert": 495,
+    "n_both": 32,
+    "age_median": {
+     "overt_only": 30.5,
+     "covert_only": 32.0,
+     "both": 33.5
+    },
+    "age_diff": -1.5,
+    "span_median": {
+     "overt_only": 1,
+     "covert_only": 2,
+     "both": 2.5
+    },
+    "span_diff": -1,
+    "fsu_share": {
+     "overt_only": 0.3382352941176471,
+     "covert_only": 0.2712215320910973,
+     "both": 0.34375
+    },
+    "fsu_diff": 0.0670137620265498,
+    "fsu_log_or": 0.3253318658277127,
+    "at_large_share": {
+     "overt_only": 0.1206896551724138,
+     "covert_only": 0.21929824561403508,
+     "both": 0.2777777777777778
+    },
+    "at_large_diff": -0.09860859044162128,
+    "event_n": {
+     "overt": 45,
+     "covert": 238,
+     "mixed": 21
+    },
+    "event_size_mean": {
+     "overt": 1.5555555555555556,
+     "covert": 2.5210084033613445,
+     "mixed": 3.238095238095238
+    },
+    "event_size_median": {
+     "overt": 1,
+     "covert": 1.0,
+     "mixed": 2
+    },
+    "event_size_mean_diff": -0.9654528478057889,
+    "event_size_median_diff": 0.0,
+    "named_mean": {
+     "overt_only": 2.2753623188405796,
+     "covert_only": 4.8545454545454545,
+     "both": 4.78125
+    },
+    "named_mean_diff": -2.579183135704875,
+    "cross_from_overt": 0.31683168316831684,
+    "cross_from_covert": 0.06072106261859583,
+    "direction": {
+     "covert_to_overt": 8,
+     "overt_to_covert": 1,
+     "unknown": 23
+    },
+    "c2o_share": 0.8888888888888888,
+    "solo_share": {
+     "overt_only": 0.13043478260869565,
+     "covert_only": 0.12323232323232323,
+     "both": 0.09375
+    },
+    "solo_diff": 0.007202459376372414,
+    "solo_noacc_share": {
+     "overt_only": 0.2608695652173913,
+     "covert_only": 0.21212121212121213,
+     "both": 0.1875
+    },
+    "solo_noacc_diff": 0.04874835309617917,
+    "top3": {
+     "overt_only": 0.5454545454545454,
+     "covert_only": 0.5880281690140845,
+     "both": 0.6538461538461539
+    },
+    "hhi": {
+     "overt_only": 0.1472107438016529,
+     "covert_only": 0.14498611386629637,
+     "both": 0.1856508875739645
+    },
+    "top3_diff": -0.04257362355953909,
+    "hhi_diff": 0.00222462993535652,
+    "invest_share": {
+     "overt_only": 0.3333333333333333,
+     "covert_only": 0.26262626262626265,
+     "both": 0.5
+    },
+    "invest_diff": 0.07070707070707066,
+    "extradition_share": {
+     "overt_only": 0.7647058823529411,
+     "covert_only": 0.639686684073107,
+     "both": 0.4583333333333333
+    },
+    "extradition_diff": 0.1250191982798341,
+    "state_share_overt_any": 0.0594059405940594,
+    "state_share": {
+     "overt_only": 0.0,
+     "covert_only": 0.22424242424242424,
+     "both": 0.1875
+    },
+    "top_nationalities": {
+     "overt_only": {
+      "Russia": 14.0,
+      "Iran": 6.0,
+      "Ukraine": 4.0,
+      "Canada": 3.5,
+      "Romania": 3.0
+     },
+     "covert_only": {
+      "Russia": 85.0,
+      "China": 46.0,
+      "Iran": 36.0,
+      "Ukraine": 18.5,
+      "Nigeria": 17.5
+     }
+    },
+    "missing": {
+     "age": {
+      "overt_only": 0.07246376811594203,
+      "covert_only": 0.18383838383838383,
+      "both": 0.1875
+     },
+     "sphere": {
+      "overt_only": 0.014492753623188406,
+      "covert_only": 0.024242424242424242,
+      "both": 0.0
+     },
+     "nationality": {
+      "overt_only": 0.36231884057971014,
+      "covert_only": 0.4262626262626263,
+      "both": 0.1875
+     },
+     "custody": {
+      "overt_only": 0.15942028985507245,
+      "covert_only": 0.3090909090909091,
+      "both": 0.4375
+     },
+     "extradition": {
+      "overt_only": 0.2608695652173913,
+      "covert_only": 0.22626262626262628,
+      "both": 0.25
+     },
+     "span": {
+      "overt_only": 0.17391304347826086,
+      "covert_only": 0.27474747474747474,
+      "both": 0.3125
+     }
+    },
+    "invest_each": {
+     "own_malware": {
+      "overt_only": 0.13043478260869565,
+      "covert_only": 0.10303030303030303,
+      "both": 0.1875
+     },
+     "bought": {
+      "overt_only": 0.0,
+      "covert_only": 0.06868686868686869,
+      "both": 0.0625
+     },
+     "exploited_vuln": {
+      "overt_only": 0.2028985507246377,
+      "covert_only": 0.1191919191919192,
+      "both": 0.28125
+     },
+     "researched_target": {
+      "overt_only": 0.057971014492753624,
+      "covert_only": 0.006060606060606061,
+      "both": 0.03125
+     }
+    },
+    "subtypes": {
+     "overt": {
+      "ransomware": 55,
+      "extortion_only": 47
+     },
+     "covert": {
+      "stealer": 44,
+      "market_admin": 40,
+      "access_broker": 34,
+      "other_covert": 201,
+      "card": 77,
+      "bank_trojan": 38,
+      "espionage": 123,
+      "db_sale": 50,
+      "skimming": 5
+     }
+    },
+    "age_quartiles": {
+     "overt_only": [
+      25.0,
+      30.5,
+      36.75
+     ],
+     "covert_only": [
+      27.0,
+      32.0,
+      38.0
+     ],
+     "both": [
+      25.25,
+      33.5,
+      38.0
+     ]
+    },
+    "n_events": 304
+   },
+   "ci": {
+    "span_diff": [
+     -2,
+     0.0,
+     2000
+    ],
+    "solo_noacc_diff": [
+     -0.07453603277898288,
+     0.1967595971391038,
+     2000
+    ],
+    "age_diff": [
+     -5.0,
+     2,
+     2000
+    ],
+    "fsu_diff": [
+     -0.14150401836968998,
+     0.2669683257918552,
+     2000
+    ],
+    "fsu_log_or": [
+     -0.7830299386289051,
+     1.2243578654352723,
+     2000
+    ],
+    "at_large_diff": [
+     -0.2582293362271659,
+     0.05317324185248712,
+     2000
+    ],
+    "event_size_mean_diff": [
+     -1.52551263710062,
+     -0.4379065040650405,
+     2000
+    ],
+    "event_size_median_diff": [
+     0,
+     0.0,
+     2000
+    ],
+    "named_mean_diff": [
+     -3.959975369458128,
+     -1.1365688487584649,
+     2000
+    ],
+    "cross_from_overt": [
+     0.1728395061728395,
+     0.46875,
+     2000
+    ],
+    "cross_from_covert": [
+     0.029850746268656716,
+     0.09746588693957114,
+     2000
+    ],
+    "c2o_share": [
+     0.5,
+     1.0,
+     1995
+    ],
+    "solo_diff": [
+     -0.08075491759702286,
+     0.11065573770491804,
+     2000
+    ],
+    "top3_diff": [
+     -0.20343137254901955,
+     0.19186980002919285,
+     2000
+    ],
+    "hhi_diff": [
+     -0.09336759427504523,
+     0.149292331769438,
+     2000
+    ],
+    "invest_diff": [
+     -0.0838105153565851,
+     0.21826987307949233,
+     2000
+    ],
+    "extradition_diff": [
+     -0.055567661799956425,
+     0.3075316169828365,
+     2000
+    ],
+    "state_share_overt_any": [
+     0.01098901098901099,
+     0.12121212121212122,
+     2000
+    ]
+   }
+  }
+ ],
+ "score": {
+  "user": {
+   "U1": "合わなかった",
+   "U2": "合わなかった",
+   "U3": "合わなかった",
+   "U4": "決められない",
+   "U5": "合った",
+   "U6": "決められない"
+  },
+  "claude": {
+   "C1": 1,
+   "C2": 0,
+   "C3": 0,
+   "C4": 1,
+   "C5": 1,
+   "C6": 0,
+   "C7": 0,
+   "C8": 0,
+   "C9": 0,
+   "C10": 0,
+   "C11": 0,
+   "C12": 0,
+   "C13": 1
+  },
+  "claude_prob": {
+   "C1": 0.6,
+   "C2": 0.55,
+   "C3": 0.65,
+   "C4": 0.7,
+   "C5": 0.2,
+   "C6": 0.8,
+   "C7": 0.7,
+   "C8": 0.5,
+   "C9": 0.6,
+   "C10": 0.65,
+   "C11": 0.45,
+   "C12": 0.75,
+   "C13": 0.6
+  },
+  "brier": 0.36173076923076924,
+  "n_scored": 13
+ },
+ "wci": {
+  "overt_vs_attack": 0.2627127222041009,
+  "n_overt": 50,
+  "covert_vs_data": 0.3655130933236923,
+  "n_covert": 69
+ },
+ "B": 2000,
+ "seed": 20261204
+}

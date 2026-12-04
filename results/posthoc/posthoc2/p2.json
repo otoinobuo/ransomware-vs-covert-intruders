@@ -1,0 +1,1154 @@
+{
+ "label": "事後の集計。事前に決めた比較ではない",
+ "B": 2000,
+ "seed": 20261204,
+ "n": {
+  "overt_only": 77,
+  "covert_only": 507,
+  "both": 65
+ },
+ "n_events": 312,
+ "item1": {
+  "covert_sub": {
+   "access_broker": {
+    "n": 36,
+    "with_overt": 3,
+    "point": 0.08333333333333333,
+    "ci": [
+     0.0,
+     0.18518518518518517
+    ],
+    "n_boot": 2000
+   },
+   "bank_trojan": {
+    "n": 47,
+    "with_overt": 16,
+    "point": 0.3404255319148936,
+    "ci": [
+     0.0,
+     0.6052631578947368
+    ],
+    "n_boot": 2000
+   },
+   "card": {
+    "n": 77,
+    "with_overt": 4,
+    "point": 0.05194805194805195,
+    "ci": [
+     0.011111111111111112,
+     0.1095890410958904
+    ],
+    "n_boot": 2000
+   },
+   "db_sale": {
+    "n": 52,
+    "with_overt": 6,
+    "point": 0.11538461538461539,
+    "ci": [
+     0.019230769230769232,
+     0.2903225806451613
+    ],
+    "n_boot": 2000
+   },
+   "espionage": {
+    "n": 128,
+    "with_overt": 8,
+    "point": 0.0625,
+    "ci": [
+     0.02027027027027027,
+     0.13592233009708737
+    ],
+    "n_boot": 2000
+   },
+   "market_admin": {
+    "n": 40,
+    "with_overt": 0,
+    "point": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "n_boot": 2000
+   },
+   "other_covert": {
+    "n": 215,
+    "with_overt": 15,
+    "point": 0.06976744186046512,
+    "ci": [
+     0.023474178403755867,
+     0.12663755458515283
+    ],
+    "n_boot": 2000
+   },
+   "skimming": {
+    "n": 5,
+    "with_overt": 0,
+    "point": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "n_boot": 1964
+   },
+   "stealer": {
+    "n": 71,
+    "with_overt": 26,
+    "point": 0.36619718309859156,
+    "ci": [
+     0.0,
+     0.6434782608695652
+    ],
+    "n_boot": 2000
+   }
+  },
+  "overt_sub": {
+   "extortion_only": {
+    "n": 47,
+    "with_covert": 16,
+    "point": 0.3404255319148936,
+    "ci": [
+     0.18421052631578946,
+     0.5
+    ],
+    "n_boot": 2000
+   },
+   "ransomware": {
+    "n": 96,
+    "with_covert": 49,
+    "point": 0.5104166666666666,
+    "ci": [
+     0.1896551724137931,
+     0.7238805970149254
+    ],
+    "n_boot": 2000
+   }
+  },
+  "both_overt_x_covert": {
+   "ransomware x stealer": 20,
+   "ransomware x bank_trojan": 10,
+   "ransomware x other_covert": 7,
+   "extortion_only x other_covert": 4,
+   "ransomware x bank_trojan + stealer": 4,
+   "extortion_only x db_sale": 4,
+   "extortion_only x card": 3,
+   "ransomware x access_broker": 3,
+   "extortion_only x espionage + other_covert": 2,
+   "extortion_only x espionage": 1,
+   "extortion_only x db_sale + espionage": 1,
+   "ransomware x bank_trojan + espionage": 1,
+   "ransomware x card": 1,
+   "ransomware x espionage": 1,
+   "ransomware x espionage + stealer": 1,
+   "extortion_only x db_sale + espionage + other_covert": 1,
+   "ransomware x bank_trojan + other_covert + stealer": 1
+  }
+ },
+ "item2": {
+  "n_both": 65,
+  "same_record": 59,
+  "separate_records": 6,
+  "separate_detail": {
+   "同じ表記の氏名でつながる": 5,
+   "（参考）merge_groups.txt に載る人（大文字小文字だけの違いも含む）": 4,
+   "（参考）merge_overrides.tsv の組が 2 つの記載にまたがる人": 0,
+   "（参考）上の 2 つのどちらか": 4,
+   "綴り違いの名寄せだけでつながる（両側で氏名の表記が全て異なる）": 1
+  }
+ },
+ "item3": {
+  "full": {
+   "cross_from_overt": 0.45774647887323944,
+   "cross_from_covert": 0.11363636363636363
+  },
+  "cross_from_overt_min": 0.3504273504273504,
+  "cross_from_overt_max": 0.48148148148148145,
+  "cross_from_covert_min": 0.07522935779816514,
+  "cross_from_covert_max": 0.11818181818181818,
+  "top5_by_max_abs_change": [
+   {
+    "event": "E1226",
+    "n_people": 28,
+    "n_both": 24,
+    "top_groups": [
+     [
+      "Trickbot",
+      25
+     ],
+     [
+      "Trickbot Group",
+      19
+     ]
+    ],
+    "cross_from_overt_without": 0.3504273504273504,
+    "cross_from_covert_without": 0.07522935779816514
+   },
+   {
+    "event": "E1266",
+    "n_people": 8,
+    "n_both": 7,
+    "top_groups": [
+     [
+      "Trickbot",
+      7
+     ],
+     [
+      "Wizard Spider",
+      7
+     ]
+    ],
+    "cross_from_overt_without": 0.42962962962962964,
+    "cross_from_covert_without": 0.10283687943262411
+   },
+   {
+    "event": "E0106",
+    "n_people": 7,
+    "n_both": 0,
+    "top_groups": [
+     [
+      "LockBit",
+      7
+     ],
+     [
+      "Hive",
+      1
+     ]
+    ],
+    "cross_from_overt_without": 0.48148148148148145,
+    "cross_from_covert_without": 0.11363636363636363
+   },
+   {
+    "event": "E0066",
+    "n_people": 7,
+    "n_both": 5,
+    "top_groups": [
+     [
+      "Wicked Spider",
+      5
+     ],
+     [
+      "Barium",
+      5
+     ]
+    ],
+    "cross_from_overt_without": 0.43795620437956206,
+    "cross_from_covert_without": 0.10619469026548672
+   },
+   {
+    "event": "E0096",
+    "n_people": 3,
+    "n_both": 3,
+    "top_groups": [
+     [
+      "ShinyHunters",
+      3
+     ]
+    ],
+    "cross_from_overt_without": 0.4460431654676259,
+    "cross_from_covert_without": 0.10896309314586995
+   }
+  ],
+  "n_events_covert_view_under_10pct": 1,
+  "n_events": 312
+ },
+ "item4": {
+  "largest_event": "E1226",
+  "agree_all": {
+   "matched": 1282,
+   "agree": 1208,
+   "agree_rate": 0.9422776911076443,
+   "unmatched": 94,
+   "confusion": {
+    "1次=group 2つ目=group": 33,
+    "1次=group 2つ目=person": 70,
+    "1次=person 2つ目=group": 4,
+    "1次=person 2つ目=person": 1175
+   }
+  },
+  "agree_largest_event": {
+   "matched": 87,
+   "agree": 61,
+   "agree_rate": 0.7011494252873564,
+   "unmatched": 0,
+   "confusion": {
+    "1次=group 2つ目=group": 7,
+    "1次=group 2つ目=person": 26,
+    "1次=person 2つ目=person": 54
+   }
+  },
+  "largest_event_n_both": 24,
+  "largest_event_type_second": {
+   "both": 13,
+   "covert_only": 10,
+   "overt_only": 1
+  },
+  "largest_event_n_records_by_source": {
+   "overt": {
+    "doj": 5,
+    "nonus": 2,
+    "sanction": 3
+   },
+   "covert": {
+    "doj": 6,
+    "nonus": 2,
+    "sanction": 1
+   },
+   "any": {
+    "doj": 6,
+    "nonus": 2,
+    "sanction": 3
+   }
+  },
+  "largest_event_n_records_by_source_total": {
+   "overt": 10,
+   "covert": 9,
+   "any": 11
+  },
+  "both_in_non_us_records": 36,
+  "both_in_nonus_source": 30,
+  "non_us_records": 12,
+  "non_us_records_detail": [
+   [
+    "30001 (www.bka.de; nonus)",
+    9
+   ],
+   [
+    "30002 (www.bka.de; nonus)",
+    8
+   ],
+   [
+    "30041 (www.nationalcrimeagency.gov.uk; nonus)",
+    7
+   ],
+   [
+    "20023 (www.gov.uk; sanction)",
+    7
+   ],
+   [
+    "30003 (www.bka.de; nonus)",
+    7
+   ],
+   [
+    "20026 (www.gov.uk; sanction)",
+    6
+   ],
+   [
+    "20041 (www.gov.uk; sanction)",
+    4
+   ],
+   [
+    "30004 (www.bka.de; nonus)",
+    1
+   ],
+   [
+    "30061 (www.nationalcrimeagency.gov.uk; nonus)",
+    1
+   ],
+   [
+    "30074 (www.nationalcrimeagency.gov.uk; nonus)",
+    1
+   ],
+   [
+    "30076 (www.nationalcrimeagency.gov.uk; nonus)",
+    1
+   ],
+   [
+    "20030 (www.gov.uk; sanction)",
+    1
+   ]
+  ],
+  "non_us_people_per_record_distribution": {
+   "1": 5,
+   "4": 1,
+   "6": 1,
+   "7": 3,
+   "8": 1,
+   "9": 1
+  }
+ },
+ "item5": {
+  "n_records": {
+   "overt_only": {
+    "1": 31,
+    "2": 19,
+    "3+": 27
+   },
+   "covert_only": {
+    "1": 245,
+    "2": 113,
+    "3+": 149
+   },
+   "both": {
+    "1": 30,
+    "2": 8,
+    "3+": 27
+   }
+  },
+  "n_sources": {
+   "overt_only": {
+    "1": 67,
+    "2": 9,
+    "3+": 1
+   },
+   "covert_only": {
+    "1": 469,
+    "2": 38,
+    "3+": 0
+   },
+   "both": {
+    "1": 44,
+    "2": 16,
+    "3+": 5
+   }
+  },
+  "both_share_by_n_records": {
+   "1": {
+    "n": 306,
+    "n_both": 30,
+    "point": 0.09803921568627451,
+    "ci": [
+     0.029069767441860465,
+     0.18055555555555555
+    ],
+    "n_boot": 2000
+   },
+   "2": {
+    "n": 140,
+    "n_both": 8,
+    "point": 0.05714285714285714,
+    "ci": [
+     0.023622047244094488,
+     0.09923664122137404
+    ],
+    "n_boot": 2000
+   },
+   "3+": {
+    "n": 203,
+    "n_both": 27,
+    "point": 0.1330049261083744,
+    "ci": [
+     0.034482758620689655,
+     0.26587301587301587
+    ],
+    "n_boot": 2000
+   }
+  },
+  "n_records_ge2": {
+   "overt_only": 46,
+   "covert_only": 262,
+   "both": 35
+  },
+  "ge2": {
+   "al": {
+    "O": {
+     "point": 0.15789473684210525,
+     "ci": [
+      0.0,
+      0.31343283582089554
+     ],
+     "n_boot": 2000
+    },
+    "C": {
+     "point": 0.2237442922374429,
+     "ci": [
+      0.11224489795918367,
+      0.33852140077821014
+     ],
+     "n_boot": 2000
+    },
+    "B": {
+     "point": 0.5555555555555556,
+     "ci": [
+      0.19047619047619047,
+      0.7352941176470589
+     ],
+     "n_boot": 2000
+    },
+    "B-O": {
+     "point": 0.3976608187134503,
+     "ci": [
+      -0.006349206349206354,
+      0.6568405139833711
+     ],
+     "n_boot": 2000
+    },
+    "B-C": {
+     "point": 0.33181126331811267,
+     "ci": [
+      -0.0332618025751073,
+      0.541334300217549
+     ],
+     "n_boot": 2000
+    }
+   },
+   "inv": {
+    "O": {
+     "point": 0.43478260869565216,
+     "ci": [
+      0.22727272727272727,
+      0.5970149253731343
+     ],
+     "n_boot": 2000
+    },
+    "C": {
+     "point": 0.3320610687022901,
+     "ci": [
+      0.24583333333333332,
+      0.4166666666666667
+     ],
+     "n_boot": 2000
+    },
+    "B": {
+     "point": 0.6,
+     "ci": [
+      0.42857142857142855,
+      0.76
+     ],
+     "n_boot": 2000
+    },
+    "B-O": {
+     "point": 0.16521739130434782,
+     "ci": [
+      -0.06702127659574464,
+      0.41685144124168516
+     ],
+     "n_boot": 2000
+    },
+    "B-C": {
+     "point": 0.2679389312977099,
+     "ci": [
+      0.078875603104678,
+      0.43750000000000006
+     ],
+     "n_boot": 2000
+    }
+   },
+   "ex": {
+    "O": {
+     "point": 0.6060606060606061,
+     "ci": [
+      0.391304347826087,
+      0.8518518518518519
+     ],
+     "n_boot": 2000
+    },
+    "C": {
+     "point": 0.5874439461883408,
+     "ci": [
+      0.46255506607929514,
+      0.7117903930131004
+     ],
+     "n_boot": 2000
+    },
+    "B": {
+     "point": 0.2647058823529412,
+     "ci": [
+      0.11627906976744186,
+      0.6428571428571429
+     ],
+     "n_boot": 2000
+    },
+    "B-O": {
+     "point": -0.3413547237076649,
+     "ci": [
+      -0.6041465766634523,
+      0.05691056910569103
+     ],
+     "n_boot": 2000
+    },
+    "B-C": {
+     "point": -0.32273806383539966,
+     "ci": [
+      -0.5083956367201863,
+      0.03278236914600552
+     ],
+     "n_boot": 2000
+    }
+   }
+  },
+  "all_for_comparison": {
+   "al": {
+    "O": {
+     "point": 0.13559322033898305,
+     "ci": [
+      0.02040816326530612,
+      0.2631578947368421
+     ],
+     "n_boot": 2000
+    },
+    "C": {
+     "point": 0.21865889212827988,
+     "ci": [
+      0.11824324324324324,
+      0.32439024390243903
+     ],
+     "n_boot": 2000
+    },
+    "B": {
+     "point": 0.7021276595744681,
+     "ci": [
+      0.3125,
+      0.8372093023255814
+     ],
+     "n_boot": 2000
+    },
+    "B-O": {
+     "point": 0.5665344392354851,
+     "ci": [
+      0.1748148148148148,
+      0.75
+     ],
+     "n_boot": 2000
+    },
+    "B-C": {
+     "point": 0.4834687674461882,
+     "ci": [
+      0.0964734190540642,
+      0.6557142857142857
+     ],
+     "n_boot": 2000
+    }
+   },
+   "inv": {
+    "O": {
+     "point": 0.3246753246753247,
+     "ci": [
+      0.17647058823529413,
+      0.4625
+     ],
+     "n_boot": 2000
+    },
+    "C": {
+     "point": 0.2564102564102564,
+     "ci": [
+      0.1922365988909427,
+      0.3206831119544592
+     ],
+     "n_boot": 2000
+    },
+    "B": {
+     "point": 0.6307692307692307,
+     "ci": [
+      0.4339622641509434,
+      0.7301587301587301
+     ],
+     "n_boot": 2000
+    },
+    "B-O": {
+     "point": 0.3060939060939061,
+     "ci": [
+      0.05583524027459952,
+      0.4868852459016393
+     ],
+     "n_boot": 2000
+    },
+    "B-C": {
+     "point": 0.37435897435897436,
+     "ci": [
+      0.16991933385376007,
+      0.49134328358208956
+     ],
+     "n_boot": 2000
+    }
+   },
+   "ex": {
+    "O": {
+     "point": 0.6842105263157895,
+     "ci": [
+      0.5106382978723404,
+      0.8529411764705882
+     ],
+     "n_boot": 2000
+    },
+    "C": {
+     "point": 0.6243654822335025,
+     "ci": [
+      0.5275938189845475,
+      0.7189189189189189
+     ],
+     "n_boot": 2000
+    },
+    "B": {
+     "point": 0.19672131147540983,
+     "ci": [
+      0.08333333333333333,
+      0.5
+     ],
+     "n_boot": 2000
+    },
+    "B-O": {
+     "point": -0.48748921484037966,
+     "ci": [
+      -0.6912878787878788,
+      -0.1785714285714286
+     ],
+     "n_boot": 2000
+    },
+    "B-C": {
+     "point": -0.4276441707580927,
+     "ci": [
+      -0.5755727762803234,
+      -0.14349265466583905
+     ],
+     "n_boot": 2000
+    }
+   }
+  }
+ },
+ "item6": {
+  "invest_items": {
+   "own_malware": {
+    "O": {
+     "point": 0.14285714285714285,
+     "ci": [
+      0.047619047619047616,
+      0.2376237623762376
+     ],
+     "n_boot": 2000
+    },
+    "C": {
+     "point": 0.10059171597633136,
+     "ci": [
+      0.0706401766004415,
+      0.13501144164759726
+     ],
+     "n_boot": 2000
+    },
+    "B": {
+     "point": 0.4461538461538462,
+     "ci": [
+      0.15384615384615385,
+      0.5949367088607594
+     ],
+     "n_boot": 2000
+    },
+    "B-O": {
+     "point": 0.30329670329670333,
+     "ci": [
+      -0.01242469879518071,
+      0.48942307692307685
+     ],
+     "n_boot": 2000
+    },
+    "B-C": {
+     "point": 0.3455621301775148,
+     "ci": [
+      0.04886363636363636,
+      0.5012397810129379
+     ],
+     "n_boot": 2000
+    }
+   },
+   "bought": {
+    "O": {
+     "point": 0.012987012987012988,
+     "ci": [
+      0.0,
+      0.043478260869565216
+     ],
+     "n_boot": 2000
+    },
+    "C": {
+     "point": 0.0670611439842209,
+     "ci": [
+      0.03765690376569038,
+      0.0982532751091703
+     ],
+     "n_boot": 2000
+    },
+    "B": {
+     "point": 0.03076923076923077,
+     "ci": [
+      0.0,
+      0.1111111111111111
+     ],
+     "n_boot": 2000
+    },
+    "B-O": {
+     "point": 0.017782217782217783,
+     "ci": [
+      -0.027777777777777776,
+      0.10336134453781512
+     ],
+     "n_boot": 2000
+    },
+    "B-C": {
+     "point": -0.03629191321499013,
+     "ci": [
+      -0.08396946564885496,
+      0.048419812863966495
+     ],
+     "n_boot": 2000
+    }
+   },
+   "exploited_vuln": {
+    "O": {
+     "point": 0.18181818181818182,
+     "ci": [
+      0.07272727272727272,
+      0.3
+     ],
+     "n_boot": 2000
+    },
+    "C": {
+     "point": 0.11439842209072978,
+     "ci": [
+      0.0635593220338983,
+      0.17298578199052134
+     ],
+     "n_boot": 2000
+    },
+    "B": {
+     "point": 0.18461538461538463,
+     "ci": [
+      0.07692307692307693,
+      0.41379310344827586
+     ],
+     "n_boot": 2000
+    },
+    "B-O": {
+     "point": 0.0027972027972028024,
+     "ci": [
+      -0.15946079237218477,
+      0.25041276829939463
+     ],
+     "n_boot": 2000
+    },
+    "B-C": {
+     "point": 0.07021696252465484,
+     "ci": [
+      -0.05066552168312581,
+      0.2982953343767184
+     ],
+     "n_boot": 2000
+    }
+   },
+   "researched_target": {
+    "O": {
+     "point": 0.05194805194805195,
+     "ci": [
+      0.0,
+      0.12244897959183673
+     ],
+     "n_boot": 2000
+    },
+    "C": {
+     "point": 0.005917159763313609,
+     "ci": [
+      0.0,
+      0.01717557251908397
+     ],
+     "n_boot": 2000
+    },
+    "B": {
+     "point": 0.03076923076923077,
+     "ci": [
+      0.0,
+      0.09523809523809523
+     ],
+     "n_boot": 2000
+    },
+    "B-O": {
+     "point": -0.02117882117882118,
+     "ci": [
+      -0.09943977591036415,
+      0.058741258741258746
+     ],
+     "n_boot": 2000
+    },
+    "B-C": {
+     "point": 0.024852071005917162,
+     "ci": [
+      -0.01073345259391771,
+      0.09090909090909091
+     ],
+     "n_boot": 2000
+    }
+   }
+  },
+  "own_malware_covert_split": {
+   "stealer_or_bank_trojan": {
+    "n": 74,
+    "point": 0.3918918918918919,
+    "ci": [
+     0.26229508196721313,
+     0.5483870967741935
+    ],
+    "n_boot": 2000
+   },
+   "other": {
+    "n": 433,
+    "point": 0.050808314087759814,
+    "ci": [
+     0.026442307692307692,
+     0.07960199004975124
+    ],
+    "n_boot": 2000
+   }
+  },
+  "both_overlap_at_large_notreaty_fsu_state": {
+   "4": 11,
+   "3": 29,
+   "2": 3,
+   "1": 12,
+   "0": 10
+  },
+  "both_flag_counts": {
+   "at_large": 33,
+   "no_treaty": 49,
+   "fsu": 42,
+   "state_link": 25
+  },
+  "at_large_by_first_year": {
+   "e": {
+    "overt_only": {
+     "n_known": 20,
+     "point": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "n_boot": 2000
+    },
+    "covert_only": {
+     "n_known": 215,
+     "point": 0.20930232558139536,
+     "ci": [
+      0.10344827586206896,
+      0.32170542635658916
+     ],
+     "n_boot": 2000
+    },
+    "both": {
+     "n_known": 9,
+     "point": 0.7777777777777778,
+     "ci": [
+      0.3333333333333333,
+      1.0
+     ],
+     "n_boot": 1997
+    }
+   },
+   "l": {
+    "overt_only": {
+     "n_known": 39,
+     "point": 0.20512820512820512,
+     "ci": [
+      0.03571428571428571,
+      0.36
+     ],
+     "n_boot": 2000
+    },
+    "covert_only": {
+     "n_known": 128,
+     "point": 0.234375,
+     "ci": [
+      0.07446808510638298,
+      0.4074074074074074
+     ],
+     "n_boot": 2000
+    },
+    "both": {
+     "n_known": 38,
+     "point": 0.6842105263157895,
+     "ci": [
+      0.09090909090909091,
+      0.84
+     ],
+     "n_boot": 2000
+    }
+   }
+  }
+ },
+ "item7": {
+  "n_events": 312,
+  "n_clusters": 281,
+  "largest_clusters": [
+   {
+    "n_events": 7,
+    "n_people": 41,
+    "groups": [
+     "Akira",
+     "Conti",
+     "Dyre",
+     "Karakurt",
+     "Qakbot",
+     "Royal",
+     "Ryuk",
+     "SchoolBoys Ransomware",
+     "Smart",
+     "TommyLeaks",
+     "Trickbot",
+     "Trickbot Group"
+    ]
+   },
+   {
+    "n_events": 4,
+    "n_people": 12,
+    "groups": [
+     "Avaddon",
+     "Babuk",
+     "HIVE",
+     "Hive",
+     "LockBit",
+     "LockerGoga",
+     "MegaCortex",
+     "National Hazard Society",
+     "Nefilim",
+     "REvil",
+     "RansomEXX",
+     "Sodinokibi"
+    ]
+   },
+   {
+    "n_events": 4,
+    "n_people": 10,
+    "groups": [
+     "E-Root Marketplace",
+     "Marketplace",
+     "Marketplace A",
+     "SSNDOB Marketplace",
+     "xDedic Marketplace"
+    ]
+   }
+  ],
+  "cluster_size_distribution": {
+   "1": 266,
+   "2": 6,
+   "3": 5,
+   "4": 3,
+   "7": 1
+  },
+  "point": {
+   "cross_from_overt": 0.45774647887323944,
+   "cross_from_covert": 0.11363636363636363,
+   "age_diff": -0.5,
+   "fsu_diff": 0.07393939393939397,
+   "at_large_diff": -0.08306567178929683,
+   "invest_diff": 0.06826506826506828
+  },
+  "ci_event": {
+   "cross_from_overt": {
+    "ci": [
+     0.24603174603174602,
+     0.6349206349206349
+    ],
+    "n_boot": 2000
+   },
+   "cross_from_covert": {
+    "ci": [
+     0.047377326565143825,
+     0.20105820105820105
+    ],
+    "n_boot": 2000
+   },
+   "age_diff": {
+    "ci": [
+     -4.0,
+     2.0
+    ],
+    "n_boot": 2000
+   },
+   "fsu_diff": {
+    "ci": [
+     -0.11747346915612053,
+     0.26120060081835605
+    ],
+    "n_boot": 2000
+   },
+   "at_large_diff": {
+    "ci": [
+     -0.2462872472932835,
+     0.07725708026912848
+    ],
+    "n_boot": 2000
+   },
+   "invest_diff": {
+    "ci": [
+     -0.09841525651356436,
+     0.2167755991285403
+    ],
+    "n_boot": 2000
+   }
+  },
+  "ci_cluster": {
+   "cross_from_overt": {
+    "ci": [
+     0.23076923076923078,
+     0.6280487804878049
+    ],
+    "n_boot": 2000
+   },
+   "cross_from_covert": {
+    "ci": [
+     0.04056795131845842,
+     0.21913043478260869
+    ],
+    "n_boot": 2000
+   },
+   "age_diff": {
+    "ci": [
+     -4.0,
+     2.5
+    ],
+    "n_boot": 2000
+   },
+   "fsu_diff": {
+    "ci": [
+     -0.17445571236082547,
+     0.2934626436781609
+    ],
+    "n_boot": 2000
+   },
+   "at_large_diff": {
+    "ci": [
+     -0.2563505914291254,
+     0.0804807133165342
+    ],
+    "n_boot": 2000
+   },
+   "invest_diff": {
+    "ci": [
+     -0.09395694135115071,
+     0.2172753687152893
+    ],
+    "n_boot": 2000
+   }
+  }
+ },
+ "item8": {
+  "group_only_people": 157,
+  "added_by_including": 123,
+  "not_added": 34,
+  "not_added_reasons": {
+   "スキミングだけ": 34
+  },
+  "doj": {
+   "both_in_persons_csv_with_doj_record": 40,
+   "both_types_within_doj_records_alone": 32,
+   "needs_non_doj_record": 8,
+   "both_in_persons_doj_csv": 32,
+   "difference": 8,
+   "persons_doj_both_matched_by_name_to_main_type": {
+    "both": 31,
+    "not_in_main": 1
+   }
+  },
+  "truncated": {
+   "n_records": 8,
+   "by_dir": {
+    "chunks": 3,
+    "chunks_n": 2,
+    "chunks_s": 3
+   },
+   "ends_with_TRUNCATED": 5,
+   "len_exactly_20000": 3,
+   "persons_in_scope_all_rows": 6,
+   "persons_in_main_649": 6,
+   "both_in_main": 1,
+   "records_with_persons": 1
+  }
+ },
+ "spec_notes": {
+  "item7_cluster": "集団名を小文字化し英数字以外を空白にそろえ、語単位の包含（Trickbot ⊂ Trickbot Group）か同名の集団を 1 つでも共有する事件をつないだ。3 字未満の 1 語の集団名は使わない"
+ }
+}

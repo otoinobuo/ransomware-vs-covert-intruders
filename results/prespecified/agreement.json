@@ -1,0 +1,50 @@
+{
+ "n_records_both": 1891,
+ "n_second_records": 1891,
+ "second_bad_form_share": 0.0005288207297726071,
+ "kappa_in_scope": 0.7560497591137911,
+ "agree_in_scope": 0.878900052882073,
+ "n_persons_matched": 2299,
+ "persons_only_first": 140,
+ "persons_only_second": 585,
+ "kappa_type": 0.6926823499975149,
+ "agree_type": 0.8982166159199652,
+ "kappa_type_subtype": 0.5747590437121779,
+ "agree_type_subtype": 0.6285341452805567,
+ "roles_jaccard_mean": 0.4511816731912426,
+ "kappa_roles": {
+  "access_supply": 0.16192625473264097,
+  "develop": 0.6375804479606405,
+  "intrude": 0.38487506786462183,
+  "launder": 0.35903952860808946,
+  "market_admin": 0.5656285329327416,
+  "negotiate": 0.3622913331309368,
+  "operate": 0.5211484393455932,
+  "other": 0.08428841751156374,
+  "vendor": 0.5666927584674947
+ },
+ "in_scope_table": {
+  "no|no": 722,
+  "yes|yes": 940,
+  "no|yes": 129,
+  "unclear|no": 4,
+  "yes|no": 89,
+  "unclear|yes": 7
+ },
+ "type_table": {
+  "covert_only|covert_only": 1773,
+  "both|both": 67,
+  "overt_only|overt_only": 203,
+  "covert_only|none": 25,
+  "covert_only|both": 29,
+  "overt_only|both": 47,
+  "both|overt_only": 9,
+  "none|overt_only": 3,
+  "both|covert_only": 28,
+  "overt_only|covert_only": 5,
+  "none|covert_only": 76,
+  "none|none": 22,
+  "covert_only|overt_only": 10,
+  "overt_only|none": 2
+ }
+}

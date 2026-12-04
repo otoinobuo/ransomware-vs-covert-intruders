@@ -1,0 +1,3091 @@
+{
+ "note": "【事後の分析】事前に決めた比較ではない。区間は事件単位のブートストラップ（B=2000、百分位 95%、種 20261204）。割合は 0〜1 の小数、年齢は歳、差は同じ単位。個人名は含まない（事件は番号）。",
+ "second_model_rebuild_cells_checked_vs_p5json": 40,
+ "V1": {
+  "n_draws": 40000,
+  "seed": 7,
+  "items": {
+   "fsu": {
+    "between_type": 0.212987012987013,
+    "p_ge_between_type": 0.098825,
+    "null_abs_median": 0.09386724386724388,
+    "eta_type_line": 0.03584756786727229,
+    "eta_null_median": 0.0070159464447856505,
+    "eta_null_p975": 0.06276123301985366,
+    "p_eta_ge_type_line": 0.100275,
+    "n_valid": 40000
+   },
+   "at_large": {
+    "between_type": 0.16813356070190882,
+    "p_ge_between_type": 0.18895,
+    "null_abs_median": 0.09126054358013119,
+    "eta_type_line": 0.026607653944567874,
+    "eta_null_median": 0.0074519765034618286,
+    "eta_null_p975": 0.06698750598241758,
+    "p_eta_ge_type_line": 0.177025,
+    "n_valid": 40000
+   },
+   "extradition": {
+    "between_type": -0.19216209240299403,
+    "p_ge_between_type": 0.131175,
+    "null_abs_median": 0.08936704154661212,
+    "eta_type_line": 0.02688553963712071,
+    "eta_null_median": 0.0056444473314745695,
+    "eta_null_p975": 0.05487255772745163,
+    "p_eta_ge_type_line": 0.125625,
+    "n_valid": 40000
+   },
+   "own_malware": {
+    "between_type": 0.18109842486873906,
+    "p_ge_between_type": 0.0027,
+    "null_abs_median": 0.04426757785371002,
+    "eta_type_line": 0.04649969009095708,
+    "eta_null_median": 0.0027783837610731873,
+    "eta_null_p975": 0.027866496116270997,
+    "p_eta_ge_type_line": 0.002825,
+    "n_valid": 40000
+   },
+   "invest_any": {
+    "between_type": 0.2083784759841098,
+    "p_ge_between_type": 0.0051,
+    "null_abs_median": 0.05304608717393117,
+    "eta_type_line": 0.035208518005964945,
+    "eta_null_median": 0.0022816484988652077,
+    "eta_null_p975": 0.023498867230641502,
+    "p_eta_ge_type_line": 0.005575,
+    "n_valid": 40000
+   },
+   "age_median": {
+    "between_type": 1.0,
+    "p_ge_between_type": 0.559725,
+    "null_abs_median": 1.0,
+    "eta_type_line": 0.0005989803941644609,
+    "eta_null_median": 0.0016498260686955406,
+    "eta_null_p975": 0.01717208253650581,
+    "p_eta_ge_type_line": 0.684325,
+    "n_valid": 40000
+   },
+   "solo": {
+    "between_type": -0.03580853960052227,
+    "p_ge_between_type": 0.3888,
+    "null_abs_median": 0.026793899491624293,
+    "eta_type_line": 0.0021954531747085853,
+    "eta_null_median": 0.0012292007258215365,
+    "eta_null_p975": 0.012871207959272343,
+    "p_eta_ge_type_line": 0.39095,
+    "n_valid": 40000
+   },
+   "state_link": {
+    "between_type": -0.013306664444259236,
+    "p_ge_between_type": 0.9266,
+    "null_abs_median": 0.08155446086480567,
+    "eta_type_line": 0.00016798155884465305,
+    "eta_null_median": 0.0065685188596565965,
+    "eta_null_p975": 0.05828801944907345,
+    "p_eta_ge_type_line": 0.927025,
+    "n_valid": 40000
+   }
+  },
+  "size1_min_max": [
+   142,
+   169
+  ]
+ },
+ "V2": {
+  "n_draws": 100000,
+  "seed": 7,
+  "overt_R_vs_X": {
+   "n_people": 142,
+   "sizes": [
+    96,
+    46
+   ],
+   "n_events": 75,
+   "items": {
+    "fsu": {
+     "actual": 0.6262719703977799,
+     "p_ge_actual": 0.00093,
+     "p_ge_between_type": 0.47783,
+     "null_abs_median": 0.20536540240518042,
+     "p_ge_actual_first4000_equals_p7": true
+    },
+    "at_large": {
+     "actual": 0.4204545454545454,
+     "p_ge_actual": 0.07104,
+     "p_ge_between_type": 0.60546,
+     "null_abs_median": 0.20996732026143794,
+     "p_ge_actual_first4000_equals_p7": true
+    },
+    "extradition": {
+     "actual": -0.6698717948717949,
+     "p_ge_actual": 0.00016,
+     "p_ge_between_type": 0.49841,
+     "null_abs_median": 0.19047619047619047,
+     "p_ge_actual_first4000_equals_p7": true
+    },
+    "own_malware": {
+     "actual": 0.3845108695652174,
+     "p_ge_actual": 0.00678,
+     "p_ge_between_type": 0.39447,
+     "null_abs_median": 0.1540880503144654,
+     "p_ge_actual_first4000_equals_p7": true
+    },
+    "invest_any": {
+     "actual": 0.3337862318840579,
+     "p_ge_actual": 0.00995,
+     "p_ge_between_type": 0.14179,
+     "null_abs_median": 0.10869565217391303,
+     "p_ge_actual_first4000_equals_p7": true
+    },
+    "age_median": {
+     "actual": 8.5,
+     "p_ge_actual": 0.00059,
+     "p_ge_between_type": 0.92474,
+     "null_abs_median": 2.0,
+     "p_ge_actual_first4000_equals_p7": true
+    },
+    "solo": {
+     "actual": -0.2608695652173913,
+     "p_ge_actual": 0.00025,
+     "p_ge_between_type": 0.54058,
+     "null_abs_median": 0.04220779220779221,
+     "p_ge_actual_first4000_equals_p7": true
+    },
+    "state_link": {
+     "actual": 0.17255434782608697,
+     "p_ge_actual": 0.3836,
+     "p_ge_between_type": 0.94154,
+     "null_abs_median": 0.14039855072463767,
+     "p_ge_actual_first4000_equals_p7": true
+    }
+   },
+   "size1_min": 96,
+   "size1_max": 120,
+   "size1_exact_share": 0.5049,
+   "size2_min": 22,
+   "size2_max": 46,
+   "big_event": {
+    "people": 25,
+    "in_first_share": 0.80933,
+    "people_ratio": 0.676056338028169
+   },
+   "size2_lt40_share": 0.15128
+  },
+  "covert_E_vs_O": {
+   "n_people": 433,
+   "sizes": [
+    120,
+    313
+   ],
+   "n_events": 218,
+   "items": {
+    "fsu": {
+     "actual": 0.09375704304710386,
+     "p_ge_actual": 0.48048,
+     "p_ge_between_type": 0.0617,
+     "null_abs_median": 0.08992065017434994,
+     "p_ge_actual_first4000_equals_p7": true
+    },
+    "at_large": {
+     "actual": 0.7094889237746381,
+     "p_ge_actual": 0.0,
+     "p_ge_between_type": 0.23704,
+     "null_abs_median": 0.10806270996640538,
+     "p_ge_actual_first4000_equals_p7": true
+    },
+    "extradition": {
+     "actual": -0.6198584697036709,
+     "p_ge_actual": 0.0,
+     "p_ge_between_type": 0.09867,
+     "null_abs_median": 0.08013385791163563,
+     "p_ge_actual_first4000_equals_p7": true
+    },
+    "own_malware": {
+     "actual": 0.06805111821086263,
+     "p_ge_actual": 0.02202,
+     "p_ge_between_type": 0.0,
+     "null_abs_median": 0.021938232161874335,
+     "p_ge_actual_first4000_equals_p7": true
+    },
+    "invest_any": {
+     "actual": 0.203727369542066,
+     "p_ge_actual": 0.00881,
+     "p_ge_between_type": 0.00732,
+     "null_abs_median": 0.053860489882854135,
+     "p_ge_actual_first4000_equals_p7": true
+    },
+    "age_median": {
+     "actual": 5.0,
+     "p_ge_actual": 0.00053,
+     "p_ge_between_type": 0.59366,
+     "null_abs_median": 1.0,
+     "p_ge_actual_first4000_equals_p7": true
+    },
+    "solo": {
+     "actual": -0.16224707135250266,
+     "p_ge_actual": 0.0004,
+     "p_ge_between_type": 0.43141,
+     "null_abs_median": 0.03373269435569755,
+     "p_ge_actual_first4000_equals_p7": true
+    },
+    "state_link": {
+     "actual": 0.9090255591054314,
+     "p_ge_actual": 0.0,
+     "p_ge_between_type": 0.9214,
+     "null_abs_median": 0.10165224232887488,
+     "p_ge_actual_first4000_equals_p7": true
+    }
+   },
+   "size1_min": 120,
+   "size1_max": 142,
+   "size1_exact_share": 0.49845,
+   "size2_min": 291,
+   "size2_max": 313,
+   "big_event": {
+    "people": 23,
+    "in_first_share": 0.29464,
+    "people_ratio": 0.27713625866050806
+   },
+   "size2_lt40_share": null
+  },
+  "covert_M_vs_O": {
+   "n_people": 387,
+   "sizes": [
+    74,
+    313
+   ],
+   "n_events": 225,
+   "items": {
+    "fsu": {
+     "actual": 0.34859880025069384,
+     "p_ge_actual": 0.00159,
+     "p_ge_between_type": 0.04891,
+     "null_abs_median": 0.07713313635956665,
+     "p_ge_actual_first4000_equals_p7": true
+    },
+    "at_large": {
+     "actual": 0.059829059829059825,
+     "p_ge_actual": 0.43078,
+     "p_ge_between_type": 0.01731,
+     "null_abs_median": 0.05117609663064207,
+     "p_ge_actual_first4000_equals_p7": true
+    },
+    "extradition": {
+     "actual": -0.23358395989974934,
+     "p_ge_actual": 0.04361,
+     "p_ge_between_type": 0.10088,
+     "null_abs_median": 0.08363355635615033,
+     "p_ge_actual_first4000_equals_p7": true
+    },
+    "own_malware": {
+     "actual": 0.35994301010275453,
+     "p_ge_actual": 0.0,
+     "p_ge_between_type": 0.00026,
+     "null_abs_median": 0.028685548293391427,
+     "p_ge_actual_first4000_equals_p7": true
+    },
+    "invest_any": {
+     "actual": 0.3100336758483723,
+     "p_ge_actual": 0.00012,
+     "p_ge_between_type": 0.00797,
+     "null_abs_median": 0.057551161385027194,
+     "p_ge_actual_first4000_equals_p7": true
+    },
+    "age_median": {
+     "actual": -1,
+     "p_ge_actual": 0.74171,
+     "p_ge_between_type": 0.74171,
+     "null_abs_median": 1.0,
+     "p_ge_actual_first4000_equals_p7": true
+    },
+    "solo": {
+     "actual": -0.13837319747862878,
+     "p_ge_actual": 0.01286,
+     "p_ge_between_type": 0.54319,
+     "null_abs_median": 0.038122787324065266,
+     "p_ge_actual_first4000_equals_p7": true
+    },
+    "state_link": {
+     "actual": 0.05159312667299888,
+     "p_ge_actual": 0.07429,
+     "p_ge_between_type": 0.73621,
+     "null_abs_median": 0.03186457555389594,
+     "p_ge_actual_first4000_equals_p7": true
+    }
+   },
+   "size1_min": 74,
+   "size1_max": 87,
+   "size1_exact_share": 0.58006,
+   "size2_min": 300,
+   "size2_max": 313,
+   "big_event": {
+    "people": 14,
+    "in_first_share": 0.19859,
+    "people_ratio": 0.19121447028423771
+   },
+   "size2_lt40_share": null
+  },
+  "rule_check": {
+   "overt_R_vs_X": {
+    "rules": {
+     "first": {
+      "draws": 100000,
+      "used": 100000,
+      "items": {
+       "fsu": {
+        "p_ge_actual": 0.00093,
+        "p_ge_between_type": 0.47783,
+        "k_ge_actual": 93
+       },
+       "at_large": {
+        "p_ge_actual": 0.07104,
+        "p_ge_between_type": 0.60546,
+        "k_ge_actual": 7104
+       },
+       "own_malware": {
+        "p_ge_actual": 0.00678,
+        "p_ge_between_type": 0.39447,
+        "k_ge_actual": 678
+       },
+       "extradition": {
+        "p_ge_actual": 0.00016,
+        "p_ge_between_type": 0.49841,
+        "k_ge_actual": 16
+       }
+      },
+      "size1_min_max": [
+       96,
+       120
+      ]
+     },
+     "second": {
+      "draws": 100000,
+      "used": 100000,
+      "items": {
+       "fsu": {
+        "p_ge_actual": 0.0016,
+        "p_ge_between_type": 0.51107,
+        "k_ge_actual": 160
+       },
+       "at_large": {
+        "p_ge_actual": 0.08859,
+        "p_ge_between_type": 0.61815,
+        "k_ge_actual": 8859
+       },
+       "own_malware": {
+        "p_ge_actual": 0.00866,
+        "p_ge_between_type": 0.44797,
+        "k_ge_actual": 866
+       },
+       "extradition": {
+        "p_ge_actual": 3e-05,
+        "p_ge_between_type": 0.51655,
+        "k_ge_actual": 3
+       }
+      },
+      "size1_min_max": [
+       72,
+       96
+      ]
+     },
+     "indep": {
+      "draws": 674203,
+      "used": 100000,
+      "items": {
+       "fsu": {
+        "p_ge_actual": 8e-05,
+        "p_ge_between_type": 0.31371,
+        "k_ge_actual": 8
+       },
+       "at_large": {
+        "p_ge_actual": 0.01485,
+        "p_ge_between_type": 0.39808,
+        "k_ge_actual": 1485
+       },
+       "own_malware": {
+        "p_ge_actual": 0.00051,
+        "p_ge_between_type": 0.22403,
+        "k_ge_actual": 51
+       },
+       "extradition": {
+        "p_ge_actual": 0.0,
+        "p_ge_between_type": 0.30557,
+        "k_ge_actual": 0
+       }
+      },
+      "accept_rate": 0.14832327948703877,
+      "size1_min_max": [
+       93,
+       99
+      ]
+     }
+    }
+   },
+   "covert_M_vs_O": {
+    "rules": {
+     "first": {
+      "draws": 100000,
+      "used": 100000,
+      "items": {
+       "fsu": {
+        "p_ge_actual": 0.00159,
+        "p_ge_between_type": 0.04891,
+        "k_ge_actual": 159
+       }
+      },
+      "size1_min_max": [
+       74,
+       87
+      ]
+     },
+     "second": {
+      "draws": 100000,
+      "used": 100000,
+      "items": {
+       "fsu": {
+        "p_ge_actual": 0.00153,
+        "p_ge_between_type": 0.04674,
+        "k_ge_actual": 153
+       }
+      },
+      "size1_min_max": [
+       61,
+       74
+      ]
+     },
+     "indep": {
+      "draws": 510745,
+      "used": 100000,
+      "items": {
+       "fsu": {
+        "p_ge_actual": 0.00101,
+        "p_ge_between_type": 0.0438,
+        "k_ge_actual": 101
+       }
+      },
+      "accept_rate": 0.19579242087538792,
+      "size1_min_max": [
+       71,
+       77
+      ]
+     }
+    }
+   }
+  }
+ },
+ "V3": {
+  "den": {
+   "a": {
+    "label": "型: 対峙型の行為がある",
+    "n_yes": 142,
+    "n_no": 507,
+    "at_large_known": [
+     106,
+     343
+    ],
+    "extradition_known": [
+     118,
+     394
+    ]
+   },
+   "b": {
+    "label": "ランサムウェアの記録がある",
+    "n_yes": 96,
+    "n_no": 553,
+    "at_large_known": [
+     66,
+     383
+    ],
+    "extradition_known": [
+     78,
+     434
+    ]
+   },
+   "c": {
+    "label": "ランサムウェア・stealer・bank_trojan のどれか（R と M）",
+    "n_yes": 170,
+    "n_no": 479,
+    "at_large_known": [
+     126,
+     323
+    ],
+    "extradition_known": [
+     138,
+     374
+    ]
+   },
+   "d": {
+    "label": "espionage の記録がある（主な集計の全員）",
+    "n_yes": 128,
+    "n_no": 521,
+    "at_large_known": [
+     55,
+     394
+    ],
+    "extradition_known": [
+     75,
+     437
+    ]
+   },
+   "e": {
+    "label": "国家との関係がある",
+    "n_yes": 153,
+    "n_no": 496,
+    "at_large_known": [
+     60,
+     389
+    ],
+    "extradition_known": [
+     96,
+     416
+    ]
+   },
+   "f": {
+    "label": "記録が米司法省だけ",
+    "n_yes": 535,
+    "n_no": 114,
+    "at_large_known": [
+     390,
+     59
+    ],
+    "extradition_known": [
+     420,
+     92
+    ]
+   },
+   "g": {
+    "label": "最初の記録が 2021 年以降",
+    "n_yes": 315,
+    "n_no": 334,
+    "at_large_known": [
+     205,
+     244
+    ],
+    "extradition_known": [
+     235,
+     277
+    ]
+   },
+   "h": {
+    "label": "事前に決めた比較の 2 群（overt-only 対 covert-only。dual-type を除く）",
+    "n_yes": 77,
+    "n_no": 507,
+    "at_large_known": [
+     59,
+     343
+    ],
+    "extradition_known": [
+     57,
+     394
+    ]
+   }
+  },
+  "fills": {
+   "a": {
+    "label": "型: 対峙型の行為がある",
+    "obs": [
+     0.026607653944567874,
+     [
+      7.273249407313403e-05,
+      0.14905354995249218
+     ]
+    ],
+    "all_at_large": [
+     0.003434654265393335,
+     [
+      6.571837485703945e-06,
+      0.04276601391001128
+     ]
+    ],
+    "all_held": [
+     0.023085399312162587,
+     [
+      6.524515735109425e-05,
+      0.1198825903503944
+     ]
+    ],
+    "opposite": [
+     0.023250743994012172,
+     0.14818488560639964
+    ],
+    "opposite_each": {
+     "yes_al_no_held": 0.14818488560639964,
+     "yes_held_no_al": 0.023250743994012172
+    }
+   },
+   "e": {
+    "label": "国家との関係がある",
+    "obs": [
+     0.348866534516078,
+     [
+      0.13160399747176607,
+      0.5463082370987413
+     ]
+    ],
+    "all_at_large": [
+     0.28497395465105374,
+     [
+      0.17440120459250885,
+      0.3913005425304088
+     ]
+    ],
+    "all_held": [
+     0.06864760974727234,
+     [
+      0.002264672956980639,
+      0.20182442727606897
+     ]
+    ],
+    "opposite": [
+     0.00034452826480056714,
+     0.5883085495799905
+    ],
+    "opposite_each": {
+     "yes_al_no_held": 0.5883085495799905,
+     "yes_held_no_al": 0.00034452826480056714
+    }
+   },
+   "f": {
+    "label": "記録が米司法省だけ",
+    "obs": [
+     0.32335105527682967,
+     [
+      0.1128998100833401,
+      0.5180828050589423
+     ]
+    ],
+    "all_at_large": [
+     0.18084367655432435,
+     [
+      0.0828491639079099,
+      0.27830679231830896
+     ]
+    ],
+    "all_held": [
+     0.11888333053664588,
+     [
+      0.01562906837473312,
+      0.26199555634313165
+     ]
+    ],
+    "opposite": [
+     0.003490330087842521,
+     0.513551569766113
+    ],
+    "opposite_each": {
+     "yes_al_no_held": 0.003490330087842521,
+     "yes_held_no_al": 0.513551569766113
+    }
+   }
+  },
+  "second_model": {
+   "a": {
+    "label": "型: 対峙型の行為がある",
+    "eta2": {
+     "at_large": 0.012007708211031396,
+     "extradition": 0.029463137459658433
+    },
+    "ci": {
+     "at_large": [
+      3.0104168821908074e-05,
+      0.08278404797290136
+     ],
+     "extradition": [
+      8.170961659304779e-05,
+      0.12946161241707407
+     ]
+    },
+    "at_large_known": 541,
+    "state_link_count": 116
+   },
+   "e": {
+    "label": "国家との関係がある",
+    "eta2": {
+     "at_large": 0.340224403478143,
+     "extradition": 0.22902147135735781
+    },
+    "ci": {
+     "at_large": [
+      0.16333363553557187,
+      0.5442376296507005
+     ],
+     "extradition": [
+      0.10514378027404235,
+      0.387761063239375
+     ]
+    },
+    "at_large_known": 541,
+    "state_link_count": 116
+   },
+   "f": {
+    "label": "記録が米司法省だけ",
+    "eta2": {
+     "at_large": 0.2754104615026859,
+     "extradition": 0.281184007988038
+    },
+    "ci": {
+     "at_large": [
+      0.12385117710429525,
+      0.4219358667955539
+     ],
+     "extradition": [
+      0.11288746616953259,
+      0.4308998302207129
+     ]
+    },
+    "at_large_known": 541,
+    "state_link_count": 116
+   }
+  },
+  "four_cell": {
+   "eta2": 0.5359054055267334,
+   "ci": [
+    0.29986316919772976,
+    0.7220672641983353
+   ],
+   "additive_r2": 0.4977677796169583,
+   "n_known": 449,
+   "cell_known_counts": {
+    "state0_doj_only0": 33,
+    "state0_doj_only1": 356,
+    "state1_doj_only0": 26,
+    "state1_doj_only1": 34
+   }
+  },
+  "extra_lines": {
+   "sentenced_x_at_large": 0.3561940318697076,
+   "fsu_x_extradition": [
+    0.4402891720733879,
+    [
+     0.26943979787062416,
+     0.5906433207718714
+    ]
+   ]
+  }
+ },
+ "V4": {
+  "largest_both_event": "E1226",
+  "conds": {
+   "main": {
+    "n_people": 649,
+    "n_events": 312,
+    "eta2": {
+     "fsu": 0.03584756786727229,
+     "at_large": 0.026607653944567874,
+     "extradition": 0.02688553963712071,
+     "own_malware": 0.04649969009095708,
+     "invest_any": 0.035208518005964945,
+     "age_median": 0.0005989803941644609,
+     "solo": 0.0021954531747085853,
+     "state_link": 0.00016798155884465305
+    },
+    "ci": {
+     "fsu": [
+      0.00010497342996197114,
+      0.13761352299604307
+     ],
+     "at_large": [
+      7.273249407313403e-05,
+      0.14905354995249218
+     ],
+     "extradition": [
+      0.00011347197276962567,
+      0.10868271176705505
+     ],
+     "own_malware": [
+      0.0008982895325714597,
+      0.13482736734886377
+     ],
+     "invest_any": [
+      0.0024154762472632235,
+      0.09672575330620556
+     ],
+     "age_median": [
+      6.5007380322988554e-06,
+      0.023043336504275088
+     ],
+     "solo": [
+      1.0816722619645344e-05,
+      0.01685952571279478
+     ],
+     "state_link": [
+      4.394717725049825e-06,
+      0.03074819775910447
+     ]
+    },
+    "min": 0.00016798155884465305,
+    "max": 0.04649969009095708,
+    "n_yes": 142
+   },
+   "excl_largest_both_event": {
+    "n_people": 621,
+    "n_events": 311,
+    "eta2": {
+     "fsu": 0.008349038024541743,
+     "at_large": 0.0029798230907615254,
+     "extradition": 0.005473402282527232,
+     "own_malware": 0.013255911907648665,
+     "invest_any": 0.017350259500308943,
+     "age_median": 0.0006866027003669636,
+     "solo": 0.0005027313202745817,
+     "state_link": 0.005761817018639331
+    },
+    "ci": {
+     "fsu": [
+      2.4235939219665943e-05,
+      0.06075884732454362
+     ],
+     "at_large": [
+      9.70924703769714e-06,
+      0.059343571542329304
+     ],
+     "extradition": [
+      1.7662642686381217e-05,
+      0.04443006841439462
+     ],
+     "own_malware": [
+      7.86095404039817e-05,
+      0.052271666340866677
+     ],
+     "invest_any": [
+      0.00047682039220346174,
+      0.059388859176827465
+     ],
+     "age_median": [
+      2.1152297929019924e-06,
+      0.018950985239975893
+     ],
+     "solo": [
+      2.641739648001477e-06,
+      0.011093795093795081
+     ],
+     "state_link": [
+      2.0701255013588124e-05,
+      0.035505345850621275
+     ]
+    },
+    "min": 0.0005027313202745817,
+    "max": 0.017350259500308943,
+    "n_yes": 117
+   },
+   "doj_only": {
+    "n_people": 596,
+    "n_events": 304,
+    "eta2": {
+     "fsu": 0.003312774690349138,
+     "at_large": 0.0034031322707226384,
+     "extradition": 0.00043484426557163395,
+     "own_malware": 0.002956885740031984,
+     "invest_any": 0.010568972588125317,
+     "age_median": 0.0009911719782275924,
+     "solo": 2.5587828171726405e-05,
+     "state_link": 0.02423884270553279
+    },
+    "ci": {
+     "fsu": [
+      7.594057961194536e-06,
+      0.041039757229565245
+     ],
+     "at_large": [
+      7.636092130856954e-06,
+      0.02913033304455776
+     ],
+     "extradition": [
+      6.295401880003315e-06,
+      0.025596313458048154
+     ],
+     "own_malware": [
+      4.867173027810377e-06,
+      0.02658079040484128
+     ],
+     "invest_any": [
+      0.00013732859319453325,
+      0.044711304589245826
+     ],
+     "age_median": [
+      7.1063104767554225e-06,
+      0.022883509268090803
+     ],
+     "solo": [
+      1.628145623309395e-06,
+      0.01025448654930726
+     ],
+     "state_link": [
+      0.003272205180690947,
+      0.05161382030611004
+     ]
+    },
+    "min": 2.5587828171726405e-05,
+    "max": 0.02423884270553279,
+    "n_yes": 101
+   },
+   "doj_only_535": {
+    "n_people": 535,
+    "n_events": 296,
+    "eta2": {
+     "fsu": 0.0002831345959440862,
+     "at_large": 0.011066770156134779,
+     "extradition": 0.0015978999029844356,
+     "own_malware": 0.0009264850111751607,
+     "invest_any": 0.007547692086990665,
+     "age_median": 0.0001612364004435001,
+     "solo": 0.00010299900775854482,
+     "state_link": 0.012616997243275937
+    },
+    "ci": {
+     "fsu": [
+      5.3981744343704275e-06,
+      0.023023048385823648
+     ],
+     "at_large": [
+      6.383282327795474e-05,
+      0.03636009618936376
+     ],
+     "extradition": [
+      8.186084717330388e-06,
+      0.028327385650220267
+     ],
+     "own_malware": [
+      3.6587417577059113e-06,
+      0.020792433358981028
+     ],
+     "invest_any": [
+      3.074394119395826e-05,
+      0.04069406362564109
+     ],
+     "age_median": [
+      3.9599313804585225e-06,
+      0.019392231663796732
+     ],
+     "solo": [
+      2.2106096917562625e-06,
+      0.012521599629757664
+     ],
+     "state_link": [
+      0.0003428217961235563,
+      0.035097350236702386
+     ]
+    },
+    "min": 0.00010299900775854482,
+    "max": 0.012616997243275937,
+    "n_yes": 83
+   },
+   "second_model": {
+    "n_people": 649,
+    "n_events": 312,
+    "eta2": {
+     "fsu": 0.03349136955807757,
+     "at_large": 0.012007708211031396,
+     "extradition": 0.029463137459658433,
+     "own_malware": 0.01737483885290896,
+     "invest_any": 0.013959897531524403,
+     "age_median": 0.0005704972628945306,
+     "solo": 0.0019663192323414055,
+     "state_link": 0.016941744491229756
+    },
+    "ci": {
+     "fsu": [
+      9.227534260139203e-05,
+      0.13501751523825184
+     ],
+     "at_large": [
+      3.0104168821908074e-05,
+      0.08278404797290136
+     ],
+     "extradition": [
+      8.170961659304779e-05,
+      0.12946161241707407
+     ],
+     "own_malware": [
+      5.0485935887988806e-05,
+      0.07735884319758742
+     ],
+     "invest_any": [
+      8.901449857495103e-05,
+      0.055663078481805635
+     ],
+     "age_median": [
+      5.733124259800952e-06,
+      0.022842246788623313
+     ],
+     "solo": [
+      2.135463740283723e-06,
+      0.0161223910453158
+     ],
+     "state_link": [
+      0.00027847650100952564,
+      0.05083732176599916
+     ]
+    },
+    "min": 0.0005704972628945306,
+    "max": 0.03349136955807757,
+    "n_yes": 142
+   }
+  }
+ },
+ "V5": {
+  "res": {
+   "n_units": 312,
+   "groups": {
+    "bank_only": {
+     "n_people": 29,
+     "n_events": 10,
+     "point": {
+      "age_median": 32,
+      "fsu": 0.8275862068965517,
+      "at_large": 0.3181818181818182,
+      "solo": 0.0,
+      "invest_any": 0.3448275862068966,
+      "own_malware": 0.27586206896551724,
+      "extradition": 0.16666666666666666,
+      "state_link": 0.1724137931034483
+     },
+     "ci": {
+      "age_median": [
+       28,
+       36.0
+      ],
+      "fsu": [
+       0.5,
+       0.95
+      ],
+      "at_large": [
+       0.0,
+       0.5
+      ],
+      "solo": [
+       0.0,
+       0.0
+      ],
+      "invest_any": [
+       0.16666666666666666,
+       0.75
+      ],
+      "own_malware": [
+       0.10810810810810811,
+       0.6666666666666666
+      ],
+      "extradition": [
+       0.04,
+       0.5294117647058824
+      ],
+      "state_link": [
+       0.0,
+       0.46153846153846156
+      ]
+     },
+     "den": {
+      "age_median": 25,
+      "fsu": 29,
+      "at_large": 22,
+      "solo": 29,
+      "invest_any": 29,
+      "own_malware": 29,
+      "extradition": 24,
+      "state_link": 29
+     }
+    },
+    "stealer_only": {
+     "n_people": 43,
+     "n_events": 26,
+     "point": {
+      "age_median": 31.0,
+      "fsu": 0.3333333333333333,
+      "at_large": 0.08333333333333333,
+      "solo": 0.06976744186046512,
+      "invest_any": 0.5813953488372093,
+      "own_malware": 0.4883720930232558,
+      "extradition": 0.7941176470588235,
+      "state_link": 0.0
+     },
+     "ci": {
+      "age_median": [
+       27,
+       34.0
+      ],
+      "fsu": [
+       0.15254237288135594,
+       0.5789473684210527
+      ],
+      "at_large": [
+       0.0,
+       0.21052631578947367
+      ],
+      "solo": [
+       0.0,
+       0.17391304347826086
+      ],
+      "invest_any": [
+       0.4,
+       0.7413793103448276
+      ],
+      "own_malware": [
+       0.3170731707317073,
+       0.6585365853658537
+      ],
+      "extradition": [
+       0.5625,
+       0.9354838709677419
+      ],
+      "state_link": [
+       0.0,
+       0.0
+      ]
+     },
+     "den": {
+      "age_median": 40,
+      "fsu": 42,
+      "at_large": 36,
+      "solo": 43,
+      "invest_any": 43,
+      "own_malware": 43,
+      "extradition": 34,
+      "state_link": 43
+     }
+    },
+    "O": {
+     "n_people": 313,
+     "n_events": 194,
+     "point": {
+      "age_median": 32,
+      "fsu": 0.19934640522875818,
+      "at_large": 0.10683760683760683,
+      "solo": 0.17891373801916932,
+      "invest_any": 0.16293929712460065,
+      "own_malware": 0.03194888178913738,
+      "extradition": 0.7669172932330827,
+      "state_link": 0.01597444089456869
+     },
+     "ci": {
+      "age_median": [
+       31,
+       33.0
+      ],
+      "fsu": [
+       0.1365079365079365,
+       0.2702702702702703
+      ],
+      "at_large": [
+       0.05405405405405406,
+       0.16517857142857142
+      ],
+      "solo": [
+       0.1318051575931232,
+       0.23049645390070922
+      ],
+      "invest_any": [
+       0.10211267605633803,
+       0.2276657060518732
+      ],
+      "own_malware": [
+       0.012861736334405145,
+       0.054313099041533544
+      ],
+      "extradition": [
+       0.6882591093117408,
+       0.8404255319148937
+      ],
+      "state_link": [
+       0.0,
+       0.038011695906432746
+      ]
+     },
+     "den": {
+      "age_median": 291,
+      "fsu": 306,
+      "at_large": 234,
+      "solo": 313,
+      "invest_any": 313,
+      "own_malware": 313,
+      "extradition": 266,
+      "state_link": 313
+     }
+    }
+   },
+   "diffs": {
+    "bank_minus_O": {
+     "age_median": {
+      "point": 0,
+      "ci": [
+       -3.5,
+       4.5
+      ]
+     },
+     "fsu": {
+      "point": 0.6282398016677935,
+      "ci": [
+       0.31109197876309364,
+       0.75518341307815
+      ]
+     },
+     "at_large": {
+      "point": 0.21134421134421133,
+      "ci": [
+       -0.12653061224489795,
+       0.38979591836734695
+      ]
+     },
+     "solo": {
+      "point": -0.17891373801916932,
+      "ci": [
+       -0.2305194805194805,
+       -0.132013201320132
+      ]
+     },
+     "invest_any": {
+      "point": 0.18188828908229593,
+      "ci": [
+       -0.0006782534972445964,
+       0.5936204146730463
+      ]
+     },
+     "own_malware": {
+      "point": 0.24391318717637986,
+      "ci": [
+       0.07539353769676885,
+       0.6421052631578947
+      ]
+     },
+     "extradition": {
+      "point": -0.600250626566416,
+      "ci": [
+       -0.7398989898989898,
+       -0.2420168067226891
+      ]
+     },
+     "state_link": {
+      "point": 0.1564393522088796,
+      "ci": [
+       -0.02348993288590604,
+       0.4404858299595142
+      ]
+     }
+    },
+    "stealer_minus_O": {
+     "age_median": {
+      "point": -1.0,
+      "ci": [
+       -4.5,
+       3.0
+      ]
+     },
+     "fsu": {
+      "point": 0.13398692810457513,
+      "ci": [
+       -0.04879725085910652,
+       0.3682205289108023
+      ]
+     },
+     "at_large": {
+      "point": -0.023504273504273504,
+      "ci": [
+       -0.13611111111111113,
+       0.12134502923976608
+      ]
+     },
+     "solo": {
+      "point": -0.1091462961587042,
+      "ci": [
+       -0.19287166085946575,
+       0.0056599959571457525
+      ]
+     },
+     "invest_any": {
+      "point": 0.4184560517126087,
+      "ci": [
+       0.22716015410016507,
+       0.5961262553802009
+      ]
+     },
+     "own_malware": {
+      "point": 0.45642321123411844,
+      "ci": [
+       0.2853764288529759,
+       0.6303870043000478
+      ]
+     },
+     "extradition": {
+      "point": 0.02720035382574082,
+      "ci": [
+       -0.20775132795593154,
+       0.18048162230671738
+      ]
+     },
+     "state_link": {
+      "point": -0.01597444089456869,
+      "ci": [
+       -0.0380952380952381,
+       0.0
+      ]
+     }
+    }
+   }
+  },
+  "bank_events": 10,
+  "bank_top2": [
+   [
+    "E0236",
+    10
+   ],
+   [
+    "E0849",
+    7
+   ]
+  ],
+  "bank_top2_sum": 17,
+  "both": {
+   "n": 2,
+   "fsu_num": 2,
+   "fsu_den": 2
+  }
+ },
+ "V6": {
+  "rows": [
+   {
+    "subtype": "espionage",
+    "n_people": 120,
+    "n_events": 26,
+    "num": 34,
+    "den": 116,
+    "share": 0.29310344827586204
+   },
+   {
+    "subtype": "bank_trojan",
+    "n_people": 31,
+    "n_events": 12,
+    "num": 26,
+    "den": 31,
+    "share": 0.8387096774193549
+   },
+   {
+    "subtype": "stealer",
+    "n_people": 45,
+    "n_events": 27,
+    "num": 16,
+    "den": 44,
+    "share": 0.36363636363636365
+   },
+   {
+    "subtype": "access_broker",
+    "n_people": 33,
+    "n_events": 24,
+    "num": 17,
+    "den": 33,
+    "share": 0.5151515151515151
+   },
+   {
+    "subtype": "market_admin",
+    "n_people": 40,
+    "n_events": 29,
+    "num": 16,
+    "den": 39,
+    "share": 0.41025641025641024
+   },
+   {
+    "subtype": "skimming",
+    "n_people": 5,
+    "n_events": 4,
+    "num": 0,
+    "den": 4,
+    "share": 0.0
+   },
+   {
+    "subtype": "card",
+    "n_people": 73,
+    "n_events": 46,
+    "num": 17,
+    "den": 72,
+    "share": 0.2361111111111111
+   },
+   {
+    "subtype": "db_sale",
+    "n_people": 46,
+    "n_events": 22,
+    "num": 7,
+    "den": 46,
+    "share": 0.15217391304347827
+   },
+   {
+    "subtype": "other_covert",
+    "n_people": 200,
+    "n_events": 120,
+    "num": 26,
+    "den": 194,
+    "share": 0.13402061855670103
+   }
+  ],
+  "assert_vs_B16": "各 9 行の FSU の割合・分母・人数が report_en.md の Table B15（covert-only の行）と一致",
+  "min_excl_skimming": {
+   "subtype": "other_covert",
+   "n_people": 200,
+   "n_events": 120,
+   "num": 26,
+   "den": 194,
+   "share": 0.13402061855670103
+  },
+  "max_excl_skimming": {
+   "subtype": "bank_trojan",
+   "n_people": 31,
+   "n_events": 12,
+   "num": 26,
+   "den": 31,
+   "share": 0.8387096774193549
+  }
+ },
+ "V7": {
+  "state_link": {
+   "n": 153,
+   "by_group": {
+    "X": {
+     "n": 5,
+     "custody_known": 5,
+     "at_large": 4,
+     "wanted": 0
+    },
+    "R": {
+     "n": 27,
+     "custody_known": 11,
+     "at_large": 11,
+     "wanted": 4
+    },
+    "E": {
+     "n": 111,
+     "custody_known": 43,
+     "at_large": 39,
+     "wanted": 0
+    },
+    "M": {
+     "n": 5,
+     "custody_known": 0,
+     "at_large": 0,
+     "wanted": 0
+    },
+    "O": {
+     "n": 5,
+     "custody_known": 1,
+     "at_large": 1,
+     "wanted": 0
+    }
+   },
+   "custody_known": 60,
+   "at_large": 55,
+   "known_share": 0.39215686274509803,
+   "wanted": 4,
+   "known_events": 15,
+   "known_top4_events": [
+    [
+     "E0274",
+     17
+    ],
+    [
+     "E0340",
+     12
+    ],
+    [
+     "E1226",
+     8
+    ],
+    [
+     "E0240",
+     4
+    ]
+   ],
+   "known_top4_sum": 41,
+   "known_by_stage": {
+    "制裁": 0,
+    "手配": 4,
+    "起訴": 52,
+    "有罪": 0,
+    "量刑": 4,
+    "記載なし": 0
+   }
+  },
+  "not_doj_only": {
+   "n": 114,
+   "by_group": {
+    "X": {
+     "n": 1,
+     "custody_known": 1,
+     "at_large": 1,
+     "wanted": 0
+    },
+    "R": {
+     "n": 58,
+     "custody_known": 39,
+     "at_large": 35,
+     "wanted": 22
+    },
+    "E": {
+     "n": 36,
+     "custody_known": 14,
+     "at_large": 14,
+     "wanted": 0
+    },
+    "M": {
+     "n": 9,
+     "custody_known": 1,
+     "at_large": 0,
+     "wanted": 0
+    },
+    "O": {
+     "n": 10,
+     "custody_known": 4,
+     "at_large": 3,
+     "wanted": 1
+    }
+   },
+   "custody_known": 59,
+   "at_large": 53,
+   "known_share": 0.5175438596491229,
+   "wanted": 23,
+   "known_events": 15,
+   "known_top4_events": [
+    [
+     "E1226",
+     17
+    ],
+    [
+     "E0274",
+     11
+    ],
+    [
+     "E1266",
+     8
+    ],
+    [
+     "E0236",
+     5
+    ]
+   ],
+   "known_top4_sum": 41,
+   "known_by_stage": {
+    "制裁": 0,
+    "手配": 23,
+    "起訴": 30,
+    "有罪": 0,
+    "量刑": 6,
+    "記載なし": 0
+   }
+  },
+  "no_state_link": {
+   "n": 496,
+   "by_group": {
+    "X": {
+     "n": 41,
+     "custody_known": 35,
+     "at_large": 1,
+     "wanted": 0
+    },
+    "R": {
+     "n": 69,
+     "custody_known": 55,
+     "at_large": 25,
+     "wanted": 18
+    },
+    "E": {
+     "n": 9,
+     "custody_known": 6,
+     "at_large": 1,
+     "wanted": 0
+    },
+    "M": {
+     "n": 69,
+     "custody_known": 60,
+     "at_large": 10,
+     "wanted": 0
+    },
+    "O": {
+     "n": 308,
+     "custody_known": 233,
+     "at_large": 24,
+     "wanted": 1
+    }
+   },
+   "custody_known": 389,
+   "at_large": 61,
+   "known_share": 0.7842741935483871,
+   "wanted": 19,
+   "known_events": 245,
+   "known_top4_events": [
+    [
+     "E1226",
+     11
+    ],
+    [
+     "E0236",
+     8
+    ],
+    [
+     "E1266",
+     8
+    ],
+    [
+     "E0106",
+     7
+    ]
+   ],
+   "known_top4_sum": 34,
+   "known_by_stage": {
+    "制裁": 0,
+    "手配": 19,
+    "起訴": 99,
+    "有罪": 48,
+    "量刑": 223,
+    "記載なし": 0
+   }
+  }
+ },
+ "V8": {
+  "flips": [
+   {
+    "comparison": "R_minus_X",
+    "item": "invest_any",
+    "first": [
+     0.3337862318840579,
+     0.11744022503516177,
+     0.4907859078590786
+    ],
+    "second": [
+     0.2327898550724638,
+     -0.01776705417854796,
+     0.44333333333333336
+    ],
+    "first_excludes_zero": true,
+    "second_excludes_zero": false,
+    "in_six_item_table": false
+   },
+   {
+    "comparison": "E_minus_O",
+    "item": "invest_any",
+    "first": [
+     0.203727369542066,
+     0.016834256016269367,
+     0.43573907229951286
+    ],
+    "second": [
+     0.12995207667731629,
+     -0.05713577492718597,
+     0.29534050179211474
+    ],
+    "first_excludes_zero": true,
+    "second_excludes_zero": false,
+    "in_six_item_table": false
+   },
+   {
+    "comparison": "M_minus_O",
+    "item": "extradition",
+    "first": [
+     -0.23358395989974934,
+     -0.44193097014925375,
+     -0.0015948963317384823
+    ],
+    "second": [
+     -0.1685126582278481,
+     -0.3940380580276391,
+     0.03282674772036476
+    ],
+    "first_excludes_zero": true,
+    "second_excludes_zero": false,
+    "in_six_item_table": true
+   },
+   {
+    "comparison": "R_minus_M",
+    "item": "solo",
+    "first": [
+     -0.04054054054054054,
+     -0.10344827586206896,
+     0.0
+    ],
+    "second": [
+     -0.06756756756756757,
+     -0.1518987341772152,
+     -0.014925373134328358
+    ],
+    "first_excludes_zero": false,
+    "second_excludes_zero": true,
+    "in_six_item_table": false
+   },
+   {
+    "comparison": "R_minus_M",
+    "item": "own_malware",
+    "first": [
+     0.014358108108108114,
+     -0.25806451612903225,
+     0.21825396825396826
+    ],
+    "second": [
+     -0.21424549549549549,
+     -0.4826839826839827,
+     -0.0071008318117264935
+    ],
+    "first_excludes_zero": false,
+    "second_excludes_zero": true,
+    "in_six_item_table": true
+   }
+  ],
+  "n_flips": 5,
+  "n_cells": 48,
+  "n_flips_six_items": 2,
+  "n_flips_new_items": 3,
+  "n_flips_new_items_not_in_B15c": 2
+ },
+ "V9": {
+  "per_item": {
+   "age_median": {
+    "point": 3,
+    "ci": [
+     1.0,
+     5.0
+    ],
+    "excludes_zero": true
+   },
+   "fsu": {
+    "point": 0.49214295647336953,
+    "ci": [
+     0.21344421344421347,
+     0.662173562909844
+    ],
+    "excludes_zero": true
+   },
+   "at_large": {
+    "point": 0.43861693861693857,
+    "ci": [
+     0.08682739343116701,
+     0.6395673619777739
+    ],
+    "excludes_zero": true
+   },
+   "solo": {
+    "point": -0.17891373801916932,
+    "ci": [
+     -0.2305194805194805,
+     -0.132013201320132
+    ],
+    "excludes_zero": true
+   },
+   "invest_any": {
+    "point": 0.409977369542066,
+    "ci": [
+     0.2437348238420305,
+     0.5238783649052842
+    ],
+    "excludes_zero": true
+   },
+   "own_malware": {
+    "point": 0.37430111821086265,
+    "ci": [
+     0.17970358172087278,
+     0.5101869271104351
+    ],
+    "excludes_zero": true
+   },
+   "extradition": {
+    "point": -0.5617890881048775,
+    "ci": [
+     -0.691944084161983,
+     -0.3275801026730395
+    ],
+    "excludes_zero": true
+   },
+   "state_link": {
+    "point": 0.2652755591054313,
+    "ci": [
+     0.05389175750621534,
+     0.4224402049380809
+    ],
+    "excludes_zero": true
+   }
+  },
+  "n_excl_8": 8,
+  "n_excl_7_without_solo": 7,
+  "items_excl_7": [
+   "age_median",
+   "fsu",
+   "at_large",
+   "invest_any",
+   "own_malware",
+   "extradition",
+   "state_link"
+  ]
+ },
+ "ref_comparison": [
+  {
+   "item": "無作為の線",
+   "what": "649 人を 142／507 に割った場合の割合 FSU（%）",
+   "ref": 9.8,
+   "mine": 9.8825,
+   "kind": "num",
+   "tol": 0.6316996115426107,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の線",
+   "what": "649 人を 142／507 に割った場合の割合 未逮捕（%）",
+   "ref": 19.4,
+   "mine": 18.895,
+   "kind": "num",
+   "tol": 0.8398313298870043,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の線",
+   "what": "649 人を 142／507 に割った場合の割合 条約のある国（%）",
+   "ref": 13.4,
+   "mine": 13.117500000000001,
+   "kind": "num",
+   "tol": 0.7236326867780063,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の線",
+   "what": "649 人を 142／507 に割った場合の割合 元手の印（%）",
+   "ref": 0.58,
+   "mine": 0.51,
+   "kind": "num",
+   "tol": 0.16208575356002156,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の線",
+   "what": "649 人を 142／507 に割った場合の割合 自作マルウェア（%）",
+   "ref": 0.3,
+   "mine": 0.27,
+   "kind": "num",
+   "tol": 0.11701508522601706,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の線",
+   "what": "649 人を 142／507 に割った場合の割合 国家との関係（%）",
+   "ref": 92.5,
+   "mine": 92.66,
+   "kind": "num",
+   "tol": 0.5597374159656752,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の線",
+   "what": "Table B19(a) の 3 列目 FSU（%。参照値の計算は 4,000 回、ここは 100,000 回）",
+   "ref": 49.0,
+   "mine": 47.783,
+   "kind": "num",
+   "tol": 2.419193540641443,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の線",
+   "what": "Table B19(a) の 3 列目 未逮捕（%。参照値の計算は 4,000 回、ここは 100,000 回）",
+   "ref": 59.8,
+   "mine": 60.546,
+   "kind": "num",
+   "tol": 2.3727644065125864,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の線",
+   "what": "Table B19(a) の 3 列目 条約のある国（%。参照値の計算は 4,000 回、ここは 100,000 回）",
+   "ref": 49.8,
+   "mine": 49.841,
+   "kind": "num",
+   "tol": 2.4196579749935707,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の線",
+   "what": "Table B19(a) の 3 列目 元手の印（%。参照値の計算は 4,000 回、ここは 100,000 回）",
+   "ref": 13.9,
+   "mine": 14.179,
+   "kind": "num",
+   "tol": 1.6744660438742105,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の線",
+   "what": "Table B19(a) の 3 列目 自作マルウェア（%。参照値の計算は 4,000 回、ここは 100,000 回）",
+   "ref": 39.7,
+   "mine": 39.446999999999996,
+   "kind": "num",
+   "tol": 2.3678015125903564,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の線",
+   "what": "Table B19(a) の 3 列目 国家との関係（%。参照値の計算は 4,000 回、ここは 100,000 回）",
+   "ref": 94.5,
+   "mine": 94.15400000000001,
+   "kind": "num",
+   "tol": 1.1038213817296076,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の線",
+   "what": "Table 3 の型の間の差 元手の印",
+   "ref": [
+    20.8,
+    5.7,
+    32.7
+   ],
+   "mine": [
+    20.83784759841098,
+    5.689231713869064,
+    32.74047186932849
+   ],
+   "kind": "list",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の線",
+   "what": "Table 3 の型の間の差 自作マルウェア",
+   "ref": [
+    18.1,
+    2.0,
+    31.6
+   ],
+   "mine": [
+    18.109842486873905,
+    1.9924098671726744,
+    31.629318886101565
+   ],
+   "kind": "list",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の線",
+   "what": "無作為の線が説明する割合の中央値の最小と最大（%。参照値の計算は 4,000 回、ここは 40,000 回）",
+   "ref": [
+    0.1,
+    0.7
+   ],
+   "mine": [
+    0.12292007258215365,
+    0.7451976503461829
+   ],
+   "kind": "list",
+   "tol": 0.15,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の線",
+   "what": "無作為の線が説明する割合の 97.5 百分位の最小と最大（%）",
+   "ref": [
+    1.2,
+    6.9
+   ],
+   "mine": [
+    1.2871207959272344,
+    6.698750598241758
+   ],
+   "kind": "list",
+   "tol": 0.6,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の線",
+   "what": "型の線以上になる無作為の線の割合 FSU（%）",
+   "ref": 10,
+   "mine": 10.0275,
+   "kind": "num",
+   "tol": 1.4934811556599301,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の線",
+   "what": "型の線以上になる無作為の線の割合 未逮捕（%）",
+   "ref": 18,
+   "mine": 17.7025,
+   "kind": "num",
+   "tol": 1.912308452343577,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の線",
+   "what": "型の線以上になる無作為の線の割合 条約のある国（%）",
+   "ref": 13,
+   "mine": 12.562499999999998,
+   "kind": "num",
+   "tol": 1.674088461498674,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の線",
+   "what": "型の線以上になる無作為の線の割合 元手の印（%）",
+   "ref": 0.7,
+   "mine": 0.5575,
+   "kind": "num",
+   "tol": 0.41577373349815683,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の線",
+   "what": "型の線以上になる無作為の線の割合 自作マルウェア（%）",
+   "ref": 0.4,
+   "mine": 0.2825,
+   "kind": "num",
+   "tol": 0.3150127385951086,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の線",
+   "what": "型の線が説明する割合 FSU（%）",
+   "ref": 3.6,
+   "mine": 3.584756786727229,
+   "kind": "num",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の線",
+   "what": "型の線が説明する割合 未逮捕（%）",
+   "ref": 2.7,
+   "mine": 2.6607653944567873,
+   "kind": "num",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の線",
+   "what": "型の線が説明する割合 条約のある国（%）",
+   "ref": 2.7,
+   "mine": 2.6885539637120712,
+   "kind": "num",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の線",
+   "what": "型の線が説明する割合 元手の印（%）",
+   "ref": 3.5,
+   "mine": 3.5208518005964944,
+   "kind": "num",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の線",
+   "what": "型の線が説明する割合 自作マルウェア（%）",
+   "ref": 4.6,
+   "mine": 4.649969009095708,
+   "kind": "num",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "型の線の幅",
+   "what": "最大の事件を除く 型の線の幅（%）",
+   "ref": [
+    0.1,
+    1.7
+   ],
+   "mine": [
+    0.050273132027458166,
+    1.7350259500308944
+   ],
+   "kind": "list",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "型の線の幅",
+   "what": "米司法省の記録だけ（記録が米司法省だけの 535 人）型の線の幅（%）",
+   "ref": [
+    0.0,
+    1.3
+   ],
+   "mine": [
+    0.010299900775854482,
+    1.2616997243275938
+   ],
+   "kind": "list",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "型の線の幅",
+   "what": "2 つ目のモデルの属性 自作マルウェア・旧ソ連（%）",
+   "ref": [
+    1.7,
+    3.3
+   ],
+   "mine": [
+    1.7374838852908958,
+    3.349136955807757
+   ],
+   "kind": "list",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "国家との関係・身柄の記載",
+   "what": "国家との関係がある人: 人数・身柄の記載あり・割合・事件・上位 4 事件の人数・未逮捕",
+   "ref": [
+    153,
+    60,
+    39.2,
+    15,
+    41,
+    55
+   ],
+   "mine": [
+    153,
+    60,
+    39.21568627450981,
+    15,
+    41,
+    55
+   ],
+   "kind": "list",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "国家との関係・身柄の記載",
+   "what": "国家との関係がない人: 人数・身柄の記載あり・割合",
+   "ref": [
+    496,
+    389,
+    78.4
+   ],
+   "mine": [
+    496,
+    389,
+    78.42741935483872
+   ],
+   "kind": "list",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "国家との関係・身柄の記載",
+   "what": "記録が米司法省だけでない人: 人数・身柄の記載あり・事件・上位 4 事件の人数・手配の段階",
+   "ref": [
+    114,
+    59,
+    15,
+    41,
+    23
+   ],
+   "mine": [
+    114,
+    59,
+    15,
+    41,
+    23
+   ],
+   "kind": "list",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "身柄の欠けの扱い",
+   "what": "国家との関係の線・除く（%）",
+   "ref": [
+    34.9,
+    13.2,
+    54.6
+   ],
+   "mine": [
+    34.8866534516078,
+    13.160399747176607,
+    54.630823709874136
+   ],
+   "kind": "list",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "身柄の欠けの扱い",
+   "what": "国家との関係の線・全員を未逮捕（%）",
+   "ref": [
+    28.5,
+    17.4,
+    39.1
+   ],
+   "mine": [
+    28.497395465105374,
+    17.440120459250885,
+    39.13005425304088
+   ],
+   "kind": "list",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "身柄の欠けの扱い",
+   "what": "国家との関係の線・全員を確保済み（%）",
+   "ref": [
+    6.9,
+    0.2,
+    20.2
+   ],
+   "mine": [
+    6.864760974727234,
+    0.2264672956980639,
+    20.182442727606897
+   ],
+   "kind": "list",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "身柄の欠けの扱い",
+   "what": "国家との関係の線・両側で反対向きに埋める（%）",
+   "ref": [
+    0.0,
+    58.8
+   ],
+   "mine": [
+    0.034452826480056715,
+    58.830854957999044
+   ],
+   "kind": "list",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "身柄の欠けの扱い",
+   "what": "記録の出どころの線・除く（%）",
+   "ref": [
+    32.3,
+    11.3,
+    51.8
+   ],
+   "mine": [
+    32.33510552768297,
+    11.28998100833401,
+    51.80828050589423
+   ],
+   "kind": "list",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "身柄の欠けの扱い",
+   "what": "記録の出どころの線・全員を未逮捕（%）",
+   "ref": [
+    18.1,
+    8.3,
+    27.8
+   ],
+   "mine": [
+    18.084367655432434,
+    8.28491639079099,
+    27.830679231830896
+   ],
+   "kind": "list",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "身柄の欠けの扱い",
+   "what": "記録の出どころの線・全員を確保済み（%）",
+   "ref": [
+    11.9,
+    1.6,
+    26.2
+   ],
+   "mine": [
+    11.888333053664587,
+    1.562906837473312,
+    26.199555634313164
+   ],
+   "kind": "list",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "身柄の欠けの扱い",
+   "what": "記録の出どころの線・両側で反対向きに埋める（%）",
+   "ref": [
+    0.3,
+    51.4
+   ],
+   "mine": [
+    0.3490330087842521,
+    51.355156976611305
+   ],
+   "kind": "list",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "身柄の欠けの扱い",
+   "what": "型の線・除く（%）",
+   "ref": [
+    2.7,
+    0.0,
+    14.9
+   ],
+   "mine": [
+    2.6607653944567873,
+    0.007273249407313403,
+    14.905354995249217
+   ],
+   "kind": "list",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "身柄の欠けの扱い",
+   "what": "型の線・全員を未逮捕（%）",
+   "ref": [
+    0.3,
+    0.0,
+    4.3
+   ],
+   "mine": [
+    0.3434654265393335,
+    0.0006571837485703946,
+    4.276601391001128
+   ],
+   "kind": "list",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "身柄の欠けの扱い",
+   "what": "型の線・全員を確保済み（%）",
+   "ref": [
+    2.3,
+    0.0,
+    12.0
+   ],
+   "mine": [
+    2.308539931216259,
+    0.0065245157351094245,
+    11.988259035039441
+   ],
+   "kind": "list",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "身柄の欠けの扱い",
+   "what": "型の線・両側で反対向きに埋める（%）",
+   "ref": [
+    2.3,
+    14.8
+   ],
+   "mine": [
+    2.3250743994012173,
+    14.818488560639963
+   ],
+   "kind": "list",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "身柄の欠けの扱い",
+   "what": "2 つ目のモデル 国家との関係の線・未逮捕（%）",
+   "ref": [
+    34.0,
+    16.3,
+    54.4
+   ],
+   "mine": [
+    34.022440347814296,
+    16.333363553557188,
+    54.423762965070054
+   ],
+   "kind": "list",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "身柄の欠けの扱い",
+   "what": "2 つ目のモデル 記録の出どころの線・未逮捕（%）",
+   "ref": [
+    27.5,
+    12.4,
+    42.2
+   ],
+   "mine": [
+    27.54104615026859,
+    12.385117710429524,
+    42.19358667955539
+   ],
+   "kind": "list",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "身柄の欠けの扱い",
+   "what": "2 つ目のモデルで身柄の記載がある人",
+   "ref": 541,
+   "mine": 541,
+   "kind": "int",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "4 つの組",
+   "what": "(e)(f) を合わせた 4 つの組・未逮捕（%）",
+   "ref": [
+    53.6,
+    30.0,
+    72.2
+   ],
+   "mine": [
+    53.59054055267334,
+    29.986316919772975,
+    72.20672641983353
+   ],
+   "kind": "list",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "4 つの組",
+   "what": "足し算の回帰（R²、%）",
+   "ref": 49.8,
+   "mine": 49.77677796169583,
+   "kind": "num",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "表にない 2 本の線",
+   "what": "量刑の段階かどうかの線・未逮捕（%）",
+   "ref": 35.6,
+   "mine": 35.61940318697076,
+   "kind": "num",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "表にない 2 本の線",
+   "what": "旧ソ連の線・条約のある国（%）",
+   "ref": [
+    44.0,
+    26.9,
+    59.1
+   ],
+   "mine": [
+    44.02891720733879,
+    26.943979787062418,
+    59.064332077187146
+   ],
+   "kind": "list",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "表にない 2 本の線",
+   "what": "国家との関係の線・条約のある国（%）",
+   "ref": 29.6,
+   "mine": 29.629669784708547,
+   "kind": "num",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "M の内訳",
+   "what": "bank_trojan だけ・stealer だけ・両方の FSU の分子と分母",
+   "ref": [
+    24,
+    29,
+    14,
+    42,
+    2,
+    2
+   ],
+   "mine": [
+    24,
+    29,
+    14,
+    42,
+    2,
+    2
+   ],
+   "kind": "list",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "M の内訳",
+   "what": "bank_trojan だけ − O のFSU",
+   "ref": [
+    62.8,
+    31.1,
+    75.5
+   ],
+   "mine": [
+    62.82398016677935,
+    31.109197876309363,
+    75.51834130781499
+   ],
+   "kind": "list",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "M の内訳",
+   "what": "bank_trojan だけ − O の条約のある国",
+   "ref": [
+    -60.0,
+    -74.0,
+    -24.2
+   ],
+   "mine": [
+    -60.0250626566416,
+    -73.98989898989899,
+    -24.20168067226891
+   ],
+   "kind": "list",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "M の内訳",
+   "what": "stealer だけ − O のFSU",
+   "ref": [
+    13.4,
+    -4.9,
+    36.8
+   ],
+   "mine": [
+    13.398692810457513,
+    -4.8797250859106525,
+    36.82205289108023
+   ],
+   "kind": "list",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "M の内訳",
+   "what": "stealer だけ − O の条約のある国",
+   "ref": [
+    2.7,
+    -20.8,
+    18.0
+   ],
+   "mine": [
+    2.720035382574082,
+    -20.775132795593155,
+    18.04816223067174
+   ],
+   "kind": "list",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "M の内訳",
+   "what": "bank_trojan だけ 29 人の事件数・上位 2 事件の人数",
+   "ref": [
+    10,
+    17
+   ],
+   "mine": [
+    10,
+    17
+   ],
+   "kind": "list",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の群の人数",
+   "what": "1 つ目の群がちょうど 96 人になる割合（%）",
+   "ref": 50.4,
+   "mine": 50.49,
+   "kind": "num",
+   "tol": 1.5097999627883896,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の群の人数",
+   "what": "1 つ目の群の最大の人数",
+   "ref": 120,
+   "mine": 120,
+   "kind": "int",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の群の人数",
+   "what": "2 つ目の群が 40 人未満になる割合（%）",
+   "ref": 15.0,
+   "mine": 15.128,
+   "kind": "num",
+   "tol": 2.028281100458174,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の群の人数",
+   "what": "最大の事件の人数・1 つ目の群に入る割合（%）・人数の比（%）",
+   "ref": [
+    25,
+    80.9,
+    67.6
+   ],
+   "mine": [
+    25,
+    80.93299999999999,
+    67.6056338028169
+   ],
+   "kind": "list",
+   "tol": 0.6,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の群の人数",
+   "what": "1 つ目の群の人数の幅（R と X、M と O、E と O）",
+   "ref": [
+    [
+     96,
+     120
+    ],
+    [
+     74,
+     87
+    ],
+    [
+     120,
+     142
+    ]
+   ],
+   "mine": [
+    [
+     96,
+     120
+    ],
+    [
+     74,
+     87
+    ],
+    [
+     120,
+     142
+    ]
+   ],
+   "kind": "intlist2",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の割り方の決まり",
+   "what": "R − X のFSU・Table B19 の決まり（%）",
+   "ref": 0.095,
+   "mine": 0.093,
+   "kind": "num",
+   "tol": 0.04533249931954274,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の割り方の決まり",
+   "what": "R − X の未逮捕・Table B19 の決まり（%）",
+   "ref": 7.1,
+   "mine": 7.104000000000001,
+   "kind": "num",
+   "tol": 0.3485666844023084,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の割り方の決まり",
+   "what": "R − X の自作マルウェア・Table B19 の決まり（%）",
+   "ref": 0.66,
+   "mine": 0.6779999999999999,
+   "kind": "num",
+   "tol": 0.11263513243882017,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の割り方の決まり",
+   "what": "M − O の FSU・Table B19 の決まり（%）",
+   "ref": 0.174,
+   "mine": 0.159,
+   "kind": "num",
+   "tol": 0.059915564201749774,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の割り方の決まり",
+   "what": "R − X のFSU・2 つ目の群から詰める（%）",
+   "ref": 0.143,
+   "mine": 0.16,
+   "kind": "num",
+   "tol": 0.054698315356626996,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の割り方の決まり",
+   "what": "R − X の未逮捕・2 つ目の群から詰める（%）",
+   "ref": 8.8,
+   "mine": 8.859,
+   "kind": "num",
+   "tol": 0.38407999158071976,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の割り方の決まり",
+   "what": "R − X の自作マルウェア・2 つ目の群から詰める（%）",
+   "ref": 0.85,
+   "mine": 0.8659999999999999,
+   "kind": "num",
+   "tol": 0.12716635092426828,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の割り方の決まり",
+   "what": "M − O の FSU・2 つ目の群から詰める（%）",
+   "ref": 0.135,
+   "mine": 0.153,
+   "kind": "num",
+   "tol": 0.05326174479248579,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の割り方の決まり",
+   "what": "R − X のFSU・事件ごとに独立に振る（%）",
+   "ref": 0.002,
+   "mine": 0.008,
+   "kind": "num",
+   "tol": 0.013486595806715917,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の割り方の決まり",
+   "what": "R − X の未逮捕・事件ごとに独立に振る（%）",
+   "ref": 1.5,
+   "mine": 1.485,
+   "kind": "num",
+   "tol": 0.1670797350991226,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の割り方の決まり",
+   "what": "R − X の自作マルウェア・事件ごとに独立に振る（%）",
+   "ref": 0.06,
+   "mine": 0.051000000000000004,
+   "kind": "num",
+   "tol": 0.036853492964980146,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の割り方の決まり",
+   "what": "M − O の FSU・事件ごとに独立に振る（%）",
+   "ref": 0.089,
+   "mine": 0.101,
+   "kind": "num",
+   "tol": 0.044007177106114355,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "無作為の割り方の決まり",
+   "what": "型の間の差以上になる割合 FSU（Table B19 の決まり／独立に振る、%）",
+   "ref": [
+    48.1,
+    31.8
+   ],
+   "mine": [
+    47.783,
+    31.371
+   ],
+   "kind": "list",
+   "tol": 1.5,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "1 次と 2 つ目の比較",
+   "what": "E − O の元手の印: 1 次 → 2 つ目の点推定と区間",
+   "ref": [
+    20.4,
+    1.7,
+    43.6,
+    13.0,
+    -5.7,
+    29.5
+   ],
+   "mine": [
+    20.372736954206598,
+    1.6834256016269367,
+    43.57390722995129,
+    12.995207667731629,
+    -5.7135774927185965,
+    29.534050179211473
+   ],
+   "kind": "list",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "1 次と 2 つ目の比較",
+   "what": "R − M の単独の区間: 1 次 → 2 つ目",
+   "ref": [
+    -10.3,
+    0.0,
+    -15.2,
+    -1.5
+   ],
+   "mine": [
+    -10.344827586206897,
+    0.0,
+    -15.18987341772152,
+    -1.4925373134328357
+   ],
+   "kind": "list",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "1 次と 2 つ目の比較",
+   "what": "Table B14(g) の 6 組で変わる升: 6 項目の表にある升の数・足した項目（単独・元手の印）の升のうち B14(c) にない升の数（R − X の元手の印は B14(c) にある）",
+   "ref": [
+    2,
+    2
+   ],
+   "mine": [
+    2,
+    2
+   ],
+   "kind": "list_int",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "国家との関係がある人・R − O",
+   "what": "国家との関係がある 153 人の内訳 E・R・X・M・O",
+   "ref": [
+    111,
+    27,
+    5,
+    5,
+    5
+   ],
+   "mine": [
+    111,
+    27,
+    5,
+    5,
+    5
+   ],
+   "kind": "list",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "国家との関係がある人・R − O",
+   "what": "身柄の記載がある 60 人の内訳 E・R・X・O",
+   "ref": [
+    43,
+    11,
+    5,
+    1
+   ],
+   "mine": [
+    43,
+    11,
+    5,
+    1
+   ],
+   "kind": "list",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "国家との関係がある人・R − O",
+   "what": "R − O の単独",
+   "ref": [
+    -17.9,
+    -23.1,
+    -13.2
+   ],
+   "mine": [
+    -17.89137380191693,
+    -23.051948051948052,
+    -13.2013201320132
+   ],
+   "kind": "list",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  },
+  {
+   "item": "国家との関係がある人・R − O",
+   "what": "R − O で区間が 0 を外れる項目の数（8 項目、単独を除く 7 項目）",
+   "ref": [
+    8,
+    7
+   ],
+   "mine": [
+    8,
+    7
+   ],
+   "kind": "list_int",
+   "tol": 0.051,
+   "alt": null,
+   "alt_note": "",
+   "ok": true
+  }
+ ],
+ "ref_comparison_summary": {
+  "n": 83,
+  "match": 83,
+  "mismatch": 0
+ }
+}

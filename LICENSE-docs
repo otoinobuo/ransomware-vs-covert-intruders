@@ -1,0 +1,20 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Nobuo Otoi
+
+Everything in this repository that is not a script (the report, the tables, the
+rules and predictions, the results, the figures and the input tables) is
+licensed under the Creative Commons Attribution 4.0 International License. You
+are free to share and adapt these files for any purpose, including commercially,
+provided that you give appropriate credit, provide a link to the licence, and
+indicate if changes were made.
+
+Licence summary: https://creativecommons.org/licenses/by/4.0/
+Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+inputs/wci/wci_scores.csv is derived from the data of Bruce et al. 2024
+(PLOS ONE 19(4):e0297312), published under CC BY 4.0; credit them as well.
+
+The scripts (everything under code/, the build and check scripts under report/,
+and inputs/wci/wci_build.py) are licensed separately under the MIT License (see
+LICENSE).

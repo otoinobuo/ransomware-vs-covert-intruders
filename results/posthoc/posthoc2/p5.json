@@ -1,0 +1,4615 @@
+{
+ "head": {
+  "files_read": {
+   "second_output": {
+    "file": "out.jsonl",
+    "lines": 700
+   },
+   "input.jsonl": 700,
+   "mentions.jsonl": 2430,
+   "persons.csv_rows": 1280
+  },
+  "coverage": {
+   "records_in_input": 700,
+   "records_with_second_output": 700,
+   "persons_main_set": 649,
+   "persons_covered": 649,
+   "persons_not_covered": 0,
+   "X_R_C_covered": {
+    "X": 46,
+    "R": 96,
+    "C_only": 507
+   },
+   "is_full": true
+  },
+  "kind": "本番（全員ぶん）"
+ },
+ "selftest_rebuild_vs_persons_csv": {
+  "persons_checked": 1239,
+  "mismatch_by_field": {}
+ },
+ "consistency_with_first": {
+  "results_json_age_diff": [
+   -0.5,
+   -0.5
+  ],
+  "results_json_fsu_diff": [
+   0.07393939393939397,
+   0.07393939393939397
+  ],
+  "results_json_at_large_diff": [
+   -0.08306567178929683,
+   -0.08306567178929683
+  ],
+  "results_json_solo_diff": [
+   -0.003432464970926516,
+   -0.003432464970926516
+  ],
+  "p4_D_main_point_mismatch_keys": []
+ },
+ "A": {
+  "all_scope_in_mentions": {
+   "n_mentions": 1605,
+   "age": {
+    "both_present": {
+     "n": 1048,
+     "agree": 0.9990458015267175
+    },
+    "presence": {
+     "n": 1605,
+     "agree": 0.9607476635514018,
+     "kappa": 0.9110325294600536
+    },
+    "present_share_first": 0.6529595015576324,
+    "present_share_second": 0.6922118380062305
+   },
+   "nationality": {
+    "set_equal_all": {
+     "n": 1605,
+     "agree": 0.9046728971962616
+    },
+    "set_equal_both_present": {
+     "n": 773,
+     "agree": 0.9741267787839586
+    },
+    "presence": {
+     "n": 1605,
+     "agree": 0.9171339563862928,
+     "kappa": 0.8341394622440297
+    },
+    "present_share_first": 0.5414330218068536,
+    "present_share_second": 0.5046728971962616
+   },
+   "residence": {
+    "equal_all": {
+     "n": 1605,
+     "agree": 0.8386292834890966
+    },
+    "equal_both_present": {
+     "n": 793,
+     "agree": 0.9936948297604036
+    },
+    "presence": {
+     "n": 1605,
+     "agree": 0.8417445482866044,
+     "kappa": 0.6833168649092062
+    },
+    "present_share_first": 0.6454828660436137,
+    "present_share_second": 0.5009345794392523
+   },
+   "custody6": {
+    "n": 1605,
+    "agree": 0.8193146417445483,
+    "kappa": 0.7533847669195958
+   },
+   "custody3": {
+    "n": 1605,
+    "agree": 0.8691588785046729,
+    "kappa": 0.7893114883216492,
+    "crosstab_first_second": {
+     "held|held": 772,
+     "held|at_large": 0,
+     "held|other": 15,
+     "at_large|held": 1,
+     "at_large|at_large": 197,
+     "at_large|other": 0,
+     "other|held": 29,
+     "other|at_large": 165,
+     "other|other": 426
+    }
+   },
+   "accomplices_stated": {
+    "n": 1605,
+    "agree": 0.9682242990654205,
+    "kappa": 0.8418233360580182,
+    "true_share_first": 0.8990654205607477,
+    "true_share_second": 0.874766355140187
+   },
+   "state_link": {
+    "n": 1605,
+    "agree": 0.9445482866043614,
+    "kappa": 0.778112092654065,
+    "true_share_first": 0.1707165109034268,
+    "true_share_second": 0.12024922118380062
+   },
+   "own_malware": {
+    "n": 1605,
+    "agree": 0.8760124610591901,
+    "kappa": 0.527960013419506,
+    "true_share_first": 0.11090342679127727,
+    "true_share_second": 0.19501557632398753
+   },
+   "bought": {
+    "n": 1605,
+    "agree": 0.9700934579439252,
+    "kappa": 0.6687448940104053,
+    "true_share_first": 0.041744548286604365,
+    "true_share_second": 0.0529595015576324
+   },
+   "exploited_vuln": {
+    "n": 1605,
+    "agree": 0.9227414330218069,
+    "kappa": 0.594787743052021,
+    "true_share_first": 0.09470404984423676,
+    "true_share_second": 0.11838006230529595
+   },
+   "researched_target": {
+    "n": 1605,
+    "agree": 0.9750778816199377,
+    "kappa": 0.27671751425159313,
+    "true_share_first": 0.00809968847352025,
+    "true_share_second": 0.02679127725856698
+   },
+   "by_group": {
+    "overt_only": {
+     "n_mentions": 207,
+     "age": {
+      "n": 130,
+      "agree": 1.0
+     },
+     "nationality": {
+      "n": 207,
+      "agree": 0.961352657004831
+     },
+     "residence": {
+      "n": 207,
+      "agree": 0.8599033816425121
+     },
+     "custody6": {
+      "n": 207,
+      "agree": 0.7922705314009661
+     },
+     "custody3": {
+      "n": 207,
+      "agree": 0.8647342995169082
+     },
+     "accomplices_stated": {
+      "n": 207,
+      "agree": 0.961352657004831
+     },
+     "state_link": {
+      "n": 207,
+      "agree": 0.9903381642512077
+     },
+     "own_malware": {
+      "n": 207,
+      "agree": 0.9227053140096618
+     },
+     "bought": {
+      "n": 207,
+      "agree": 0.9806763285024155
+     },
+     "exploited_vuln": {
+      "n": 207,
+      "agree": 0.9565217391304348
+     },
+     "researched_target": {
+      "n": 207,
+      "agree": 0.9710144927536232
+     }
+    },
+    "covert_only": {
+     "n_mentions": 1013,
+     "age": {
+      "n": 752,
+      "agree": 0.9986702127659575
+     },
+     "nationality": {
+      "n": 1013,
+      "agree": 0.8923988153998026
+     },
+     "residence": {
+      "n": 1013,
+      "agree": 0.8302073050345509
+     },
+     "custody6": {
+      "n": 1013,
+      "agree": 0.8223099703849951
+     },
+     "custody3": {
+      "n": 1013,
+      "agree": 0.8746298124383021
+     },
+     "accomplices_stated": {
+      "n": 1013,
+      "agree": 0.9615004935834156
+     },
+     "state_link": {
+      "n": 1013,
+      "agree": 0.945705824284304
+     },
+     "own_malware": {
+      "n": 1013,
+      "agree": 0.857847976307996
+     },
+     "bought": {
+      "n": 1013,
+      "agree": 0.9575518262586377
+     },
+     "exploited_vuln": {
+      "n": 1013,
+      "agree": 0.8923988153998026
+     },
+     "researched_target": {
+      "n": 1013,
+      "agree": 0.9684106614017769
+     }
+    },
+    "both": {
+     "n_mentions": 156,
+     "age": {
+      "n": 52,
+      "agree": 1.0
+     },
+     "nationality": {
+      "n": 156,
+      "agree": 0.8141025641025641
+     },
+     "residence": {
+      "n": 156,
+      "agree": 0.8012820512820513
+     },
+     "custody6": {
+      "n": 156,
+      "agree": 0.7564102564102564
+     },
+     "custody3": {
+      "n": 156,
+      "agree": 0.8269230769230769
+     },
+     "accomplices_stated": {
+      "n": 156,
+      "agree": 0.9743589743589743
+     },
+     "state_link": {
+      "n": 156,
+      "agree": 0.8076923076923077
+     },
+     "own_malware": {
+      "n": 156,
+      "agree": 0.8012820512820513
+     },
+     "bought": {
+      "n": 156,
+      "agree": 0.9935897435897436
+     },
+     "exploited_vuln": {
+      "n": 156,
+      "agree": 0.9615384615384616
+     },
+     "researched_target": {
+      "n": 156,
+      "agree": 0.9871794871794872
+     }
+    },
+    "X": {
+     "n_mentions": 89,
+     "age": {
+      "n": 78,
+      "agree": 1.0
+     },
+     "nationality": {
+      "n": 89,
+      "agree": 0.8876404494382022
+     },
+     "residence": {
+      "n": 89,
+      "agree": 0.9775280898876404
+     },
+     "custody6": {
+      "n": 89,
+      "agree": 0.8764044943820225
+     },
+     "custody3": {
+      "n": 89,
+      "agree": 0.9775280898876404
+     },
+     "accomplices_stated": {
+      "n": 89,
+      "agree": 0.9550561797752809
+     },
+     "state_link": {
+      "n": 89,
+      "agree": 0.9550561797752809
+     },
+     "own_malware": {
+      "n": 89,
+      "agree": 0.9325842696629213
+     },
+     "bought": {
+      "n": 89,
+      "agree": 0.9775280898876404
+     },
+     "exploited_vuln": {
+      "n": 89,
+      "agree": 0.898876404494382
+     },
+     "researched_target": {
+      "n": 89,
+      "agree": 0.9887640449438202
+     }
+    },
+    "R": {
+     "n_mentions": 274,
+     "age": {
+      "n": 104,
+      "agree": 1.0
+     },
+     "nationality": {
+      "n": 274,
+      "agree": 0.9014598540145985
+     },
+     "residence": {
+      "n": 274,
+      "agree": 0.7883211678832117
+     },
+     "custody6": {
+      "n": 274,
+      "agree": 0.7445255474452555
+     },
+     "custody3": {
+      "n": 274,
+      "agree": 0.8065693430656934
+     },
+     "accomplices_stated": {
+      "n": 274,
+      "agree": 0.9708029197080292
+     },
+     "state_link": {
+      "n": 274,
+      "agree": 0.8978102189781022
+     },
+     "own_malware": {
+      "n": 274,
+      "agree": 0.8503649635036497
+     },
+     "bought": {
+      "n": 274,
+      "agree": 0.9890510948905109
+     },
+     "exploited_vuln": {
+      "n": 274,
+      "agree": 0.9781021897810219
+     },
+     "researched_target": {
+      "n": 274,
+      "agree": 0.9744525547445255
+     }
+    },
+    "C_only": {
+     "n_mentions": 1013,
+     "age": {
+      "n": 752,
+      "agree": 0.9986702127659575
+     },
+     "nationality": {
+      "n": 1013,
+      "agree": 0.8923988153998026
+     },
+     "residence": {
+      "n": 1013,
+      "agree": 0.8302073050345509
+     },
+     "custody6": {
+      "n": 1013,
+      "agree": 0.8223099703849951
+     },
+     "custody3": {
+      "n": 1013,
+      "agree": 0.8746298124383021
+     },
+     "accomplices_stated": {
+      "n": 1013,
+      "agree": 0.9615004935834156
+     },
+     "state_link": {
+      "n": 1013,
+      "agree": 0.945705824284304
+     },
+     "own_malware": {
+      "n": 1013,
+      "agree": 0.857847976307996
+     },
+     "bought": {
+      "n": 1013,
+      "agree": 0.9575518262586377
+     },
+     "exploited_vuln": {
+      "n": 1013,
+      "agree": 0.8923988153998026
+     },
+     "researched_target": {
+      "n": 1013,
+      "agree": 0.9684106614017769
+     }
+    }
+   }
+  },
+  "main_set_persons_mentions": {
+   "n_mentions": 1376,
+   "age": {
+    "both_present": {
+     "n": 934,
+     "agree": 0.9989293361884368
+    },
+    "presence": {
+     "n": 1376,
+     "agree": 0.9643895348837209,
+     "kappa": 0.9158827668461527
+    },
+    "present_share_first": 0.6787790697674418,
+    "present_share_second": 0.7143895348837209
+   },
+   "nationality": {
+    "set_equal_all": {
+     "n": 1376,
+     "agree": 0.8938953488372093
+    },
+    "set_equal_both_present": {
+     "n": 689,
+     "agree": 0.9709724238026125
+    },
+    "presence": {
+     "n": 1376,
+     "agree": 0.9084302325581395,
+     "kappa": 0.8155484204546178
+    },
+    "present_share_first": 0.5661337209302325,
+    "present_share_second": 0.5268895348837209
+   },
+   "residence": {
+    "equal_all": {
+     "n": 1376,
+     "agree": 0.8313953488372093
+    },
+    "equal_both_present": {
+     "n": 722,
+     "agree": 0.9930747922437673
+    },
+    "presence": {
+     "n": 1376,
+     "agree": 0.8350290697674418,
+     "kappa": 0.6620254753361869
+    },
+    "present_share_first": 0.6816860465116279,
+    "present_share_second": 0.532703488372093
+   },
+   "custody6": {
+    "n": 1376,
+    "agree": 0.8103197674418605,
+    "kappa": 0.7453788519020584
+   },
+   "custody3": {
+    "n": 1376,
+    "agree": 0.8677325581395349,
+    "kappa": 0.7840861475855053,
+    "crosstab_first_second": {
+     "held|held": 711,
+     "held|at_large": 0,
+     "held|other": 8,
+     "at_large|held": 1,
+     "at_large|at_large": 193,
+     "at_large|other": 0,
+     "other|held": 24,
+     "other|at_large": 149,
+     "other|other": 290
+    }
+   },
+   "accomplices_stated": {
+    "n": 1376,
+    "agree": 0.9629360465116279,
+    "kappa": 0.8384396496947261,
+    "true_share_first": 0.8822674418604651,
+    "true_share_second": 0.8539244186046512
+   },
+   "state_link": {
+    "n": 1376,
+    "agree": 0.9367732558139535,
+    "kappa": 0.7612464200524928,
+    "true_share_first": 0.18459302325581395,
+    "true_share_second": 0.12718023255813954
+   },
+   "own_malware": {
+    "n": 1376,
+    "agree": 0.8611918604651163,
+    "kappa": 0.519145199063232,
+    "true_share_first": 0.12136627906976744,
+    "true_share_second": 0.22093023255813954
+   },
+   "bought": {
+    "n": 1376,
+    "agree": 0.9651162790697675,
+    "kappa": 0.6660227950769112,
+    "true_share_first": 0.04869186046511628,
+    "true_share_second": 0.06177325581395349
+   },
+   "exploited_vuln": {
+    "n": 1376,
+    "agree": 0.9098837209302325,
+    "kappa": 0.5715742056656736,
+    "true_share_first": 0.10537790697674419,
+    "true_share_second": 0.13299418604651161
+   },
+   "researched_target": {
+    "n": 1376,
+    "agree": 0.9709302325581395,
+    "kappa": 0.2751981879954684,
+    "true_share_first": 0.00944767441860465,
+    "true_share_second": 0.03125
+   },
+   "by_group": {
+    "overt_only": {
+     "n_mentions": 207,
+     "age": {
+      "n": 130,
+      "agree": 1.0
+     },
+     "nationality": {
+      "n": 207,
+      "agree": 0.961352657004831
+     },
+     "residence": {
+      "n": 207,
+      "agree": 0.8599033816425121
+     },
+     "custody6": {
+      "n": 207,
+      "agree": 0.7922705314009661
+     },
+     "custody3": {
+      "n": 207,
+      "agree": 0.8647342995169082
+     },
+     "accomplices_stated": {
+      "n": 207,
+      "agree": 0.961352657004831
+     },
+     "state_link": {
+      "n": 207,
+      "agree": 0.9903381642512077
+     },
+     "own_malware": {
+      "n": 207,
+      "agree": 0.9227053140096618
+     },
+     "bought": {
+      "n": 207,
+      "agree": 0.9806763285024155
+     },
+     "exploited_vuln": {
+      "n": 207,
+      "agree": 0.9565217391304348
+     },
+     "researched_target": {
+      "n": 207,
+      "agree": 0.9710144927536232
+     }
+    },
+    "covert_only": {
+     "n_mentions": 1013,
+     "age": {
+      "n": 752,
+      "agree": 0.9986702127659575
+     },
+     "nationality": {
+      "n": 1013,
+      "agree": 0.8923988153998026
+     },
+     "residence": {
+      "n": 1013,
+      "agree": 0.8302073050345509
+     },
+     "custody6": {
+      "n": 1013,
+      "agree": 0.8223099703849951
+     },
+     "custody3": {
+      "n": 1013,
+      "agree": 0.8746298124383021
+     },
+     "accomplices_stated": {
+      "n": 1013,
+      "agree": 0.9615004935834156
+     },
+     "state_link": {
+      "n": 1013,
+      "agree": 0.945705824284304
+     },
+     "own_malware": {
+      "n": 1013,
+      "agree": 0.857847976307996
+     },
+     "bought": {
+      "n": 1013,
+      "agree": 0.9575518262586377
+     },
+     "exploited_vuln": {
+      "n": 1013,
+      "agree": 0.8923988153998026
+     },
+     "researched_target": {
+      "n": 1013,
+      "agree": 0.9684106614017769
+     }
+    },
+    "both": {
+     "n_mentions": 156,
+     "age": {
+      "n": 52,
+      "agree": 1.0
+     },
+     "nationality": {
+      "n": 156,
+      "agree": 0.8141025641025641
+     },
+     "residence": {
+      "n": 156,
+      "agree": 0.8012820512820513
+     },
+     "custody6": {
+      "n": 156,
+      "agree": 0.7564102564102564
+     },
+     "custody3": {
+      "n": 156,
+      "agree": 0.8269230769230769
+     },
+     "accomplices_stated": {
+      "n": 156,
+      "agree": 0.9743589743589743
+     },
+     "state_link": {
+      "n": 156,
+      "agree": 0.8076923076923077
+     },
+     "own_malware": {
+      "n": 156,
+      "agree": 0.8012820512820513
+     },
+     "bought": {
+      "n": 156,
+      "agree": 0.9935897435897436
+     },
+     "exploited_vuln": {
+      "n": 156,
+      "agree": 0.9615384615384616
+     },
+     "researched_target": {
+      "n": 156,
+      "agree": 0.9871794871794872
+     }
+    },
+    "X": {
+     "n_mentions": 89,
+     "age": {
+      "n": 78,
+      "agree": 1.0
+     },
+     "nationality": {
+      "n": 89,
+      "agree": 0.8876404494382022
+     },
+     "residence": {
+      "n": 89,
+      "agree": 0.9775280898876404
+     },
+     "custody6": {
+      "n": 89,
+      "agree": 0.8764044943820225
+     },
+     "custody3": {
+      "n": 89,
+      "agree": 0.9775280898876404
+     },
+     "accomplices_stated": {
+      "n": 89,
+      "agree": 0.9550561797752809
+     },
+     "state_link": {
+      "n": 89,
+      "agree": 0.9550561797752809
+     },
+     "own_malware": {
+      "n": 89,
+      "agree": 0.9325842696629213
+     },
+     "bought": {
+      "n": 89,
+      "agree": 0.9775280898876404
+     },
+     "exploited_vuln": {
+      "n": 89,
+      "agree": 0.898876404494382
+     },
+     "researched_target": {
+      "n": 89,
+      "agree": 0.9887640449438202
+     }
+    },
+    "R": {
+     "n_mentions": 274,
+     "age": {
+      "n": 104,
+      "agree": 1.0
+     },
+     "nationality": {
+      "n": 274,
+      "agree": 0.9014598540145985
+     },
+     "residence": {
+      "n": 274,
+      "agree": 0.7883211678832117
+     },
+     "custody6": {
+      "n": 274,
+      "agree": 0.7445255474452555
+     },
+     "custody3": {
+      "n": 274,
+      "agree": 0.8065693430656934
+     },
+     "accomplices_stated": {
+      "n": 274,
+      "agree": 0.9708029197080292
+     },
+     "state_link": {
+      "n": 274,
+      "agree": 0.8978102189781022
+     },
+     "own_malware": {
+      "n": 274,
+      "agree": 0.8503649635036497
+     },
+     "bought": {
+      "n": 274,
+      "agree": 0.9890510948905109
+     },
+     "exploited_vuln": {
+      "n": 274,
+      "agree": 0.9781021897810219
+     },
+     "researched_target": {
+      "n": 274,
+      "agree": 0.9744525547445255
+     }
+    },
+    "C_only": {
+     "n_mentions": 1013,
+     "age": {
+      "n": 752,
+      "agree": 0.9986702127659575
+     },
+     "nationality": {
+      "n": 1013,
+      "agree": 0.8923988153998026
+     },
+     "residence": {
+      "n": 1013,
+      "agree": 0.8302073050345509
+     },
+     "custody6": {
+      "n": 1013,
+      "agree": 0.8223099703849951
+     },
+     "custody3": {
+      "n": 1013,
+      "agree": 0.8746298124383021
+     },
+     "accomplices_stated": {
+      "n": 1013,
+      "agree": 0.9615004935834156
+     },
+     "state_link": {
+      "n": 1013,
+      "agree": 0.945705824284304
+     },
+     "own_malware": {
+      "n": 1013,
+      "agree": 0.857847976307996
+     },
+     "bought": {
+      "n": 1013,
+      "agree": 0.9575518262586377
+     },
+     "exploited_vuln": {
+      "n": 1013,
+      "agree": 0.8923988153998026
+     },
+     "researched_target": {
+      "n": 1013,
+      "agree": 0.9684106614017769
+     }
+    }
+   }
+  },
+  "five_groups_agreement": {
+   "n_mentions": {
+    "X": 89,
+    "R": 274,
+    "E": 215,
+    "M": 168,
+    "O": 630
+   },
+   "X": {
+    "n_mentions": 89,
+    "age": {
+     "both_present": {
+      "n": 78,
+      "agree": 1.0
+     },
+     "presence": {
+      "n": 89,
+      "agree": 0.9887640449438202,
+      "kappa": 0.9460278956943601
+     },
+     "present_share_first": 0.8764044943820225,
+     "present_share_second": 0.8876404494382022
+    },
+    "nationality": {
+     "set_equal_all": {
+      "n": 89,
+      "agree": 0.8876404494382022
+     },
+     "set_equal_both_present": {
+      "n": 38,
+      "agree": 0.9210526315789473
+     },
+     "presence": {
+      "n": 89,
+      "agree": 0.9213483146067416,
+      "kappa": 0.8421586014694705
+     },
+     "present_share_first": 0.48314606741573035,
+     "present_share_second": 0.449438202247191
+    },
+    "residence": {
+     "equal_all": {
+      "n": 89,
+      "agree": 0.9775280898876404
+     },
+     "equal_both_present": {
+      "n": 61,
+      "agree": 1.0
+     },
+     "presence": {
+      "n": 89,
+      "agree": 0.9775280898876404,
+      "kappa": 0.9468656716417909
+     },
+     "present_share_first": 0.7078651685393258,
+     "present_share_second": 0.6853932584269663
+    },
+    "custody6": {
+     "n": 89,
+     "agree": 0.8764044943820225,
+     "kappa": 0.8213503649635039
+    },
+    "custody3": {
+     "n": 89,
+     "agree": 0.9775280898876404,
+     "kappa": 0.9500280741156653,
+     "crosstab_first_second": {
+      "held|held": 63,
+      "held|at_large": 0,
+      "held|other": 0,
+      "at_large|held": 0,
+      "at_large|at_large": 11,
+      "at_large|other": 0,
+      "other|held": 1,
+      "other|at_large": 1,
+      "other|other": 13
+     }
+    },
+    "accomplices_stated": {
+     "n": 89,
+     "agree": 0.9550561797752809,
+     "kappa": 0.8861892583120204,
+     "true_share_first": 0.7528089887640449,
+     "true_share_second": 0.7078651685393258
+    },
+    "state_link": {
+     "n": 89,
+     "agree": 0.9550561797752809,
+     "kappa": 0.6904347826086957,
+     "true_share_first": 0.0898876404494382,
+     "true_share_second": 0.06741573033707865
+    },
+    "own_malware": {
+     "n": 89,
+     "agree": 0.9325842696629213,
+     "kappa": 0.2349570200573055,
+     "true_share_first": 0.011235955056179775,
+     "true_share_second": 0.07865168539325842
+    },
+    "bought": {
+     "n": 89,
+     "agree": 0.9775280898876404,
+     "kappa": 0.86286594761171,
+     "true_share_first": 0.07865168539325842,
+     "true_share_second": 0.10112359550561797
+    },
+    "exploited_vuln": {
+     "n": 89,
+     "agree": 0.898876404494382,
+     "kappa": 0.6707768187422933,
+     "true_share_first": 0.1348314606741573,
+     "true_share_second": 0.23595505617977527
+    },
+    "researched_target": {
+     "n": 89,
+     "agree": 0.9887640449438202,
+     "kappa": 0.7944572748267894,
+     "true_share_first": 0.02247191011235955,
+     "true_share_second": 0.033707865168539325
+    }
+   },
+   "R": {
+    "n_mentions": 274,
+    "age": {
+     "both_present": {
+      "n": 104,
+      "agree": 1.0
+     },
+     "presence": {
+      "n": 274,
+      "agree": 0.9051094890510949,
+      "kappa": 0.8078541374474053
+     },
+     "present_share_first": 0.3795620437956204,
+     "present_share_second": 0.4744525547445255
+    },
+    "nationality": {
+     "set_equal_all": {
+      "n": 274,
+      "agree": 0.9014598540145985
+     },
+     "set_equal_both_present": {
+      "n": 197,
+      "agree": 0.9644670050761421
+     },
+     "presence": {
+      "n": 274,
+      "agree": 0.927007299270073,
+      "kappa": 0.8025652111255224
+     },
+     "present_share_first": 0.7664233576642335,
+     "present_share_second": 0.7445255474452555
+    },
+    "residence": {
+     "equal_all": {
+      "n": 274,
+      "agree": 0.7883211678832117
+     },
+     "equal_both_present": {
+      "n": 88,
+      "agree": 0.9886363636363636
+     },
+     "presence": {
+      "n": 274,
+      "agree": 0.791970802919708,
+      "kappa": 0.5889783672824885
+     },
+     "present_share_first": 0.5182481751824818,
+     "present_share_second": 0.33211678832116787
+    },
+    "custody6": {
+     "n": 274,
+     "agree": 0.7445255474452555,
+     "kappa": 0.6641627707446902
+    },
+    "custody3": {
+     "n": 274,
+     "agree": 0.8065693430656934,
+     "kappa": 0.7149083199183319,
+     "crosstab_first_second": {
+      "held|held": 104,
+      "held|at_large": 0,
+      "held|other": 0,
+      "at_large|held": 0,
+      "at_large|at_large": 48,
+      "at_large|other": 0,
+      "other|held": 1,
+      "other|at_large": 52,
+      "other|other": 69
+     }
+    },
+    "accomplices_stated": {
+     "n": 274,
+     "agree": 0.9708029197080292,
+     "kappa": 0.6523945448778946,
+     "true_share_first": 0.9671532846715328,
+     "true_share_second": 0.9452554744525548
+    },
+    "state_link": {
+     "n": 274,
+     "agree": 0.8978102189781022,
+     "kappa": 0.3317073170731708,
+     "true_share_first": 0.13138686131386862,
+     "true_share_second": 0.029197080291970802
+    },
+    "own_malware": {
+     "n": 274,
+     "agree": 0.8503649635036497,
+     "kappa": 0.6321786392508677,
+     "true_share_first": 0.2591240875912409,
+     "true_share_second": 0.30656934306569344
+    },
+    "bought": {
+     "n": 274,
+     "agree": 0.9890510948905109,
+     "kappa": 0.39647577092510805,
+     "true_share_first": 0.0036496350364963502,
+     "true_share_second": 0.014598540145985401
+    },
+    "exploited_vuln": {
+     "n": 274,
+     "agree": 0.9781021897810219,
+     "kappa": 0.8878428162095785,
+     "true_share_first": 0.09854014598540146,
+     "true_share_second": 0.12043795620437957
+    },
+    "researched_target": {
+     "n": 274,
+     "agree": 0.9744525547445255,
+     "kappa": 0.5750996898537875,
+     "true_share_first": 0.029197080291970802,
+     "true_share_second": 0.032846715328467155
+    }
+   },
+   "E": {
+    "n_mentions": 215,
+    "age": {
+     "both_present": {
+      "n": 81,
+      "agree": 1.0
+     },
+     "presence": {
+      "n": 215,
+      "agree": 0.9627906976744186,
+      "kappa": 0.9222844749683716
+     },
+     "present_share_first": 0.3767441860465116,
+     "present_share_second": 0.413953488372093
+    },
+    "nationality": {
+     "set_equal_all": {
+      "n": 215,
+      "agree": 0.7813953488372093
+     },
+     "set_equal_both_present": {
+      "n": 155,
+      "agree": 0.9935483870967742
+     },
+     "presence": {
+      "n": 215,
+      "agree": 0.786046511627907,
+      "kappa": 0.30056577086280056
+     },
+     "present_share_first": 0.9302325581395349,
+     "present_share_second": 0.7255813953488373
+    },
+    "residence": {
+     "equal_all": {
+      "n": 215,
+      "agree": 0.7627906976744186
+     },
+     "equal_both_present": {
+      "n": 57,
+      "agree": 1.0
+     },
+     "presence": {
+      "n": 215,
+      "agree": 0.7627906976744186,
+      "kappa": 0.5266157233518975
+     },
+     "present_share_first": 0.5023255813953489,
+     "present_share_second": 0.2651162790697674
+    },
+    "custody6": {
+     "n": 215,
+     "agree": 0.6046511627906976,
+     "kappa": 0.39010145507942856
+    },
+    "custody3": {
+     "n": 215,
+     "agree": 0.6651162790697674,
+     "kappa": 0.47681492496958233,
+     "crosstab_first_second": {
+      "held|held": 20,
+      "held|at_large": 0,
+      "held|other": 0,
+      "at_large|held": 1,
+      "at_large|at_large": 58,
+      "at_large|other": 0,
+      "other|held": 6,
+      "other|at_large": 65,
+      "other|other": 65
+     }
+    },
+    "accomplices_stated": {
+     "n": 215,
+     "agree": 0.9953488372093023,
+     "kappa": 0.906724511930586,
+     "true_share_first": 0.9720930232558139,
+     "true_share_second": 0.9767441860465116
+    },
+    "state_link": {
+     "n": 215,
+     "agree": 0.8046511627906977,
+     "kappa": 0.3664047151277015,
+     "true_share_first": 0.9162790697674419,
+     "true_share_second": 0.7302325581395349
+    },
+    "own_malware": {
+     "n": 215,
+     "agree": 0.9348837209302325,
+     "kappa": 0.5274725274725274,
+     "true_share_first": 0.07906976744186046,
+     "true_share_second": 0.06976744186046512
+    },
+    "bought": {
+     "n": 215,
+     "agree": 0.9209302325581395,
+     "kappa": 0.3757472245943639,
+     "true_share_first": 0.046511627906976744,
+     "true_share_second": 0.08837209302325581
+    },
+    "exploited_vuln": {
+     "n": 215,
+     "agree": 0.8325581395348837,
+     "kappa": 0.43749999999999983,
+     "true_share_first": 0.2,
+     "true_share_second": 0.16279069767441862
+    },
+    "researched_target": {
+     "n": 215,
+     "agree": 0.9162790697674419,
+     "kappa": 0.07813244402096216,
+     "true_share_first": 0.013953488372093023,
+     "true_share_second": 0.07906976744186046
+    }
+   },
+   "M": {
+    "n_mentions": 168,
+    "age": {
+     "both_present": {
+      "n": 119,
+      "agree": 1.0
+     },
+     "presence": {
+      "n": 168,
+      "agree": 0.9761904761904762,
+      "kappa": 0.9409594095940959
+     },
+     "present_share_first": 0.7083333333333334,
+     "present_share_second": 0.7321428571428571
+    },
+    "nationality": {
+     "set_equal_all": {
+      "n": 168,
+      "agree": 0.9047619047619048
+     },
+     "set_equal_both_present": {
+      "n": 76,
+      "agree": 1.0
+     },
+     "presence": {
+      "n": 168,
+      "agree": 0.9047619047619048,
+      "kappa": 0.8095508006234944
+     },
+     "present_share_first": 0.5059523809523809,
+     "present_share_second": 0.49404761904761907
+    },
+    "residence": {
+     "equal_all": {
+      "n": 168,
+      "agree": 0.8809523809523809
+     },
+     "equal_both_present": {
+      "n": 94,
+      "agree": 0.9893617021276596
+     },
+     "presence": {
+      "n": 168,
+      "agree": 0.8869047619047619,
+      "kappa": 0.7641146911025716
+     },
+     "present_share_first": 0.6726190476190477,
+     "present_share_second": 0.5595238095238095
+    },
+    "custody6": {
+     "n": 168,
+     "agree": 0.8452380952380952,
+     "kappa": 0.7870618632086971
+    },
+    "custody3": {
+     "n": 168,
+     "agree": 0.9285714285714286,
+     "kappa": 0.8376288659793815,
+     "crosstab_first_second": {
+      "held|held": 120,
+      "held|at_large": 0,
+      "held|other": 1,
+      "at_large|held": 0,
+      "at_large|at_large": 11,
+      "at_large|other": 0,
+      "other|held": 1,
+      "other|at_large": 10,
+      "other|other": 25
+     }
+    },
+    "accomplices_stated": {
+     "n": 168,
+     "agree": 0.9047619047619048,
+     "kappa": 0.47967479674796754,
+     "true_share_first": 0.9226190476190477,
+     "true_share_second": 0.875
+    },
+    "state_link": {
+     "n": 168,
+     "agree": 0.9702380952380952,
+     "kappa": 0.0,
+     "true_share_first": 0.02976190476190476,
+     "true_share_second": 0.0
+    },
+    "own_malware": {
+     "n": 168,
+     "agree": 0.6964285714285714,
+     "kappa": 0.43016759776536306,
+     "true_share_first": 0.36904761904761907,
+     "true_share_second": 0.625
+    },
+    "bought": {
+     "n": 168,
+     "agree": 0.9583333333333334,
+     "kappa": 0.6457831325301209,
+     "true_share_first": 0.047619047619047616,
+     "true_share_second": 0.07738095238095238
+    },
+    "exploited_vuln": {
+     "n": 168,
+     "agree": 1.0,
+     "kappa": 1.0,
+     "true_share_first": 0.023809523809523808,
+     "true_share_second": 0.023809523809523808
+    },
+    "researched_target": {
+     "n": 168,
+     "agree": 1.0,
+     "kappa": null,
+     "true_share_first": 0.0,
+     "true_share_second": 0.0
+    }
+   },
+   "O": {
+    "n_mentions": 630,
+    "age": {
+     "both_present": {
+      "n": 552,
+      "agree": 0.9981884057971014
+     },
+     "presence": {
+      "n": 630,
+      "agree": 0.9841269841269841,
+      "kappa": 0.9225777908862997
+     },
+     "present_share_first": 0.8761904761904762,
+     "present_share_second": 0.8920634920634921
+    },
+    "nationality": {
+     "set_equal_all": {
+      "n": 630,
+      "agree": 0.926984126984127
+     },
+     "set_equal_both_present": {
+      "n": 223,
+      "agree": 0.9596412556053812
+     },
+     "presence": {
+      "n": 630,
+      "agree": 0.9412698412698413,
+      "kappa": 0.8757767285207252
+     },
+     "present_share_first": 0.3825396825396825,
+     "present_share_second": 0.38412698412698415
+    },
+    "residence": {
+     "equal_all": {
+      "n": 630,
+      "agree": 0.8396825396825397
+     },
+     "equal_both_present": {
+      "n": 422,
+      "agree": 0.9928909952606635
+     },
+     "presence": {
+      "n": 630,
+      "agree": 0.8444444444444444,
+      "kappa": 0.5968394932741282
+     },
+     "present_share_first": 0.8126984126984127,
+     "present_share_second": 0.6825396825396826
+    },
+    "custody6": {
+     "n": 630,
+     "agree": 0.8904761904761904,
+     "kappa": 0.8382487553303118
+    },
+    "custody3": {
+     "n": 630,
+     "agree": 0.9317460317460318,
+     "kappa": 0.8644490145158145,
+     "crosstab_first_second": {
+      "held|held": 404,
+      "held|at_large": 0,
+      "held|other": 7,
+      "at_large|held": 0,
+      "at_large|at_large": 65,
+      "at_large|other": 0,
+      "other|held": 15,
+      "other|at_large": 21,
+      "other|other": 118
+     }
+    },
+    "accomplices_stated": {
+     "n": 630,
+     "agree": 0.9650793650793651,
+     "kappa": 0.8890880573605199,
+     "true_share_first": 0.8222222222222222,
+     "true_share_second": 0.7873015873015873
+    },
+    "state_link": {
+     "n": 630,
+     "agree": 0.9873015873015873,
+     "kappa": 0.3276414087513361,
+     "true_share_first": 0.012698412698412698,
+     "true_share_second": 0.006349206349206349
+    },
+    "own_malware": {
+     "n": 630,
+     "agree": 0.8746031746031746,
+     "kappa": 0.24239656589642886,
+     "true_share_first": 0.025396825396825397,
+     "true_share_second": 0.14761904761904762
+    },
+    "bought": {
+     "n": 630,
+     "agree": 0.9698412698412698,
+     "kappa": 0.7493193717277487,
+     "true_share_first": 0.06507936507936508,
+     "true_share_second": 0.06349206349206349
+    },
+    "exploited_vuln": {
+     "n": 630,
+     "agree": 0.8841269841269841,
+     "kappa": 0.44756756756756755,
+     "true_share_first": 0.09365079365079365,
+     "true_share_second": 0.14285714285714285
+    },
+    "researched_target": {
+     "n": 630,
+     "agree": 0.9777777777777777,
+     "kappa": 0.0,
+     "true_share_first": 0.0,
+     "true_share_second": 0.022222222222222223
+    }
+   }
+  },
+  "coverage": {
+   "lines": 700,
+   "lines_unreadable": 0,
+   "records_unique": 700,
+   "bad_values": {},
+   "records_read_in_input": 700,
+   "names_expected_in_read_records": 1605,
+   "names_returned": 1605,
+   "names_missing": 0,
+   "names_extra": 0,
+   "scope_in_mentions_in_input_records": 1605,
+   "mentions_compared": 1605
+  }
+ },
+ "B": {
+  "first_same_people": {
+   "i": {
+    "point": {
+     "age_median.O": 32.5,
+     "age_median.C": 33.0,
+     "age_median.diff": -0.5,
+     "fsu.O": 0.3466666666666667,
+     "fsu.C": 0.2727272727272727,
+     "fsu.diff": 0.07393939393939397,
+     "at_large.O": 0.13559322033898305,
+     "at_large.C": 0.21865889212827988,
+     "at_large.diff": -0.08306567178929683,
+     "solo.O": 0.11688311688311688,
+     "solo.C": 0.1203155818540434,
+     "solo.diff": -0.003432464970926516,
+     "invest_any.O": 0.3246753246753247,
+     "invest_any.C": 0.2564102564102564,
+     "invest_any.diff": 0.06826506826506828,
+     "own_malware.O": 0.14285714285714285,
+     "own_malware.C": 0.10059171597633136,
+     "own_malware.diff": 0.04226542688081149,
+     "extradition.O": 0.6842105263157895,
+     "extradition.C": 0.6243654822335025,
+     "extradition.diff": 0.05984504408228697,
+     "state_link.O": 0.09090909090909091,
+     "state_link.C": 0.23865877712031558,
+     "state_link.diff": -0.14774968621122467
+    },
+    "ci": {
+     "age_median.O": [
+      28,
+      34.5
+     ],
+     "age_median.C": [
+      31.0,
+      34.0
+     ],
+     "age_median.diff": [
+      -4.0,
+      2.0
+     ],
+     "fsu.O": [
+      0.17391304347826086,
+      0.5245901639344263
+     ],
+     "fsu.C": [
+      0.18043478260869567,
+      0.37570093457943926
+     ],
+     "fsu.diff": [
+      -0.11747346915612053,
+      0.26120060081835605
+     ],
+     "at_large.O": [
+      0.02040816326530612,
+      0.2631578947368421
+     ],
+     "at_large.C": [
+      0.11824324324324324,
+      0.32439024390243903
+     ],
+     "at_large.diff": [
+      -0.2462872472932835,
+      0.07725708026912848
+     ],
+     "solo.O": [
+      0.04918032786885246,
+      0.20588235294117646
+     ],
+     "solo.C": [
+      0.08596491228070176,
+      0.15778688524590165
+     ],
+     "solo.diff": [
+      -0.08093841642228738,
+      0.08854166666666666
+     ],
+     "invest_any.O": [
+      0.17647058823529413,
+      0.4625
+     ],
+     "invest_any.C": [
+      0.1922365988909427,
+      0.3206831119544592
+     ],
+     "invest_any.diff": [
+      -0.09841525651356436,
+      0.2167755991285403
+     ],
+     "own_malware.O": [
+      0.047619047619047616,
+      0.2376237623762376
+     ],
+     "own_malware.C": [
+      0.0706401766004415,
+      0.13501144164759726
+     ],
+     "own_malware.diff": [
+      -0.05967881944444445,
+      0.13770144981643956
+     ],
+     "extradition.O": [
+      0.5106382978723404,
+      0.8529411764705882
+     ],
+     "extradition.C": [
+      0.5275938189845475,
+      0.7189189189189189
+     ],
+     "extradition.diff": [
+      -0.11949685534591192,
+      0.24305919329491876
+     ],
+     "state_link.O": [
+      0.011363636363636364,
+      0.19047619047619047
+     ],
+     "state_link.C": [
+      0.13347457627118645,
+      0.3471223021582734
+     ],
+     "state_link.diff": [
+      -0.28182530356443397,
+      -0.0069200779727095485
+     ]
+    },
+    "n_events": 312
+   },
+   "ii": {
+    "n": {
+     "X": {
+      "people": 46,
+      "events": 36
+     },
+     "R": {
+      "people": 96,
+      "events": 39
+     },
+     "C": {
+      "people": 507,
+      "events": 249
+     }
+    },
+    "n_events_all": 312,
+    "point": {
+     "age_median.X": 26.5,
+     "age_median.R": 35,
+     "age_median.C": 33.0,
+     "age_median.R_minus_X": 8.5,
+     "age_median.X_minus_C": -6.5,
+     "age_median.R_minus_C": 2.0,
+     "fsu.X": 0.06521739130434782,
+     "fsu.R": 0.6914893617021277,
+     "fsu.C": 0.2727272727272727,
+     "fsu.R_minus_X": 0.6262719703977799,
+     "fsu.X_minus_C": -0.20750988142292487,
+     "fsu.R_minus_C": 0.418762088974855,
+     "at_large.X": 0.125,
+     "at_large.R": 0.5454545454545454,
+     "at_large.C": 0.21865889212827988,
+     "at_large.R_minus_X": 0.4204545454545454,
+     "at_large.X_minus_C": -0.09365889212827988,
+     "at_large.R_minus_C": 0.32679565332626553,
+     "solo.X": 0.2608695652173913,
+     "solo.R": 0.0,
+     "solo.C": 0.1203155818540434,
+     "solo.R_minus_X": -0.2608695652173913,
+     "solo.X_minus_C": 0.1405539833633479,
+     "solo.R_minus_C": -0.1203155818540434,
+     "invest_any.X": 0.2391304347826087,
+     "invest_any.R": 0.5729166666666666,
+     "invest_any.C": 0.2564102564102564,
+     "invest_any.R_minus_X": 0.3337862318840579,
+     "invest_any.X_minus_C": -0.017279821627647685,
+     "invest_any.R_minus_C": 0.31650641025641024,
+     "own_malware.X": 0.021739130434782608,
+     "own_malware.R": 0.40625,
+     "own_malware.C": 0.10059171597633136,
+     "own_malware.R_minus_X": 0.3845108695652174,
+     "own_malware.X_minus_C": -0.07885258554154875,
+     "own_malware.R_minus_C": 0.3056582840236686,
+     "extradition.X": 0.875,
+     "extradition.R": 0.20512820512820512,
+     "extradition.C": 0.6243654822335025,
+     "extradition.R_minus_X": -0.6698717948717949,
+     "extradition.X_minus_C": 0.2506345177664975,
+     "extradition.R_minus_C": -0.4192372771052974,
+     "state_link.X": 0.10869565217391304,
+     "state_link.R": 0.28125,
+     "state_link.C": 0.23865877712031558,
+     "state_link.R_minus_X": 0.17255434782608697,
+     "state_link.X_minus_C": -0.12996312494640255,
+     "state_link.R_minus_C": 0.04259122287968442
+    },
+    "ci": {
+     "age_median.X": [
+      23,
+      32
+     ],
+     "age_median.R": [
+      33.0,
+      37.0
+     ],
+     "age_median.C": [
+      31.0,
+      34.0
+     ],
+     "age_median.R_minus_X": [
+      2.5,
+      12.0
+     ],
+     "age_median.X_minus_C": [
+      -9,
+      -0.5
+     ],
+     "age_median.R_minus_C": [
+      0.0,
+      4
+     ],
+     "fsu.X": [
+      0.0,
+      0.15384615384615385
+     ],
+     "fsu.R": [
+      0.41509433962264153,
+      0.8532110091743119
+     ],
+     "fsu.C": [
+      0.18043478260869567,
+      0.37570093457943926
+     ],
+     "fsu.R_minus_X": [
+      0.3324230387288977,
+      0.7995488721804511
+     ],
+     "fsu.X_minus_C": [
+      -0.3272370486656201,
+      -0.08296610169491528
+     ],
+     "fsu.R_minus_C": [
+      0.1425438596491228,
+      0.5948587149653235
+     ],
+     "at_large.X": [
+      0.025,
+      0.25806451612903225
+     ],
+     "at_large.R": [
+      0.1935483870967742,
+      0.7373737373737373
+     ],
+     "at_large.C": [
+      0.11824324324324324,
+      0.32439024390243903
+     ],
+     "at_large.R_minus_X": [
+      0.04571428571428571,
+      0.6387795275590551
+     ],
+     "at_large.X_minus_C": [
+      -0.21923076923076923,
+      0.05281385281385281
+     ],
+     "at_large.R_minus_C": [
+      -0.03242074927953892,
+      0.5449019066040343
+     ],
+     "solo.X": [
+      0.1320754716981132,
+      0.40540540540540543
+     ],
+     "solo.R": [
+      0.0,
+      0.0
+     ],
+     "solo.C": [
+      0.08596491228070176,
+      0.15778688524590165
+     ],
+     "solo.R_minus_X": [
+      -0.40540540540540543,
+      -0.13333333333333333
+     ],
+     "solo.X_minus_C": [
+      0.01036706349206351,
+      0.2906513070447497
+     ],
+     "solo.R_minus_C": [
+      -0.15803108808290156,
+      -0.08602150537634409
+     ],
+     "invest_any.X": [
+      0.10638297872340426,
+      0.4
+     ],
+     "invest_any.R": [
+      0.4153846153846154,
+      0.6690140845070423
+     ],
+     "invest_any.C": [
+      0.1922365988909427,
+      0.3206831119544592
+     ],
+     "invest_any.R_minus_X": [
+      0.11744022503516177,
+      0.4907859078590786
+     ],
+     "invest_any.X_minus_C": [
+      -0.1635854341736695,
+      0.1477676069493742
+     ],
+     "invest_any.R_minus_C": [
+      0.14642584722676255,
+      0.42916141046434797
+     ],
+     "own_malware.X": [
+      0.0,
+      0.07317073170731707
+     ],
+     "own_malware.R": [
+      0.20967741935483872,
+      0.54421768707483
+     ],
+     "own_malware.C": [
+      0.0706401766004415,
+      0.13501144164759726
+     ],
+     "own_malware.R_minus_X": [
+      0.1875778977980889,
+      0.5238095238095238
+     ],
+     "own_malware.X_minus_C": [
+      -0.12606837606837606,
+      -0.019210977701543737
+     ],
+     "own_malware.R_minus_C": [
+      0.10485436893203885,
+      0.44491971979418515
+     ],
+     "extradition.X": [
+      0.7333333333333333,
+      0.9777777777777777
+     ],
+     "extradition.R": [
+      0.09655172413793103,
+      0.4375
+     ],
+     "extradition.C": [
+      0.5275938189845475,
+      0.7189189189189189
+     ],
+     "extradition.R_minus_X": [
+      -0.8301886792452831,
+      -0.40031397174254324
+     ],
+     "extradition.X_minus_C": [
+      0.09840855402213111,
+      0.38509389671361505
+     ],
+     "extradition.R_minus_C": [
+      -0.5566666666666666,
+      -0.18557974370850705
+     ],
+     "state_link.X": [
+      0.018867924528301886,
+      0.23076923076923078
+     ],
+     "state_link.R": [
+      0.07142857142857142,
+      0.4375
+     ],
+     "state_link.C": [
+      0.13347457627118645,
+      0.3471223021582734
+     ],
+     "state_link.R_minus_X": [
+      -0.06679174484052533,
+      0.3525252525252525
+     ],
+     "state_link.X_minus_C": [
+      -0.24923573369565216,
+      0.014541387024608499
+     ],
+     "state_link.R_minus_C": [
+      -0.18809631985461156,
+      0.2263071895424837
+     ]
+    }
+   }
+  },
+  "second": {
+   "i": {
+    "point": {
+     "age_median.O": 32.5,
+     "age_median.C": 33.0,
+     "age_median.diff": -0.5,
+     "fsu.O": 0.3466666666666667,
+     "fsu.C": 0.2814498933901919,
+     "fsu.diff": 0.0652167732764748,
+     "at_large.O": 0.1875,
+     "at_large.C": 0.32857142857142857,
+     "at_large.diff": -0.14107142857142857,
+     "solo.O": 0.12987012987012986,
+     "solo.C": 0.126232741617357,
+     "solo.diff": 0.0036373882527728496,
+     "invest_any.O": 0.4935064935064935,
+     "invest_any.C": 0.4280078895463511,
+     "invest_any.diff": 0.0654986039601424,
+     "own_malware.O": 0.24675324675324675,
+     "own_malware.C": 0.21499013806706113,
+     "own_malware.diff": 0.03176310868618562,
+     "extradition.O": 0.7647058823529411,
+     "extradition.C": 0.7039274924471299,
+     "extradition.diff": 0.06077838990581119,
+     "state_link.O": 0.06493506493506493,
+     "state_link.C": 0.20512820512820512,
+     "state_link.diff": -0.1401931401931402
+    },
+    "ci": {
+     "age_median.O": [
+      28,
+      34.5
+     ],
+     "age_median.C": [
+      31.0,
+      34
+     ],
+     "age_median.diff": [
+      -4.0,
+      2
+     ],
+     "fsu.O": [
+      0.17391304347826086,
+      0.5245901639344263
+     ],
+     "fsu.C": [
+      0.1895551257253385,
+      0.38372093023255816
+     ],
+     "fsu.diff": [
+      -0.12796622945876676,
+      0.25342956592956595
+     ],
+     "at_large.O": [
+      0.05357142857142857,
+      0.325
+     ],
+     "at_large.C": [
+      0.22189349112426035,
+      0.43013100436681223
+     ],
+     "at_large.diff": [
+      -0.3055555555555556,
+      0.02679867495440505
+     ],
+     "solo.O": [
+      0.05333333333333334,
+      0.2191780821917808
+     ],
+     "solo.C": [
+      0.09038461538461538,
+      0.1643192488262911
+     ],
+     "solo.diff": [
+      -0.07894629364917295,
+      0.10100144593798532
+     ],
+     "invest_any.O": [
+      0.3333333333333333,
+      0.6438356164383562
+     ],
+     "invest_any.C": [
+      0.3673469387755102,
+      0.4870689655172414
+     ],
+     "invest_any.diff": [
+      -0.10748032498790211,
+      0.22552230378317334
+     ],
+     "own_malware.O": [
+      0.140625,
+      0.3508771929824561
+     ],
+     "own_malware.C": [
+      0.16666666666666666,
+      0.26666666666666666
+     ],
+     "own_malware.diff": [
+      -0.08463604619930165,
+      0.14797979797979796
+     ],
+     "extradition.O": [
+      0.6,
+      0.9230769230769231
+     ],
+     "extradition.C": [
+      0.6149584487534626,
+      0.7876923076923077
+     ],
+     "extradition.diff": [
+      -0.12554347826086953,
+      0.2424291497975709
+     ],
+     "state_link.O": [
+      0.0,
+      0.16049382716049382
+     ],
+     "state_link.C": [
+      0.10557768924302789,
+      0.30386740331491713
+     ],
+     "state_link.diff": [
+      -0.2650662134409744,
+      -0.005470521541950116
+     ]
+    },
+    "n_events": 312
+   },
+   "ii": {
+    "n": {
+     "X": {
+      "people": 46,
+      "events": 36
+     },
+     "R": {
+      "people": 96,
+      "events": 39
+     },
+     "C": {
+      "people": 507,
+      "events": 249
+     }
+    },
+    "n_events_all": 312,
+    "point": {
+     "age_median.X": 26.5,
+     "age_median.R": 35,
+     "age_median.C": 33.0,
+     "age_median.R_minus_X": 8.5,
+     "age_median.X_minus_C": -6.5,
+     "age_median.R_minus_C": 2.0,
+     "fsu.X": 0.06521739130434782,
+     "fsu.R": 0.6914893617021277,
+     "fsu.C": 0.2814498933901919,
+     "fsu.R_minus_X": 0.6262719703977799,
+     "fsu.X_minus_C": -0.21623250208584405,
+     "fsu.R_minus_C": 0.41003946831193583,
+     "at_large.X": 0.125,
+     "at_large.R": 0.6172839506172839,
+     "at_large.C": 0.32857142857142857,
+     "at_large.R_minus_X": 0.4922839506172839,
+     "at_large.X_minus_C": -0.20357142857142857,
+     "at_large.R_minus_C": 0.28871252204585535,
+     "solo.X": 0.2826086956521739,
+     "solo.R": 0.0,
+     "solo.C": 0.126232741617357,
+     "solo.R_minus_X": -0.2826086956521739,
+     "solo.X_minus_C": 0.15637595403481688,
+     "solo.R_minus_C": -0.126232741617357,
+     "invest_any.X": 0.41304347826086957,
+     "invest_any.R": 0.6458333333333334,
+     "invest_any.C": 0.4280078895463511,
+     "invest_any.R_minus_X": 0.2327898550724638,
+     "invest_any.X_minus_C": -0.014964411285481538,
+     "invest_any.R_minus_C": 0.21782544378698226,
+     "own_malware.X": 0.15217391304347827,
+     "own_malware.R": 0.4479166666666667,
+     "own_malware.C": 0.21499013806706113,
+     "own_malware.R_minus_X": 0.2957427536231884,
+     "own_malware.X_minus_C": -0.06281622502358286,
+     "own_malware.R_minus_C": 0.23292652859960555,
+     "extradition.X": 0.8717948717948718,
+     "extradition.R": 0.2711864406779661,
+     "extradition.C": 0.7039274924471299,
+     "extradition.R_minus_X": -0.6006084311169058,
+     "extradition.X_minus_C": 0.16786737934774187,
+     "extradition.R_minus_C": -0.43274105176916383,
+     "state_link.X": 0.08695652173913043,
+     "state_link.R": 0.08333333333333333,
+     "state_link.C": 0.20512820512820512,
+     "state_link.R_minus_X": -0.0036231884057971037,
+     "state_link.X_minus_C": -0.11817168338907469,
+     "state_link.R_minus_C": -0.12179487179487179
+    },
+    "ci": {
+     "age_median.X": [
+      23,
+      32
+     ],
+     "age_median.R": [
+      33.0,
+      37.0
+     ],
+     "age_median.C": [
+      31.0,
+      34
+     ],
+     "age_median.R_minus_X": [
+      2.5,
+      12.0
+     ],
+     "age_median.X_minus_C": [
+      -9.0,
+      -0.5
+     ],
+     "age_median.R_minus_C": [
+      0.0,
+      4.0
+     ],
+     "fsu.X": [
+      0.0,
+      0.15384615384615385
+     ],
+     "fsu.R": [
+      0.41509433962264153,
+      0.8532110091743119
+     ],
+     "fsu.C": [
+      0.1895551257253385,
+      0.38372093023255816
+     ],
+     "fsu.R_minus_X": [
+      0.3324230387288977,
+      0.7995488721804511
+     ],
+     "fsu.X_minus_C": [
+      -0.33403361344537813,
+      -0.09346525540727105
+     ],
+     "fsu.R_minus_C": [
+      0.13339128754950252,
+      0.5902043692741368
+     ],
+     "at_large.X": [
+      0.025,
+      0.25806451612903225
+     ],
+     "at_large.R": [
+      0.3333333333333333,
+      0.7792207792207793
+     ],
+     "at_large.C": [
+      0.22189349112426035,
+      0.43013100436681223
+     ],
+     "at_large.R_minus_X": [
+      0.17743877960658372,
+      0.6832426832426832
+     ],
+     "at_large.X_minus_C": [
+      -0.3320847798282478,
+      -0.05284130284130284
+     ],
+     "at_large.R_minus_C": [
+      -0.01401515151515148,
+      0.46639058413251966
+     ],
+     "solo.X": [
+      0.15384615384615385,
+      0.4318181818181818
+     ],
+     "solo.R": [
+      0.0,
+      0.0
+     ],
+     "solo.C": [
+      0.09038461538461538,
+      0.1643192488262911
+     ],
+     "solo.R_minus_X": [
+      -0.4318181818181818,
+      -0.15384615384615385
+     ],
+     "solo.X_minus_C": [
+      0.024943310657596363,
+      0.3094224924012158
+     ],
+     "solo.R_minus_C": [
+      -0.16472868217054262,
+      -0.09090909090909091
+     ],
+     "invest_any.X": [
+      0.2564102564102564,
+      0.5862068965517241
+     ],
+     "invest_any.R": [
+      0.44680851063829785,
+      0.7794117647058824
+     ],
+     "invest_any.C": [
+      0.3673469387755102,
+      0.4870689655172414
+     ],
+     "invest_any.R_minus_X": [
+      -0.01776705417854796,
+      0.44333333333333336
+     ],
+     "invest_any.X_minus_C": [
+      -0.18035002845759818,
+      0.1642692750287687
+     ],
+     "invest_any.R_minus_C": [
+      0.01809280544912728,
+      0.36147838214783823
+     ],
+     "own_malware.X": [
+      0.046511627906976744,
+      0.2903225806451613
+     ],
+     "own_malware.R": [
+      0.2222222222222222,
+      0.6212121212121212
+     ],
+     "own_malware.C": [
+      0.16666666666666666,
+      0.26666666666666666
+     ],
+     "own_malware.R_minus_X": [
+      0.03152492668621702,
+      0.5038506722360006
+     ],
+     "own_malware.X_minus_C": [
+      -0.1781874039938556,
+      0.07765151515151514
+     ],
+     "own_malware.R_minus_C": [
+      0.0013066202090592227,
+      0.4018008834522596
+     ],
+     "extradition.X": [
+      0.7272727272727273,
+      0.9767441860465116
+     ],
+     "extradition.R": [
+      0.10989010989010989,
+      0.5833333333333334
+     ],
+     "extradition.C": [
+      0.6149584487534626,
+      0.7876923076923077
+     ],
+     "extradition.R_minus_X": [
+      -0.8069091741020362,
+      -0.2519893899204244
+     ],
+     "extradition.X_minus_C": [
+      0.025925381903642797,
+      0.29313342025206435
+     ],
+     "extradition.R_minus_C": [
+      -0.6077705226910958,
+      -0.11347248576850089
+     ],
+     "state_link.X": [
+      0.0,
+      0.2037037037037037
+     ],
+     "state_link.R": [
+      0.015625,
+      0.2
+     ],
+     "state_link.C": [
+      0.10557768924302789,
+      0.30386740331491713
+     ],
+     "state_link.R_minus_X": [
+      -0.1460144927536232,
+      0.14084507042253522
+     ],
+     "state_link.X_minus_C": [
+      -0.22784248474764285,
+      0.014963078118927303
+     ],
+     "state_link.R_minus_C": [
+      -0.25001991714467814,
+      0.02971118101229628
+     ]
+    }
+   }
+  }
+ },
+ "flips": [
+  {
+   "table": "ii",
+   "metric": "at_large",
+   "cell": "X_minus_C",
+   "first_excludes_zero": false,
+   "second_excludes_zero": true
+  },
+  {
+   "table": "ii",
+   "metric": "invest_any",
+   "cell": "R_minus_X",
+   "first_excludes_zero": true,
+   "second_excludes_zero": false
+  },
+  {
+   "table": "ii",
+   "metric": "own_malware",
+   "cell": "X_minus_C",
+   "first_excludes_zero": true,
+   "second_excludes_zero": false
+  }
+ ],
+ "five_groups": {
+  "groups_total": {
+   "X": 46,
+   "R": 96,
+   "E": 120,
+   "M": 74,
+   "O": 313
+  },
+  "persons_covered_by_group": {
+   "X": 46,
+   "R": 96,
+   "E": 120,
+   "M": 74,
+   "O": 313
+  },
+  "is_full": true,
+  "assert_p6_S2_main": {
+   "checked": true,
+   "ok": true,
+   "cells": 104,
+   "sizes": {
+    "X": 46,
+    "R": 96,
+    "E": 120,
+    "M": 74,
+    "O": 313
+   }
+  },
+  "first_same_people": {
+   "n_units": 312,
+   "groups": {
+    "X": {
+     "n_people": 46,
+     "n_events": 36,
+     "point": {
+      "age_median": 26.5,
+      "fsu": 0.06521739130434782,
+      "at_large": 0.125,
+      "solo": 0.2608695652173913,
+      "invest_any": 0.2391304347826087,
+      "own_malware": 0.021739130434782608,
+      "extradition": 0.875,
+      "state_link": 0.10869565217391304
+     },
+     "ci": {
+      "age_median": [
+       23,
+       32
+      ],
+      "fsu": [
+       0.0,
+       0.15384615384615385
+      ],
+      "at_large": [
+       0.025,
+       0.25806451612903225
+      ],
+      "solo": [
+       0.1320754716981132,
+       0.40540540540540543
+      ],
+      "invest_any": [
+       0.10638297872340426,
+       0.4
+      ],
+      "own_malware": [
+       0.0,
+       0.07317073170731707
+      ],
+      "extradition": [
+       0.7333333333333333,
+       0.9777777777777777
+      ],
+      "state_link": [
+       0.018867924528301886,
+       0.23076923076923078
+      ]
+     },
+     "den": {
+      "age_median": 44,
+      "fsu": 46,
+      "at_large": 40,
+      "solo": 46,
+      "invest_any": 46,
+      "own_malware": 46,
+      "extradition": 40,
+      "state_link": 46
+     }
+    },
+    "R": {
+     "n_people": 96,
+     "n_events": 39,
+     "point": {
+      "age_median": 35,
+      "fsu": 0.6914893617021277,
+      "at_large": 0.5454545454545454,
+      "solo": 0.0,
+      "invest_any": 0.5729166666666666,
+      "own_malware": 0.40625,
+      "extradition": 0.20512820512820512,
+      "state_link": 0.28125
+     },
+     "ci": {
+      "age_median": [
+       33.0,
+       37.0
+      ],
+      "fsu": [
+       0.41509433962264153,
+       0.8532110091743119
+      ],
+      "at_large": [
+       0.1935483870967742,
+       0.7373737373737373
+      ],
+      "solo": [
+       0.0,
+       0.0
+      ],
+      "invest_any": [
+       0.4153846153846154,
+       0.6690140845070423
+      ],
+      "own_malware": [
+       0.20967741935483872,
+       0.54421768707483
+      ],
+      "extradition": [
+       0.09655172413793103,
+       0.4375
+      ],
+      "state_link": [
+       0.07142857142857142,
+       0.4375
+      ]
+     },
+     "den": {
+      "age_median": 93,
+      "fsu": 94,
+      "at_large": 66,
+      "solo": 96,
+      "invest_any": 96,
+      "own_malware": 96,
+      "extradition": 78,
+      "state_link": 96
+     }
+    },
+    "E": {
+     "n_people": 120,
+     "n_events": 26,
+     "point": {
+      "age_median": 37.0,
+      "fsu": 0.29310344827586204,
+      "at_large": 0.8163265306122449,
+      "solo": 0.016666666666666666,
+      "invest_any": 0.36666666666666664,
+      "own_malware": 0.1,
+      "extradition": 0.14705882352941177,
+      "state_link": 0.925
+     },
+     "ci": {
+      "age_median": [
+       34.5,
+       38
+      ],
+      "fsu": [
+       0.05063291139240506,
+       0.5764705882352941
+      ],
+      "at_large": [
+       0.45454545454545453,
+       0.935064935064935
+      ],
+      "solo": [
+       0.0,
+       0.05343511450381679
+      ],
+      "invest_any": [
+       0.1901840490797546,
+       0.5887850467289719
+      ],
+      "own_malware": [
+       0.030303030303030304,
+       0.19736842105263158
+      ],
+      "extradition": [
+       0.029411764705882353,
+       0.34782608695652173
+      ],
+      "state_link": [
+       0.7857142857142857,
+       0.990909090909091
+      ]
+     },
+     "den": {
+      "age_median": 74,
+      "fsu": 116,
+      "at_large": 49,
+      "solo": 120,
+      "invest_any": 120,
+      "own_malware": 120,
+      "extradition": 68,
+      "state_link": 120
+     }
+    },
+    "M": {
+     "n_people": 74,
+     "n_events": 37,
+     "point": {
+      "age_median": 31,
+      "fsu": 0.547945205479452,
+      "at_large": 0.16666666666666666,
+      "solo": 0.04054054054054054,
+      "invest_any": 0.47297297297297297,
+      "own_malware": 0.3918918918918919,
+      "extradition": 0.5333333333333333,
+      "state_link": 0.06756756756756757
+     },
+     "ci": {
+      "age_median": [
+       28,
+       33.5
+      ],
+      "fsu": [
+       0.3333333333333333,
+       0.7346938775510204
+      ],
+      "at_large": [
+       0.020833333333333332,
+       0.2978723404255319
+      ],
+      "solo": [
+       0.0,
+       0.10344827586206896
+      ],
+      "invest_any": [
+       0.32941176470588235,
+       0.6351351351351351
+      ],
+      "own_malware": [
+       0.26229508196721313,
+       0.5483870967741935
+      ],
+      "extradition": [
+       0.3157894736842105,
+       0.782608695652174
+      ],
+      "state_link": [
+       0.0,
+       0.16363636363636364
+      ]
+     },
+     "den": {
+      "age_median": 67,
+      "fsu": 73,
+      "at_large": 60,
+      "solo": 74,
+      "invest_any": 74,
+      "own_malware": 74,
+      "extradition": 60,
+      "state_link": 74
+     }
+    },
+    "O": {
+     "n_people": 313,
+     "n_events": 194,
+     "point": {
+      "age_median": 32,
+      "fsu": 0.19934640522875818,
+      "at_large": 0.10683760683760683,
+      "solo": 0.17891373801916932,
+      "invest_any": 0.16293929712460065,
+      "own_malware": 0.03194888178913738,
+      "extradition": 0.7669172932330827,
+      "state_link": 0.01597444089456869
+     },
+     "ci": {
+      "age_median": [
+       31,
+       33.0
+      ],
+      "fsu": [
+       0.1365079365079365,
+       0.2702702702702703
+      ],
+      "at_large": [
+       0.05405405405405406,
+       0.16517857142857142
+      ],
+      "solo": [
+       0.1318051575931232,
+       0.23049645390070922
+      ],
+      "invest_any": [
+       0.10211267605633803,
+       0.2276657060518732
+      ],
+      "own_malware": [
+       0.012861736334405145,
+       0.054313099041533544
+      ],
+      "extradition": [
+       0.6882591093117408,
+       0.8404255319148937
+      ],
+      "state_link": [
+       0.0,
+       0.038011695906432746
+      ]
+     },
+     "den": {
+      "age_median": 291,
+      "fsu": 306,
+      "at_large": 234,
+      "solo": 313,
+      "invest_any": 313,
+      "own_malware": 313,
+      "extradition": 266,
+      "state_link": 313
+     }
+    },
+    "MO": {
+     "n_people": 387,
+     "n_events": 225,
+     "point": {
+      "age_median": 32.0,
+      "fsu": 0.26649076517150394,
+      "at_large": 0.11904761904761904,
+      "solo": 0.1524547803617571,
+      "invest_any": 0.2222222222222222,
+      "own_malware": 0.10077519379844961,
+      "extradition": 0.7239263803680982,
+      "state_link": 0.025839793281653745
+     },
+     "ci": {
+      "age_median": [
+       31,
+       33.0
+      ],
+      "fsu": [
+       0.18911174785100288,
+       0.35523114355231145
+      ],
+      "at_large": [
+       0.06529209621993128,
+       0.178125
+      ],
+      "solo": [
+       0.11197916666666667,
+       0.19710144927536233
+      ],
+      "invest_any": [
+       0.16169154228855723,
+       0.28421052631578947
+      ],
+      "own_malware": [
+       0.06582278481012659,
+       0.1371571072319202
+      ],
+      "extradition": [
+       0.6284916201117319,
+       0.8085808580858086
+      ],
+      "state_link": [
+       0.005305039787798408,
+       0.05115089514066496
+      ]
+     },
+     "den": {
+      "age_median": 358,
+      "fsu": 379,
+      "at_large": 294,
+      "solo": 387,
+      "invest_any": 387,
+      "own_malware": 387,
+      "extradition": 326,
+      "state_link": 387
+     }
+    }
+   },
+   "diffs": {
+    "R_minus_X": {
+     "age_median": {
+      "point": 8.5,
+      "ci": [
+       2.5,
+       12.0
+      ]
+     },
+     "fsu": {
+      "point": 0.6262719703977799,
+      "ci": [
+       0.3324230387288977,
+       0.7995488721804511
+      ]
+     },
+     "at_large": {
+      "point": 0.4204545454545454,
+      "ci": [
+       0.04571428571428571,
+       0.6387795275590551
+      ]
+     },
+     "solo": {
+      "point": -0.2608695652173913,
+      "ci": [
+       -0.40540540540540543,
+       -0.13333333333333333
+      ]
+     },
+     "invest_any": {
+      "point": 0.3337862318840579,
+      "ci": [
+       0.11744022503516177,
+       0.4907859078590786
+      ]
+     },
+     "own_malware": {
+      "point": 0.3845108695652174,
+      "ci": [
+       0.1875778977980889,
+       0.5238095238095238
+      ]
+     },
+     "extradition": {
+      "point": -0.6698717948717949,
+      "ci": [
+       -0.8301886792452831,
+       -0.40031397174254324
+      ]
+     },
+     "state_link": {
+      "point": 0.17255434782608697,
+      "ci": [
+       -0.06679174484052533,
+       0.3525252525252525
+      ]
+     }
+    },
+    "E_minus_O": {
+     "age_median": {
+      "point": 5.0,
+      "ci": [
+       2,
+       7.0
+      ]
+     },
+     "fsu": {
+      "point": 0.09375704304710386,
+      "ci": [
+       -0.14566801619433198,
+       0.36871779060036125
+      ]
+     },
+     "at_large": {
+      "point": 0.7094889237746381,
+      "ci": [
+       0.33990825688073395,
+       0.8412698412698413
+      ]
+     },
+     "solo": {
+      "point": -0.16224707135250266,
+      "ci": [
+       -0.21794871794871795,
+       -0.10575518550978674
+      ]
+     },
+     "invest_any": {
+      "point": 0.203727369542066,
+      "ci": [
+       0.016834256016269367,
+       0.43573907229951286
+      ]
+     },
+     "own_malware": {
+      "point": 0.06805111821086263,
+      "ci": [
+       -0.005517351671197823,
+       0.16796008869179602
+      ]
+     },
+     "extradition": {
+      "point": -0.6198584697036709,
+      "ci": [
+       -0.7541666666666667,
+       -0.4165071770334928
+      ]
+     },
+     "state_link": {
+      "point": 0.9090255591054314,
+      "ci": [
+       0.7659046606415028,
+       0.9781798202582316
+      ]
+     }
+    },
+    "M_minus_O": {
+     "age_median": {
+      "point": -1,
+      "ci": [
+       -3,
+       2.0
+      ]
+     },
+     "fsu": {
+      "point": 0.34859880025069384,
+      "ci": [
+       0.13470319634703196,
+       0.5346590909090909
+      ]
+     },
+     "at_large": {
+      "point": 0.059829059829059825,
+      "ci": [
+       -0.09225941422594143,
+       0.19837137898811907
+      ]
+     },
+     "solo": {
+      "point": -0.13837319747862878,
+      "ci": [
+       -0.20123839009287925,
+       -0.0619955609362389
+      ]
+     },
+     "invest_any": {
+      "point": 0.3100336758483723,
+      "ci": [
+       0.15935582822085892,
+       0.4874932759548144
+      ]
+     },
+     "own_malware": {
+      "point": 0.35994301010275453,
+      "ci": [
+       0.23229813664596272,
+       0.5154447702834799
+      ]
+     },
+     "extradition": {
+      "point": -0.23358395989974934,
+      "ci": [
+       -0.44193097014925375,
+       -0.0015948963317384823
+      ]
+     },
+     "state_link": {
+      "point": 0.05159312667299888,
+      "ci": [
+       -0.02364864864864865,
+       0.1441153697251258
+      ]
+     }
+    },
+    "R_minus_M": {
+     "age_median": {
+      "point": 4,
+      "ci": [
+       0.0,
+       6.5
+      ]
+     },
+     "fsu": {
+      "point": 0.1435441562226757,
+      "ci": [
+       -0.14551495016611293,
+       0.3759689922480621
+      ]
+     },
+     "at_large": {
+      "point": 0.3787878787878788,
+      "ci": [
+       0.022569444444444448,
+       0.6083231334149326
+      ]
+     },
+     "solo": {
+      "point": -0.04054054054054054,
+      "ci": [
+       -0.10344827586206896,
+       0.0
+      ]
+     },
+     "invest_any": {
+      "point": 0.09994369369369366,
+      "ci": [
+       -0.13664596273291924,
+       0.27777777777777785
+      ]
+     },
+     "own_malware": {
+      "point": 0.014358108108108114,
+      "ci": [
+       -0.25806451612903225,
+       0.21825396825396826
+      ]
+     },
+     "extradition": {
+      "point": -0.3282051282051282,
+      "ci": [
+       -0.5515151515151515,
+       -0.06627680311890838
+      ]
+     },
+     "state_link": {
+      "point": 0.21368243243243243,
+      "ci": [
+       0.0641025641025641,
+       0.3318903318903319
+      ]
+     }
+    },
+    "X_minus_O": {
+     "age_median": {
+      "point": -5.5,
+      "ci": [
+       -9.0,
+       0.0
+      ]
+     },
+     "fsu": {
+      "point": -0.13412901392441035,
+      "ci": [
+       -0.22894698829987,
+       -0.029892473118279583
+      ]
+     },
+     "at_large": {
+      "point": 0.018162393162393167,
+      "ci": [
+       -0.10599078341013825,
+       0.16078780460665404
+      ]
+     },
+     "solo": {
+      "point": 0.08195582719822198,
+      "ci": [
+       -0.054096857547720256,
+       0.23189161021365293
+      ]
+     },
+     "invest_any": {
+      "point": 0.07619113765800806,
+      "ci": [
+       -0.06989779096604024,
+       0.24537037037037038
+      ]
+     },
+     "own_malware": {
+      "point": -0.01020975135435477,
+      "ci": [
+       -0.049019607843137254,
+       0.0473202614379085
+      ]
+     },
+     "extradition": {
+      "point": 0.10808270676691734,
+      "ci": [
+       -0.04410968789464187,
+       0.23739130434782618
+      ]
+     },
+     "state_link": {
+      "point": 0.09272121127934435,
+      "ci": [
+       -0.000768210070535652,
+       0.21719348659003831
+      ]
+     }
+    },
+    "R_minus_E": {
+     "age_median": {
+      "point": -2.0,
+      "ci": [
+       -4,
+       1
+      ]
+     },
+     "fsu": {
+      "point": 0.39838591342626567,
+      "ci": [
+       -0.004928315412186357,
+       0.6993228946254761
+      ]
+     },
+     "at_large": {
+      "point": -0.2708719851576995,
+      "ci": [
+       -0.6499999999999999,
+       0.12835164835164836
+      ]
+     },
+     "solo": {
+      "point": -0.016666666666666666,
+      "ci": [
+       -0.05357142857142857,
+       0.0
+      ]
+     },
+     "invest_any": {
+      "point": 0.20625,
+      "ci": [
+       -0.0625,
+       0.4061635220125786
+      ]
+     },
+     "own_malware": {
+      "point": 0.30625,
+      "ci": [
+       0.08758911683398807,
+       0.45588235294117646
+      ]
+     },
+     "extradition": {
+      "point": 0.05806938159879335,
+      "ci": [
+       -0.15838077166350412,
+       0.31515637530072177
+      ]
+     },
+     "state_link": {
+      "point": -0.64375,
+      "ci": [
+       -0.8674074074074074,
+       -0.45486782720825275
+      ]
+     }
+    },
+    "E_minus_MO": {
+     "age_median": {
+      "point": 5.0,
+      "ci": [
+       2.5,
+       7
+      ]
+     },
+     "fsu": {
+      "point": 0.026612683104358104,
+      "ci": [
+       -0.2247567294325793,
+       0.30293736795474685
+      ]
+     },
+     "at_large": {
+      "point": 0.6972789115646258,
+      "ci": [
+       0.33079641206849686,
+       0.830928330928331
+      ]
+     },
+     "solo": {
+      "point": -0.13578811369509045,
+      "ci": [
+       -0.18518237082066868,
+       -0.08196919359710057
+      ]
+     },
+     "invest_any": {
+      "point": 0.14444444444444443,
+      "ci": [
+       -0.03872679045092839,
+       0.37521733489035947
+      ]
+     },
+     "own_malware": {
+      "point": -0.0007751937984496055,
+      "ci": [
+       -0.07839881393624906,
+       0.10146693061265924
+      ]
+     },
+     "extradition": {
+      "point": -0.5768675568386864,
+      "ci": [
+       -0.7175076995972518,
+       -0.369002553041641
+      ]
+     },
+     "state_link": {
+      "point": 0.8991602067183463,
+      "ci": [
+       0.7557584561112264,
+       0.9705093833780161
+      ]
+     }
+    }
+   },
+   "within_C": {
+    "n_units": 249,
+    "groups": {
+     "E": {
+      "n_people": 120,
+      "n_events": 26,
+      "point": {
+       "age_median": 37.0,
+       "fsu": 0.29310344827586204,
+       "at_large": 0.8163265306122449,
+       "solo": 0.016666666666666666,
+       "invest_any": 0.36666666666666664,
+       "own_malware": 0.1,
+       "extradition": 0.14705882352941177,
+       "state_link": 0.925
+      },
+      "ci": {
+       "age_median": [
+        34.0,
+        38
+       ],
+       "fsu": [
+        0.05660377358490566,
+        0.5842696629213483
+       ],
+       "at_large": [
+        0.4583333333333333,
+        0.9324324324324325
+       ],
+       "solo": [
+        0.0,
+        0.05263157894736842
+       ],
+       "invest_any": [
+        0.19101123595505617,
+        0.6081081081081081
+       ],
+       "own_malware": [
+        0.03,
+        0.1968503937007874
+       ],
+       "extradition": [
+        0.03,
+        0.3333333333333333
+       ],
+       "state_link": [
+        0.8,
+        0.9880952380952381
+       ]
+      },
+      "den": {
+       "age_median": 74,
+       "fsu": 116,
+       "at_large": 49,
+       "solo": 120,
+       "invest_any": 120,
+       "own_malware": 120,
+       "extradition": 68,
+       "state_link": 120
+      }
+     },
+     "M": {
+      "n_people": 74,
+      "n_events": 37,
+      "point": {
+       "age_median": 31,
+       "fsu": 0.547945205479452,
+       "at_large": 0.16666666666666666,
+       "solo": 0.04054054054054054,
+       "invest_any": 0.47297297297297297,
+       "own_malware": 0.3918918918918919,
+       "extradition": 0.5333333333333333,
+       "state_link": 0.06756756756756757
+      },
+      "ci": {
+       "age_median": [
+        28,
+        34.0
+       ],
+       "fsu": [
+        0.3269230769230769,
+        0.7313432835820896
+       ],
+       "at_large": [
+        0.018867924528301886,
+        0.2982456140350877
+       ],
+       "solo": [
+        0.0,
+        0.1016949152542373
+       ],
+       "invest_any": [
+        0.323943661971831,
+        0.65
+       ],
+       "own_malware": [
+        0.2537313432835821,
+        0.56
+       ],
+       "extradition": [
+        0.31666666666666665,
+        0.78
+       ],
+       "state_link": [
+        0.0,
+        0.16279069767441862
+       ]
+      },
+      "den": {
+       "age_median": 67,
+       "fsu": 73,
+       "at_large": 60,
+       "solo": 74,
+       "invest_any": 74,
+       "own_malware": 74,
+       "extradition": 60,
+       "state_link": 74
+      }
+     },
+     "O": {
+      "n_people": 313,
+      "n_events": 194,
+      "point": {
+       "age_median": 32,
+       "fsu": 0.19934640522875818,
+       "at_large": 0.10683760683760683,
+       "solo": 0.17891373801916932,
+       "invest_any": 0.16293929712460065,
+       "own_malware": 0.03194888178913738,
+       "extradition": 0.7669172932330827,
+       "state_link": 0.01597444089456869
+      },
+      "ci": {
+       "age_median": [
+        31,
+        33
+       ],
+       "fsu": [
+        0.1326530612244898,
+        0.2668918918918919
+       ],
+       "at_large": [
+        0.056,
+        0.16326530612244897
+       ],
+       "solo": [
+        0.13623188405797101,
+        0.23049645390070922
+       ],
+       "invest_any": [
+        0.10289389067524116,
+        0.2264808362369338
+       ],
+       "own_malware": [
+        0.013422818791946308,
+        0.054313099041533544
+       ],
+       "extradition": [
+        0.6877323420074349,
+        0.84251968503937
+       ],
+       "state_link": [
+        0.0,
+        0.0379746835443038
+       ]
+      },
+      "den": {
+       "age_median": 291,
+       "fsu": 306,
+       "at_large": 234,
+       "solo": 313,
+       "invest_any": 313,
+       "own_malware": 313,
+       "extradition": 266,
+       "state_link": 313
+      }
+     },
+     "MO": {
+      "n_people": 387,
+      "n_events": 225,
+      "point": {
+       "age_median": 32.0,
+       "fsu": 0.26649076517150394,
+       "at_large": 0.11904761904761904,
+       "solo": 0.1524547803617571,
+       "invest_any": 0.2222222222222222,
+       "own_malware": 0.10077519379844961,
+       "extradition": 0.7239263803680982,
+       "state_link": 0.025839793281653745
+      },
+      "ci": {
+       "age_median": [
+        31.0,
+        33.0
+       ],
+       "fsu": [
+        0.18276762402088773,
+        0.35224586288416077
+       ],
+       "at_large": [
+        0.06597222222222222,
+        0.17770034843205576
+       ],
+       "solo": [
+        0.11548556430446194,
+        0.19794344473007713
+       ],
+       "invest_any": [
+        0.16326530612244897,
+        0.2851063829787234
+       ],
+       "own_malware": [
+        0.06506024096385542,
+        0.13783783783783785
+       ],
+       "extradition": [
+        0.6296296296296297,
+        0.8153310104529616
+       ],
+       "state_link": [
+        0.005263157894736842,
+        0.050666666666666665
+       ]
+      },
+      "den": {
+       "age_median": 358,
+       "fsu": 379,
+       "at_large": 294,
+       "solo": 387,
+       "invest_any": 387,
+       "own_malware": 387,
+       "extradition": 326,
+       "state_link": 387
+      }
+     }
+    },
+    "diffs": {
+     "E_minus_O": {
+      "age_median": {
+       "point": 5.0,
+       "ci": [
+        2.5,
+        7.0
+       ]
+      },
+      "fsu": {
+       "point": 0.09375704304710386,
+       "ci": [
+        -0.14542483660130717,
+        0.3904089438070021
+       ]
+      },
+      "at_large": {
+       "point": 0.7094889237746381,
+       "ci": [
+        0.3463203463203463,
+        0.8374311926605504
+       ]
+      },
+      "solo": {
+       "point": -0.16224707135250266,
+       "ci": [
+        -0.21764237355635205,
+        -0.10850155279503104
+       ]
+      },
+      "invest_any": {
+       "point": 0.203727369542066,
+       "ci": [
+        0.018622722400857467,
+        0.4592696629213483
+       ]
+      },
+      "own_malware": {
+       "point": 0.06805111821086263,
+       "ci": [
+        -0.005295178008111766,
+        0.16424418604651164
+       ]
+      },
+      "extradition": {
+       "point": -0.6198584697036709,
+       "ci": [
+        -0.7627603103307473,
+        -0.42629032258064514
+       ]
+      },
+      "state_link": {
+       "point": 0.9090255591054314,
+       "ci": [
+        0.780525206057121,
+        0.9757540134455016
+       ]
+      }
+     },
+     "M_minus_O": {
+      "age_median": {
+       "point": -1,
+       "ci": [
+        -3.5,
+        2.0
+       ]
+      },
+      "fsu": {
+       "point": 0.34859880025069384,
+       "ci": [
+        0.1421147018994986,
+        0.5298611111111111
+       ]
+      },
+      "at_large": {
+       "point": 0.059829059829059825,
+       "ci": [
+        -0.0881057268722467,
+        0.19271734788976166
+       ]
+      },
+      "solo": {
+       "point": -0.13837319747862878,
+       "ci": [
+        -0.2014656176328571,
+        -0.06454248366013071
+       ]
+      },
+      "invest_any": {
+       "point": 0.3100336758483723,
+       "ci": [
+        0.1546412244086663,
+        0.49985025456723575
+       ]
+      },
+      "own_malware": {
+       "point": 0.35994301010275453,
+       "ci": [
+        0.22197216464317437,
+        0.525066612010658
+       ]
+      },
+      "extradition": {
+       "point": -0.23358395989974934,
+       "ci": [
+        -0.43773720014321515,
+        -0.0031033996332345826
+       ]
+      },
+      "state_link": {
+       "point": 0.05159312667299888,
+       "ci": [
+        -0.02287581699346405,
+        0.14720163557372862
+       ]
+      }
+     },
+     "E_minus_MO": {
+      "age_median": {
+       "point": 5.0,
+       "ci": [
+        2.5,
+        7.0
+       ]
+      },
+      "fsu": {
+       "point": 0.026612683104358104,
+       "ci": [
+        -0.22222222222222224,
+        0.32854137447405324
+       ]
+      },
+      "at_large": {
+       "point": 0.6972789115646258,
+       "ci": [
+        0.3284883720930233,
+        0.8257093537598446
+       ]
+      },
+      "solo": {
+       "point": -0.13578811369509045,
+       "ci": [
+        -0.18622119815668203,
+        -0.0869090909090909
+       ]
+      },
+      "invest_any": {
+       "point": 0.14444444444444443,
+       "ci": [
+        -0.038183203199390586,
+        0.3926232457718604
+       ]
+      },
+      "own_malware": {
+       "point": -0.0007751937984496055,
+       "ci": [
+        -0.0812853543756239,
+        0.0990042129452317
+       ]
+      },
+      "extradition": {
+       "point": -0.5768675568386864,
+       "ci": [
+        -0.7323159549384334,
+        -0.38081896551724137
+       ]
+      },
+      "state_link": {
+       "point": 0.8991602067183463,
+       "ci": [
+        0.7697220977140297,
+        0.9672394947777507
+       ]
+      }
+     }
+    }
+   }
+  },
+  "second": {
+   "n_units": 312,
+   "groups": {
+    "X": {
+     "n_people": 46,
+     "n_events": 36,
+     "point": {
+      "age_median": 26.5,
+      "fsu": 0.06521739130434782,
+      "at_large": 0.125,
+      "solo": 0.2826086956521739,
+      "invest_any": 0.41304347826086957,
+      "own_malware": 0.15217391304347827,
+      "extradition": 0.8717948717948718,
+      "state_link": 0.08695652173913043
+     },
+     "ci": {
+      "age_median": [
+       23,
+       32
+      ],
+      "fsu": [
+       0.0,
+       0.15384615384615385
+      ],
+      "at_large": [
+       0.025,
+       0.25806451612903225
+      ],
+      "solo": [
+       0.15384615384615385,
+       0.4318181818181818
+      ],
+      "invest_any": [
+       0.2564102564102564,
+       0.5862068965517241
+      ],
+      "own_malware": [
+       0.046511627906976744,
+       0.2903225806451613
+      ],
+      "extradition": [
+       0.7272727272727273,
+       0.9767441860465116
+      ],
+      "state_link": [
+       0.0,
+       0.2037037037037037
+      ]
+     },
+     "den": {
+      "age_median": 44,
+      "fsu": 46,
+      "at_large": 40,
+      "solo": 46,
+      "invest_any": 46,
+      "own_malware": 46,
+      "extradition": 39,
+      "state_link": 46
+     }
+    },
+    "R": {
+     "n_people": 96,
+     "n_events": 39,
+     "point": {
+      "age_median": 35,
+      "fsu": 0.6914893617021277,
+      "at_large": 0.6172839506172839,
+      "solo": 0.0,
+      "invest_any": 0.6458333333333334,
+      "own_malware": 0.4479166666666667,
+      "extradition": 0.2711864406779661,
+      "state_link": 0.08333333333333333
+     },
+     "ci": {
+      "age_median": [
+       33.0,
+       37.0
+      ],
+      "fsu": [
+       0.41509433962264153,
+       0.8532110091743119
+      ],
+      "at_large": [
+       0.3333333333333333,
+       0.7792207792207793
+      ],
+      "solo": [
+       0.0,
+       0.0
+      ],
+      "invest_any": [
+       0.44680851063829785,
+       0.7794117647058824
+      ],
+      "own_malware": [
+       0.2222222222222222,
+       0.6212121212121212
+      ],
+      "extradition": [
+       0.10989010989010989,
+       0.5833333333333334
+      ],
+      "state_link": [
+       0.015625,
+       0.2
+      ]
+     },
+     "den": {
+      "age_median": 93,
+      "fsu": 94,
+      "at_large": 81,
+      "solo": 96,
+      "invest_any": 96,
+      "own_malware": 96,
+      "extradition": 59,
+      "state_link": 96
+     }
+    },
+    "E": {
+     "n_people": 120,
+     "n_events": 26,
+     "point": {
+      "age_median": 37.0,
+      "fsu": 0.3333333333333333,
+      "at_large": 0.8484848484848485,
+      "solo": 0.016666666666666666,
+      "invest_any": 0.475,
+      "own_malware": 0.08333333333333333,
+      "extradition": 0.1956521739130435,
+      "state_link": 0.8416666666666667
+     },
+     "ci": {
+      "age_median": [
+       34.5,
+       38
+      ],
+      "fsu": [
+       0.061224489795918366,
+       0.6262626262626263
+      ],
+      "at_large": [
+       0.6666666666666666,
+       0.9456521739130435
+      ],
+      "solo": [
+       0.0,
+       0.05343511450381679
+      ],
+      "invest_any": [
+       0.2891566265060241,
+       0.6282051282051282
+      ],
+      "own_malware": [
+       0.02531645569620253,
+       0.15454545454545454
+      ],
+      "extradition": [
+       0.029850746268656716,
+       0.44
+      ],
+      "state_link": [
+       0.6865671641791045,
+       0.9387755102040817
+      ]
+     },
+     "den": {
+      "age_median": 74,
+      "fsu": 102,
+      "at_large": 99,
+      "solo": 120,
+      "invest_any": 120,
+      "own_malware": 120,
+      "extradition": 46,
+      "state_link": 120
+     }
+    },
+    "M": {
+     "n_people": 74,
+     "n_events": 37,
+     "point": {
+      "age_median": 31,
+      "fsu": 0.547945205479452,
+      "at_large": 0.24242424242424243,
+      "solo": 0.06756756756756757,
+      "invest_any": 0.7027027027027027,
+      "own_malware": 0.6621621621621622,
+      "extradition": 0.6458333333333334,
+      "state_link": 0.0
+     },
+     "ci": {
+      "age_median": [
+       28,
+       33.5
+      ],
+      "fsu": [
+       0.3333333333333333,
+       0.7346938775510204
+      ],
+      "at_large": [
+       0.07272727272727272,
+       0.3953488372093023
+      ],
+      "solo": [
+       0.014925373134328358,
+       0.15151515151515152
+      ],
+      "invest_any": [
+       0.5777777777777777,
+       0.8387096774193549
+      ],
+      "own_malware": [
+       0.5272727272727272,
+       0.82
+      ],
+      "extradition": [
+       0.4166666666666667,
+       0.84375
+      ],
+      "state_link": [
+       0.0,
+       0.0
+      ]
+     },
+     "den": {
+      "age_median": 67,
+      "fsu": 73,
+      "at_large": 66,
+      "solo": 74,
+      "invest_any": 74,
+      "own_malware": 74,
+      "extradition": 48,
+      "state_link": 74
+     }
+    },
+    "O": {
+     "n_people": 313,
+     "n_events": 194,
+     "point": {
+      "age_median": 32,
+      "fsu": 0.19727891156462585,
+      "at_large": 0.14901960784313725,
+      "solo": 0.18210862619808307,
+      "invest_any": 0.3450479233226837,
+      "own_malware": 0.1597444089456869,
+      "extradition": 0.8143459915611815,
+      "state_link": 0.009584664536741214
+     },
+     "ci": {
+      "age_median": [
+       31,
+       33.0
+      ],
+      "fsu": [
+       0.1371841155234657,
+       0.26557377049180325
+      ],
+      "at_large": [
+       0.0871559633027523,
+       0.21660649819494585
+      ],
+      "solo": [
+       0.134375,
+       0.23344947735191637
+      ],
+      "invest_any": [
+       0.2785714285714286,
+       0.4122137404580153
+      ],
+      "own_malware": [
+       0.1134020618556701,
+       0.21195652173913043
+      ],
+      "extradition": [
+       0.7419354838709677,
+       0.8787878787878788
+      ],
+      "state_link": [
+       0.0,
+       0.021806853582554516
+      ]
+     },
+     "den": {
+      "age_median": 291,
+      "fsu": 294,
+      "at_large": 255,
+      "solo": 313,
+      "invest_any": 313,
+      "own_malware": 313,
+      "extradition": 237,
+      "state_link": 313
+     }
+    },
+    "MO": {
+     "n_people": 387,
+     "n_events": 225,
+     "point": {
+      "age_median": 32.0,
+      "fsu": 0.2670299727520436,
+      "at_large": 0.16822429906542055,
+      "solo": 0.16020671834625322,
+      "invest_any": 0.4134366925064599,
+      "own_malware": 0.2558139534883721,
+      "extradition": 0.7859649122807018,
+      "state_link": 0.007751937984496124
+     },
+     "ci": {
+      "age_median": [
+       31,
+       33
+      ],
+      "fsu": [
+       0.19070904645476772,
+       0.3541666666666667
+      ],
+      "at_large": [
+       0.10064935064935066,
+       0.24157303370786518
+      ],
+      "solo": [
+       0.11734693877551021,
+       0.20597014925373133
+      ],
+      "invest_any": [
+       0.3496143958868895,
+       0.4742268041237113
+      ],
+      "own_malware": [
+       0.2011173184357542,
+       0.3103448275862069
+      ],
+      "extradition": [
+       0.7046979865771812,
+       0.8560885608856088
+      ],
+      "state_link": [
+       0.0,
+       0.017948717948717947
+      ]
+     },
+     "den": {
+      "age_median": 358,
+      "fsu": 367,
+      "at_large": 321,
+      "solo": 387,
+      "invest_any": 387,
+      "own_malware": 387,
+      "extradition": 285,
+      "state_link": 387
+     }
+    }
+   },
+   "diffs": {
+    "R_minus_X": {
+     "age_median": {
+      "point": 8.5,
+      "ci": [
+       2.5,
+       12.0
+      ]
+     },
+     "fsu": {
+      "point": 0.6262719703977799,
+      "ci": [
+       0.3324230387288977,
+       0.7995488721804511
+      ]
+     },
+     "at_large": {
+      "point": 0.4922839506172839,
+      "ci": [
+       0.17743877960658372,
+       0.6832426832426832
+      ]
+     },
+     "solo": {
+      "point": -0.2826086956521739,
+      "ci": [
+       -0.4318181818181818,
+       -0.15384615384615385
+      ]
+     },
+     "invest_any": {
+      "point": 0.2327898550724638,
+      "ci": [
+       -0.01776705417854796,
+       0.44333333333333336
+      ]
+     },
+     "own_malware": {
+      "point": 0.2957427536231884,
+      "ci": [
+       0.03152492668621702,
+       0.5038506722360006
+      ]
+     },
+     "extradition": {
+      "point": -0.6006084311169058,
+      "ci": [
+       -0.8069091741020362,
+       -0.2519893899204244
+      ]
+     },
+     "state_link": {
+      "point": -0.0036231884057971037,
+      "ci": [
+       -0.1460144927536232,
+       0.14084507042253522
+      ]
+     }
+    },
+    "E_minus_O": {
+     "age_median": {
+      "point": 5.0,
+      "ci": [
+       2.0,
+       7.0
+      ]
+     },
+     "fsu": {
+      "point": 0.13605442176870747,
+      "ci": [
+       -0.1329534662867996,
+       0.41502031276086593
+      ]
+     },
+     "at_large": {
+      "point": 0.6994652406417112,
+      "ci": [
+       0.5169904183465103,
+       0.8110901449523973
+      ]
+     },
+     "solo": {
+      "point": -0.1654419595314164,
+      "ci": [
+       -0.2205337690631808,
+       -0.10928001686636916
+      ]
+     },
+     "invest_any": {
+      "point": 0.12995207667731629,
+      "ci": [
+       -0.05713577492718597,
+       0.29534050179211474
+      ]
+     },
+     "own_malware": {
+      "point": -0.07641107561235357,
+      "ci": [
+       -0.1552443641369816,
+       0.010892333472978633
+      ]
+     },
+     "extradition": {
+      "point": -0.618693817648138,
+      "ci": [
+       -0.7936562860438293,
+       -0.36466165413533835
+      ]
+     },
+     "state_link": {
+      "point": 0.8320820021299254,
+      "ci": [
+       0.677497117702547,
+       0.9290317939864767
+      ]
+     }
+    },
+    "M_minus_O": {
+     "age_median": {
+      "point": -1,
+      "ci": [
+       -3.0,
+       2.0
+      ]
+     },
+     "fsu": {
+      "point": 0.3506662939148262,
+      "ci": [
+       0.1296234216113532,
+       0.5407055630936228
+      ]
+     },
+     "at_large": {
+      "point": 0.09340463458110518,
+      "ci": [
+       -0.08065325232707207,
+       0.239555790586991
+      ]
+     },
+     "solo": {
+      "point": -0.1145410586305155,
+      "ci": [
+       -0.18566748897965785,
+       -0.023543174672808365
+      ]
+     },
+     "invest_any": {
+      "point": 0.35765477938001905,
+      "ci": [
+       0.22465413999587036,
+       0.5109006734006734
+      ]
+     },
+     "own_malware": {
+      "point": 0.5024177532164753,
+      "ci": [
+       0.3685714285714286,
+       0.6678443420378903
+      ]
+     },
+     "extradition": {
+      "point": -0.1685126582278481,
+      "ci": [
+       -0.3940380580276391,
+       0.03282674772036476
+      ]
+     },
+     "state_link": {
+      "point": -0.009584664536741214,
+      "ci": [
+       -0.0220125786163522,
+       0.0
+      ]
+     }
+    },
+    "R_minus_M": {
+     "age_median": {
+      "point": 4,
+      "ci": [
+       0.0,
+       6.5
+      ]
+     },
+     "fsu": {
+      "point": 0.1435441562226757,
+      "ci": [
+       -0.14551495016611293,
+       0.3759689922480621
+      ]
+     },
+     "at_large": {
+      "point": 0.3748597081930415,
+      "ci": [
+       0.10858585858585856,
+       0.5558146313028272
+      ]
+     },
+     "solo": {
+      "point": -0.06756756756756757,
+      "ci": [
+       -0.1518987341772152,
+       -0.014925373134328358
+      ]
+     },
+     "invest_any": {
+      "point": -0.05686936936936937,
+      "ci": [
+       -0.28380952380952384,
+       0.11043566362715307
+      ]
+     },
+     "own_malware": {
+      "point": -0.21424549549549549,
+      "ci": [
+       -0.4826839826839827,
+       -0.0071008318117264935
+      ]
+     },
+     "extradition": {
+      "point": -0.37464689265536727,
+      "ci": [
+       -0.6295938104448743,
+       -0.006249999999999978
+      ]
+     },
+     "state_link": {
+      "point": 0.08333333333333333,
+      "ci": [
+       0.015625,
+       0.2
+      ]
+     }
+    },
+    "X_minus_O": {
+     "age_median": {
+      "point": -5.5,
+      "ci": [
+       -9.0,
+       0.0
+      ]
+     },
+     "fsu": {
+      "point": -0.132061520260278,
+      "ci": [
+       -0.22628040751264814,
+       -0.02941176470588236
+      ]
+     },
+     "at_large": {
+      "point": -0.024019607843137253,
+      "ci": [
+       -0.15577290076335878,
+       0.12066365007541477
+      ]
+     },
+     "solo": {
+      "point": 0.10050006945409082,
+      "ci": [
+       -0.03777777777777777,
+       0.2531318082788671
+      ]
+     },
+     "invest_any": {
+      "point": 0.06799555493818588,
+      "ci": [
+       -0.09929328621908129,
+       0.2563352826510722
+      ]
+     },
+     "own_malware": {
+      "point": -0.007570495902208624,
+      "ci": [
+       -0.12455284552845529,
+       0.139610948528146
+      ]
+     },
+     "extradition": {
+      "point": 0.057448880233690325,
+      "ci": [
+       -0.09411764705882353,
+       0.18595041322314054
+      ]
+     },
+     "state_link": {
+      "point": 0.07737185720238922,
+      "ci": [
+       -0.009404388714733543,
+       0.1935275080906149
+      ]
+     }
+    },
+    "R_minus_E": {
+     "age_median": {
+      "point": -2.0,
+      "ci": [
+       -4,
+       1
+      ]
+     },
+     "fsu": {
+      "point": 0.3581560283687944,
+      "ci": [
+       -0.055386649041639036,
+       0.6885576148267526
+      ]
+     },
+     "at_large": {
+      "point": -0.2312008978675646,
+      "ci": [
+       -0.5406504065040652,
+       0.0022675736961451642
+      ]
+     },
+     "solo": {
+      "point": -0.016666666666666666,
+      "ci": [
+       -0.05357142857142857,
+       0.0
+      ]
+     },
+     "invest_any": {
+      "point": 0.1708333333333334,
+      "ci": [
+       -0.08104395604395603,
+       0.39670950155763246
+      ]
+     },
+     "own_malware": {
+      "point": 0.36458333333333337,
+      "ci": [
+       0.13351335133513353,
+       0.551293568091987
+      ]
+     },
+     "extradition": {
+      "point": 0.07553426676492261,
+      "ci": [
+       -0.21390013495276655,
+       0.4401622718052739
+      ]
+     },
+     "state_link": {
+      "point": -0.7583333333333333,
+      "ci": [
+       -0.8773216609487756,
+       -0.575978407557355
+      ]
+     }
+    },
+    "E_minus_MO": {
+     "age_median": {
+      "point": 5.0,
+      "ci": [
+       2.5,
+       7
+      ]
+     },
+     "fsu": {
+      "point": 0.06630336058128972,
+      "ci": [
+       -0.21355285134812693,
+       0.3537272704088139
+      ]
+     },
+     "at_large": {
+      "point": 0.6802605494194279,
+      "ci": [
+       0.49541209241356715,
+       0.7979476911525466
+      ]
+     },
+     "solo": {
+      "point": -0.14354005167958656,
+      "ci": [
+       -0.19291060240376412,
+       -0.08848822084116201
+      ]
+     },
+     "invest_any": {
+      "point": 0.061563307493540054,
+      "ci": [
+       -0.12738395106153294,
+       0.23051473747529433
+      ]
+     },
+     "own_malware": {
+      "point": -0.1724806201550388,
+      "ci": [
+       -0.2510831205348176,
+       -0.08338984692888976
+      ]
+     },
+     "extradition": {
+      "point": -0.5903127383676583,
+      "ci": [
+       -0.7691117984975696,
+       -0.3374663072776281
+      ]
+     },
+     "state_link": {
+      "point": 0.8339147286821705,
+      "ci": [
+       0.6799951532775961,
+       0.9305575496530271
+      ]
+     }
+    }
+   },
+   "within_C": {
+    "n_units": 249,
+    "groups": {
+     "E": {
+      "n_people": 120,
+      "n_events": 26,
+      "point": {
+       "age_median": 37.0,
+       "fsu": 0.3333333333333333,
+       "at_large": 0.8484848484848485,
+       "solo": 0.016666666666666666,
+       "invest_any": 0.475,
+       "own_malware": 0.08333333333333333,
+       "extradition": 0.1956521739130435,
+       "state_link": 0.8416666666666667
+      },
+      "ci": {
+       "age_median": [
+        34.0,
+        38
+       ],
+       "fsu": [
+        0.06818181818181818,
+        0.6428571428571429
+       ],
+       "at_large": [
+        0.6785714285714286,
+        0.9438202247191011
+       ],
+       "solo": [
+        0.0,
+        0.05263157894736842
+       ],
+       "invest_any": [
+        0.29213483146067415,
+        0.6275862068965518
+       ],
+       "own_malware": [
+        0.023809523809523808,
+        0.15789473684210525
+       ],
+       "extradition": [
+        0.031746031746031744,
+        0.43333333333333335
+       ],
+       "state_link": [
+        0.7063492063492064,
+        0.9333333333333333
+       ]
+      },
+      "den": {
+       "age_median": 74,
+       "fsu": 102,
+       "at_large": 99,
+       "solo": 120,
+       "invest_any": 120,
+       "own_malware": 120,
+       "extradition": 46,
+       "state_link": 120
+      }
+     },
+     "M": {
+      "n_people": 74,
+      "n_events": 37,
+      "point": {
+       "age_median": 31,
+       "fsu": 0.547945205479452,
+       "at_large": 0.24242424242424243,
+       "solo": 0.06756756756756757,
+       "invest_any": 0.7027027027027027,
+       "own_malware": 0.6621621621621622,
+       "extradition": 0.6458333333333334,
+       "state_link": 0.0
+      },
+      "ci": {
+       "age_median": [
+        28,
+        34.0
+       ],
+       "fsu": [
+        0.3269230769230769,
+        0.7313432835820896
+       ],
+       "at_large": [
+        0.06779661016949153,
+        0.38596491228070173
+       ],
+       "solo": [
+        0.014705882352941176,
+        0.14666666666666667
+       ],
+       "invest_any": [
+        0.5873015873015873,
+        0.847457627118644
+       ],
+       "own_malware": [
+        0.5319148936170213,
+        0.8253968253968254
+       ],
+       "extradition": [
+        0.42424242424242425,
+        0.859375
+       ],
+       "state_link": [
+        0.0,
+        0.0
+       ]
+      },
+      "den": {
+       "age_median": 67,
+       "fsu": 73,
+       "at_large": 66,
+       "solo": 74,
+       "invest_any": 74,
+       "own_malware": 74,
+       "extradition": 48,
+       "state_link": 74
+      }
+     },
+     "O": {
+      "n_people": 313,
+      "n_events": 194,
+      "point": {
+       "age_median": 32,
+       "fsu": 0.19727891156462585,
+       "at_large": 0.14901960784313725,
+       "solo": 0.18210862619808307,
+       "invest_any": 0.3450479233226837,
+       "own_malware": 0.1597444089456869,
+       "extradition": 0.8143459915611815,
+       "state_link": 0.009584664536741214
+      },
+      "ci": {
+       "age_median": [
+        31,
+        33.0
+       ],
+       "fsu": [
+        0.1326530612244898,
+        0.2619047619047619
+       ],
+       "at_large": [
+        0.08403361344537816,
+        0.21818181818181817
+       ],
+       "solo": [
+        0.13864306784660768,
+        0.23448275862068965
+       ],
+       "invest_any": [
+        0.2791411042944785,
+        0.4163934426229508
+       ],
+       "own_malware": [
+        0.11009174311926606,
+        0.20723684210526316
+       ],
+       "extradition": [
+        0.7432432432432432,
+        0.8769230769230769
+       ],
+       "state_link": [
+        0.0,
+        0.02147239263803681
+       ]
+      },
+      "den": {
+       "age_median": 291,
+       "fsu": 294,
+       "at_large": 255,
+       "solo": 313,
+       "invest_any": 313,
+       "own_malware": 313,
+       "extradition": 237,
+       "state_link": 313
+      }
+     },
+     "MO": {
+      "n_people": 387,
+      "n_events": 225,
+      "point": {
+       "age_median": 32.0,
+       "fsu": 0.2670299727520436,
+       "at_large": 0.16822429906542055,
+       "solo": 0.16020671834625322,
+       "invest_any": 0.4134366925064599,
+       "own_malware": 0.2558139534883721,
+       "extradition": 0.7859649122807018,
+       "state_link": 0.007751937984496124
+      },
+      "ci": {
+       "age_median": [
+        31.0,
+        33.0
+       ],
+       "fsu": [
+        0.18518518518518517,
+        0.3494897959183674
+       ],
+       "at_large": [
+        0.09792284866468842,
+        0.24119241192411925
+       ],
+       "solo": [
+        0.12268518518518519,
+        0.207492795389049
+       ],
+       "invest_any": [
+        0.35121951219512193,
+        0.4788732394366197
+       ],
+       "own_malware": [
+        0.20418848167539266,
+        0.3087071240105541
+       ],
+       "extradition": [
+        0.7072368421052632,
+        0.8575949367088608
+       ],
+       "state_link": [
+        0.0,
+        0.017326732673267328
+       ]
+      },
+      "den": {
+       "age_median": 358,
+       "fsu": 367,
+       "at_large": 321,
+       "solo": 387,
+       "invest_any": 387,
+       "own_malware": 387,
+       "extradition": 285,
+       "state_link": 387
+      }
+     }
+    },
+    "diffs": {
+     "E_minus_O": {
+      "age_median": {
+       "point": 5.0,
+       "ci": [
+        2.5,
+        7.0
+       ]
+      },
+      "fsu": {
+       "point": 0.13605442176870747,
+       "ci": [
+        -0.13001309543296777,
+        0.4398261898261898
+       ]
+      },
+      "at_large": {
+       "point": 0.6994652406417112,
+       "ci": [
+        0.526027397260274,
+        0.8145655205869868
+       ]
+      },
+      "solo": {
+       "point": -0.1654419595314164,
+       "ci": [
+        -0.22044988026000684,
+        -0.11108820396522695
+       ]
+      },
+      "invest_any": {
+       "point": 0.12995207667731629,
+       "ci": [
+        -0.06874999999999998,
+        0.29775216138328536
+       ]
+      },
+      "own_malware": {
+       "point": -0.07641107561235357,
+       "ci": [
+        -0.15703648548026805,
+        0.00760510833692063
+       ]
+      },
+      "extradition": {
+       "point": -0.618693817648138,
+       "ci": [
+        -0.8006775315876213,
+        -0.3687108410860072
+       ]
+      },
+      "state_link": {
+       "point": 0.8320820021299254,
+       "ci": [
+        0.6944444444444444,
+        0.9251865295422463
+       ]
+      }
+     },
+     "M_minus_O": {
+      "age_median": {
+       "point": -1,
+       "ci": [
+        -3.5,
+        2.0
+       ]
+      },
+      "fsu": {
+       "point": 0.3506662939148262,
+       "ci": [
+        0.13906581740976642,
+        0.5387831603229527
+       ]
+      },
+      "at_large": {
+       "point": 0.09340463458110518,
+       "ci": [
+        -0.07125307125307126,
+        0.2394465290806754
+       ]
+      },
+      "solo": {
+       "point": -0.1145410586305155,
+       "ci": [
+        -0.18599820610867207,
+        -0.02861106294433849
+       ]
+      },
+      "invest_any": {
+       "point": 0.35765477938001905,
+       "ci": [
+        0.22388059701492535,
+        0.5103005741303615
+       ]
+      },
+      "own_malware": {
+       "point": 0.5024177532164753,
+       "ci": [
+        0.3645051194539249,
+        0.6671289875173371
+       ]
+      },
+      "extradition": {
+       "point": -0.1685126582278481,
+       "ci": [
+        -0.38973607038123165,
+        0.03762968173026204
+       ]
+      },
+      "state_link": {
+       "point": -0.009584664536741214,
+       "ci": [
+        -0.02147239263803681,
+        0.0
+       ]
+      }
+     },
+     "E_minus_MO": {
+      "age_median": {
+       "point": 5.0,
+       "ci": [
+        2.5,
+        7.0
+       ]
+      },
+      "fsu": {
+       "point": 0.06630336058128972,
+       "ci": [
+        -0.2109257871064468,
+        0.37547305820868626
+       ]
+      },
+      "at_large": {
+       "point": 0.6802605494194279,
+       "ci": [
+        0.504320987654321,
+        0.800804828973843
+       ]
+      },
+      "solo": {
+       "point": -0.14354005167958656,
+       "ci": [
+        -0.1945054945054945,
+        -0.09407901091471071
+       ]
+      },
+      "invest_any": {
+       "point": 0.061563307493540054,
+       "ci": [
+        -0.1363831615120275,
+        0.23119697317129095
+       ]
+      },
+      "own_malware": {
+       "point": -0.1724806201550388,
+       "ci": [
+        -0.25608039758983153,
+        -0.08524590163934427
+       ]
+      },
+      "extradition": {
+       "point": -0.5903127383676583,
+       "ci": [
+        -0.7764242647963578,
+        -0.33658536585365856
+       ]
+      },
+      "state_link": {
+       "point": 0.8339147286821705,
+       "ci": [
+        0.6964563526361279,
+        0.9264367816091954
+       ]
+      }
+     }
+    }
+   }
+  }
+ }
+}
